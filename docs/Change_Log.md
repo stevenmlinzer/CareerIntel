@@ -1,10 +1,10 @@
 # Change Log
 
-**Current version:** v0.2 — 2026-12-30
+**Current version:** v0.3 — 2026-12-30
 
-**Previous baseline:** v0.1 — 2026-12-30
+**Previous baseline:** v0.2 — 2026-12-30
 
-This chronology follows conversational sequence, not individual message timestamps. The initial documentation baseline was v0.1; this log records the v0.2 update as sequence 13.
+This chronology follows conversational sequence, not individual message timestamps. The initial documentation baseline was v0.1; sequence 13 records v0.2 and sequence 14 records v0.3.
 
 | Sequence | Change | Result / status |
 |---|---|---|
@@ -21,6 +21,7 @@ This chronology follows conversational sequence, not individual message timestam
 | 11 | Ask whether proposal is written separately. | Documentation plan proposed; discussion had not been consolidated |
 | 12 | Request package with 13 sections, registers, README, plan and change log; ZIP and Word, version 0.1. | This documentation baseline prepared |
 | 13 | Update documentation to v0.2; establish the EC2/Remote SSH/GitHub working environment (DEC-013); review Section 4 and record shared job-analysis principles and reevaluation behavior (DEC-017–018, JD-001–024, JM-007–010). | Section 4 reviewed; detailed proposals remain open; Section 5 next; Phase 1 continues |
+| 14 | Update documentation to v0.3; add cross-cutting authentication, user management and mutually exclusive Administrator/Candidate access; record DEC-019–025 and accepted Cognito configuration; document candidate-controlled application workflow, separate requisition/application statuses and employment acceptance tracking; extend BRR and ODR. | Phase 1 continues; Section 5 remains next; no application code, AWS resources, ZIP, commit or push |
 
 ## Editorial and verification notes
 
@@ -29,4 +30,5 @@ This chronology follows conversational sequence, not individual message timestam
 - No sample equivalency percentage, scoring formula, technology stack or feature roadmap is promoted to approved production configuration.
 - No external research, application-code changes, live job discovery, platform deployment or integration occurred for this documentation revision.
 - The v0.2 update does not implement source access, shared-repository behavior, job analysis or reevaluation. Proposed discovery/ingestion requirements and open implementation decisions remain explicitly labeled.
+- The v0.3 update is documentation-only. It records accepted authentication and workflow requirements alongside proposed implementation controls and open decisions; it does not provision Cognito, implement identity/access controls, or change application behavior.
 - Future revisions should record date, change, decision/requirement IDs, approval status and rationale.

@@ -1,6 +1,6 @@
 # Project Proposal
 
-**CareerIntel v0.2 — 2026-12-30**
+**CareerIntel v0.3 — 2026-12-30**
 
 ## 1. Project vision — Accepted
 
@@ -31,7 +31,19 @@ The conceptual flow is candidate web portal → agent orchestrator → logical a
 | Persistent data layer | Profiles, jobs, technology relationships, evidence, applications, outcomes |
 | Administrator Portal | Create and maintain master technology equivalencies (DEC-009) |
 
-The repository is independent of candidate profiles, individual requisitions and application code. Keep candidate-specific overrides separate from master values as proposed in DEC-010. Deployment boundaries, data schemas, authentication and agent contracts are deferred.
+The repository is independent of candidate profiles, individual requisitions and application code. Keep candidate-specific overrides separate from master values as proposed in DEC-010. AWS Cognito User Pools in us-east-1 under the stevenmlinzer AWS account are accepted for authentication (DEC-023); data schemas, detailed authorization enforcement and agent contracts remain deferred.
+
+### 2.1 Cross-cutting authentication, users and roles — Accepted requirements
+
+Authentication, user management and role-based access control apply across the application. The two mutually exclusive roles are Administrator and Candidate; each authorized user must belong to exactly one role (DEC-019, DEC-024). Accepted Cognito configuration requires verified email and account recovery, does not require MFA, sets access and ID tokens to 60 minutes and refresh tokens to 24 hours, sets application inactivity to 30 minutes and maximum continuous application session to 12 hours, and sets password recovery codes to 60 minutes.
+
+Candidates may self-register and receive only the Candidate role. Public Administrator registration and self-promotion are prohibited. After an initial Administrator is established through a bootstrap process still to be defined, subsequent Administrators must be created by an existing Administrator (DEC-025). The bootstrap method and safeguards against administrative lockout remain open.
+
+**Administrator permissions:** manage users and roles; application configuration; technology and skill equivalencies; discovery sources; equivalency review queues; and audit records.
+
+**Candidate permissions:** maintain their own profile and resumes; configure search preferences; run CareerIntel; review job assessments; select Go Forward, Defer or Decline; prepare resumes and cover letters; track applications and interviews; and report accepted employment, including employment obtained independently of CareerIntel.
+
+Exact Cognito User Pool name, managed versus custom login, password strength, optional individual MFA, recovery without access to verified email, access to confidential candidate information, Cognito group implementation, backend token verification, identity association and detailed token/session enforcement remain open (AUTH-016–018, AUTH-026–028; ODR).
 
 ## 3. Candidate profile — Revised, under review
 
@@ -187,15 +199,21 @@ Map requisition requirements to verified master-profile evidence and selected ex
 
 ## 8. Cover letter generation — Pending detailed review
 
-Use the job requisition, master candidate profile, selected résumé, employer research, gaps and candidate's motivation to create a targeted narrative explaining fit and value. Avoid generic or invented claims. Save each letter as a job-specific version alongside the résumé. Candidate review/approval before submission is proposed; automated submission policy remains open.
+Use the job requisition, master candidate profile, selected résumé, employer research, gaps and candidate's motivation to create a targeted narrative explaining fit and value. Avoid generic or invented claims. Save each letter as a job-specific version alongside the résumé. Candidate review before submission is accepted (DEC-020); automated submission policy remains open.
 
 ## 9. Candidate dashboard — Pending detailed review
 
 Proposed dashboard: discovered/recommended jobs, applications, interviews, prioritized opportunities showing employer, role, match/evidence and next action; pipeline stages under evaluation, preparing, submitted, interviewing, offers. Identify disqualified/excluded or uncertain opportunities for review as proposed. Example actions: apply, tailor résumé, investigate gap, deprioritize. Prior dashboard numerical counts and match scores were synthetic only.
 
+### 9.1 Candidate application and employment workflow — Accepted
+
+The candidate-centered workflow is: discovery → evaluation → candidate review → Go Forward / Defer / Decline → preparation → candidate review → submission → interviewing → offer → acceptance. Go Forward means the candidate elects to proceed to preparation; it does not automatically submit an application. Candidate review remains part of preparation before submission.
+
+Shared requisition status is distinct from an individual candidate's application status (DEC-021). A candidate's decision or application progress must not overwrite the shared requisition's lifecycle status. Candidates may report accepted employment, including an opportunity found or pursued outside CareerIntel (DEC-022). Attribution categories, outcome reporting and whether acceptance pauses job discovery remain open.
+
 ## 10. Technology stack — Pending detailed review
 
-Preliminary recommendations, not technical decisions: Python/FastAPI backend; React/TypeScript frontend; OpenAI Agents SDK and OpenAI API; PostgreSQL with pgvector; Python document processing; AWS S3; Celery/Redis if needed; Docker; Cognito or equivalent; GitHub; AWS deployment. EC2 as the primary development environment, with a Mac using VS Code Remote SSH, is accepted separately in DEC-013. Reuse familiar tooling where appropriate without coupling to any other project. Avoid unnecessary initial infrastructure.
+Preliminary recommendations, not technical decisions: Python/FastAPI backend; React/TypeScript frontend; OpenAI Agents SDK and OpenAI API; PostgreSQL with pgvector; Python document processing; AWS S3; Celery/Redis if needed; Docker; AWS Cognito User Pools (accepted for authentication in us-east-1; detailed integration remains open); GitHub; AWS deployment. EC2 as the primary development environment, with a Mac using VS Code Remote SSH, is accepted separately in DEC-013. Reuse familiar tooling where appropriate without coupling to any other project. Avoid unnecessary initial infrastructure.
 
 ## 11. Development roadmap — Pending detailed review of delivery scope
 
@@ -207,4 +225,4 @@ Proposed primary metric: qualified application-to-interview conversion rate. Sup
 
 ## 13. Project establishment — Working identity; remaining details pending
 
-Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-user platform; human-in-the-loop operating model and candidate-reviewed applications proposed. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.2 captures the conversation, not a production release. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.
+Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.3 captures the conversation, not a production release. Section 5 is next for review. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.

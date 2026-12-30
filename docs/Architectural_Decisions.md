@@ -1,6 +1,6 @@
 # Architectural Decision Register (ADR)
 
-**Version 0.2 — 2026-12-30**
+**Version 0.3 — 2026-12-30**
 
 IDs are CareerIntel-local and do not refer to any other project's ADRs. Acceptance follows the conversation, including partially accepted principles. This register preserves unresolved details rather than treating related agreements as blanket approval.
 
@@ -124,6 +124,48 @@ Apply the following behavior:
 
 This specifies required outcomes, not scheduling, material-change detection, invalidation, concurrency, notification or implementation mechanics.
 
+## DEC-019 — Authentication and Mutually Exclusive Role-Based Access Control
+
+**Status:** Accepted. **Date:** 2026-12-30.
+
+Require authentication for authorized application use and apply role-based access for exactly two mutually exclusive roles: Administrator and Candidate. Every authorized user belongs to exactly one role. Role-specific permissions are recorded in the v0.3 proposal and BRR. Detailed enforcement and identity-association implementation remain open (AUTH-016–018, AUTH-026–028).
+
+## DEC-020 — Candidate-Initiated Go Forward Workflow
+
+**Status:** Accepted. **Date:** 2026-12-30.
+
+After discovery, evaluation and candidate review, the candidate may choose Go Forward, Defer or Decline. Go Forward authorizes proceeding to application preparation, but does not automatically submit an application. Candidate review precedes submission.
+
+## DEC-021 — Separate Requisition and Candidate Application Status
+
+**Status:** Accepted. **Date:** 2026-12-30.
+
+Represent shared requisition lifecycle/status separately from each candidate's individual application lifecycle/status. A requisition may be shared across candidates; an individual candidate's choice or application outcome must not overwrite the shared requisition status.
+
+## DEC-022 — Employment Outcome Tracking
+
+**Status:** Accepted. **Date:** 2026-12-30.
+
+Allow candidates to report employment acceptance, including employment associated with an opportunity found or pursued independently of CareerIntel. Employment attribution categories, outcome metrics and related notifications remain proposed/open (EO-003–005, ODR).
+
+## DEC-023 — AWS Cognito User Pools
+
+**Status:** Accepted. **Date:** 2026-12-30.
+
+Use AWS Cognito User Pools under the stevenmlinzer AWS account in region us-east-1. Accepted configuration: verified email required; MFA not required; account recovery required; access and ID token lifetimes of 60 minutes each; refresh token lifetime of 24 hours; application inactivity timeout of 30 minutes; maximum continuous application session of 12 hours; password recovery code lifetime of 60 minutes. The exact pool name, login experience and detailed session/token enforcement remain open.
+
+## DEC-024 — Exactly One Role per Authorized User
+
+**Status:** Accepted. **Date:** 2026-12-30.
+
+Roles are mutually exclusive. Every authorized user belongs to exactly one of Administrator or Candidate; conflicting or absent-role behavior and Cognito group implementation details remain open (AUTH-016, AUTH-026, ODR).
+
+## DEC-025 — Controlled Administrator Creation
+
+**Status:** Accepted. **Date:** 2026-12-30.
+
+Candidates may self-register and receive only the Candidate role by default. Public Administrator registration and self-promotion are prohibited. After initial bootstrap, an existing Administrator must create subsequent Administrators. Secure initial bootstrap and prevention of administrative lockout remain open.
+
 ## Status summary
 
 | Decision | Register status |
@@ -146,3 +188,10 @@ This specifies required outcomes, not scheduling, material-change detection, inv
 | DEC-016 | Proposed |
 | DEC-017 | Accepted |
 | DEC-018 | Accepted |
+| DEC-019 | Accepted |
+| DEC-020 | Accepted |
+| DEC-021 | Accepted |
+| DEC-022 | Accepted |
+| DEC-023 | Accepted |
+| DEC-024 | Accepted |
+| DEC-025 | Accepted |

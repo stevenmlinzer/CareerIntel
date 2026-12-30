@@ -1,6 +1,6 @@
 # Business Requirements Register (BRR)
 
-**Version 0.2 — 2026-12-30**
+**Version 0.3 — 2026-12-30**
 
 Status key: A = accepted user requirement or explicitly agreed principle; P = proposed; A/P = accepted core, proposed detail. Requirements derived from accepted scope are labeled accordingly; individual IDs were generally introduced by the assistant as proposals. No implementation or acceptance test has yet been executed.
 
@@ -115,10 +115,66 @@ DEC-008 additionally establishes the four TR classifications as structured agent
 
 Apply factors independently for each direction and to administrator- and agent-defined equivalencies, with documented rationale (DEC-011). Weighting and scoring not approved.
 
+## Authentication, user management and access control (AUTH)
+
+Authentication, user management and role-based access control are cross-cutting requirements for the application. Statuses below preserve the accepted/proposed scope recorded for v0.3; proposed implementation choices are not approvals.
+
+| ID | Requirement | Status |
+|---|---|---|
+| AUTH-001 | Require user authentication for authorized application use. | A |
+| AUTH-002 | Support the Administrator and Candidate roles. | A |
+| AUTH-003 | Every authorized user belongs to exactly one mutually exclusive role. | A |
+| AUTH-004 | Make application capabilities role-specific; do not grant both roles to one user. | A |
+| AUTH-005 | Administrators manage users and role assignments. | A |
+| AUTH-006 | Administrators manage application configuration. | A |
+| AUTH-007 | Administrators manage technology and skill equivalencies. | A |
+| AUTH-008 | Administrators manage discovery sources. | A |
+| AUTH-009 | Administrators manage equivalency review queues and audit records. | A |
+| AUTH-010 | Candidates maintain their own profiles and resumes. | A |
+| AUTH-011 | Candidates configure their search preferences. | A |
+| AUTH-012 | Candidates run CareerIntel and review job assessments. | A |
+| AUTH-013 | Candidates select Go Forward, Defer or Decline for opportunities. | A |
+| AUTH-014 | Candidates prepare application materials, track applications and interviews, and participate in candidate review before submission. | A |
+| AUTH-015 | Candidates report accepted employment, including employment obtained independently of CareerIntel. | A |
+| AUTH-016 | Implement role membership using Cognito groups. | P |
+| AUTH-017 | Verify tokens in the backend. | P |
+| AUTH-018 | Maintain an immutable association between authenticated identity and application user. | P |
+| AUTH-019 | Use AWS Cognito User Pools under the stevenmlinzer AWS account, region us-east-1. | A |
+| AUTH-020 | Require email verification. | A |
+| AUTH-021 | MFA is not required. | A |
+| AUTH-022 | Set access-token and ID-token lifetimes to 60 minutes and refresh-token lifetime to 24 hours. | A |
+| AUTH-023 | Enforce a 30-minute application inactivity timeout and a maximum continuous application session of 12 hours. | A |
+| AUTH-024 | Require account recovery and set password recovery code lifetime to 60 minutes. | A |
+| AUTH-025 | Enforce mutually exclusive roles: every authorized user has exactly one role. | A |
+| AUTH-026 | Deny access when a user's role is missing or conflicting. | P |
+| AUTH-027 | Invalidate sessions after account or role changes. | P |
+| AUTH-028 | Preserve a candidate's saved work when access is interrupted or a session expires. | P |
+| AUTH-029 | Allow candidates to self-register. | A |
+| AUTH-030 | Assign only the Candidate role by default to self-registered candidates. | A |
+| AUTH-031 | Prohibit public Administrator registration. | A |
+| AUTH-032 | Require an existing Administrator to create subsequent Administrators. | A |
+| AUTH-033 | Prevent users from elevating their own privileges. | A |
+| AUTH-034 | Support Administrator invitations. | P |
+| AUTH-035 | Audit Administrator account creation and role changes. | P |
+| AUTH-036 | Define and secure initial Administrator bootstrap. | P |
+| AUTH-037 | Prevent removal or deactivation of the last active Administrator. | P |
+
+AUTH-019–025 record the accepted Cognito configuration and role policy. Exact pool name, login experience, password strength, optional individual MFA, recovery when verified email is unavailable, confidential-data access and detailed token/session/group mechanics remain open in the ODR. MFA not required does not decide whether optional per-user MFA may be offered.
+
+## Employment outcomes (EO)
+
+| ID | Requirement | Status |
+|---|---|---|
+| EO-001 | Allow a candidate to record employment acceptance. | A |
+| EO-002 | Allow the candidate to record employment acceptance for an opportunity obtained independently of CareerIntel. | A |
+| EO-003 | Define employment outcome attribution categories. | P |
+| EO-004 | Define employment outcome metrics and reporting. | P |
+| EO-005 | Decide whether employment acceptance suspends or pauses job discovery, including suspend/resume behavior. | P |
+
 ## Other requirements not yet assigned IDs
 
 The original user requirements for relevance analysis, candidate-facing profile entry, recommendations, tailored résumé assistance and targeted cover-letter authoring remain accepted project scope. Sections 5–13 contain proposed detailed functions; formal IDs and acceptance criteria will be allocated during section-by-section review rather than invented now. Discovery and ingestion now have JD identifiers above, with proposal/acceptance statuses recorded individually.
 
 ## Validation notes
 
-Test cases must cover no/expired clearance, mandatory vs preferred clearance, absent facts vs confirmed gaps, each TR classification, unequal directional values, unknown equivalency, independent responsibility matching, alternative technologies explicitly accepted by employers, and factual document generation. These are proposed acceptance-test themes only. Exact inputs, expected outputs, thresholds and test data are deferred. See ODR.
+Test cases must cover no/expired clearance, mandatory vs preferred clearance, absent facts vs confirmed gaps, each TR classification, unequal directional values, unknown equivalency, independent responsibility matching, alternative technologies explicitly accepted by employers, factual document generation, role-exclusive access, candidate-directed application decisions, separate requisition/application statuses, and external employment reporting. These are proposed acceptance-test themes only. Exact inputs, expected outputs, thresholds and test data are deferred. See ODR.

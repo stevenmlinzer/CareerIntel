@@ -1,6 +1,6 @@
 # Open Decision Register (ODR)
 
-**Version 0.2 — 2026-12-30**
+**Version 0.3 — 2026-12-30**
 
 All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
 
@@ -42,7 +42,7 @@ All entries are open. The resolution stage is a planning designation, not a comm
 | OD-022 | Barrier hypotheses, evidence standards and actionable guidance | Phase 1 review / detailed functional design |
 | OD-023 | Résumé and letter versioning, formats, evidence verification, approval and whether/how applications are submitted | Phase 1 review / detailed functional design |
 | OD-024 | Dashboard, excluded-jobs visibility, pipeline and feedback workflows | Phase 1 review / detailed functional design |
-| OD-025 | Stack, hosting, authentication, data privacy/security, retention, agent orchestration and integration architecture | Technical architecture; establish requirements in Phase 1 |
+| OD-025 | Stack, hosting, detailed authentication/authorization enforcement, data privacy/security, retention, agent orchestration and integration architecture. AWS Cognito User Pools in us-east-1 is accepted (DEC-023); this does not settle integration or security design. | Technical architecture; establish requirements in Phase 1 |
 | OD-026 | Pilot scope, multi-user transition, deployment milestones and support | Phase 1 review / technical architecture |
 | OD-027 | Metric definitions, initial benchmarks, success thresholds, representative evaluation sets and acceptance-test design | Detailed functional design / testing |
 | OD-028 | Formal BRR IDs for sections 6–13 and outstanding nonfunctional requirements | Phase 1 review |
@@ -63,3 +63,21 @@ All entries are open. The resolution stage is a planning designation, not a comm
 DEC-018 accepts reevaluation outcomes, not their execution mechanics. DEC-017 accepts shared job analysis and reuse, not a canonical identity algorithm, access model or architecture. These remain open. Do not finalize scoring formulas or implementation details in this Phase 1 update.
 
 Note: the conversation asked whether “six decisions” were deferred; there are five expressly listed scoring decisions plus the already accepted DEC-011 principle. Resolve the five during detailed design, not after implementation. Calibration may follow testing/pilot.
+
+## Authentication, user management and employment outcomes
+
+The role model, candidate-initiated application choice, separate requisition/application statuses, accepted employment reporting and Cognito provider/region/configuration are accepted in DEC-019–025 and the BRR. The following details remain open; they do not reverse those accepted requirements.
+
+| ID | Open decision | Resolution stage |
+|---|---|---|
+| OD-037 | Exact Cognito User Pool name. | Technical architecture |
+| OD-038 | Managed versus custom login experience. | Technical architecture |
+| OD-039 | Password strength requirements. | Detailed functional design / technical architecture |
+| OD-040 | Whether to offer optional individual MFA when MFA is not required. | Detailed functional design |
+| OD-041 | Account recovery when the user cannot access the verified email address. | Detailed functional design / technical architecture |
+| OD-042 | Administrator access to confidential candidate information and any limits, controls or audit expectations. | Phase 1 requirements / detailed functional design |
+| OD-043 | Secure initial Administrator bootstrap consistent with the accepted rule that subsequent Administrators are created by an existing Administrator. | Technical architecture |
+| OD-044 | How to prevent administrative lockout, including protection of the last active Administrator. | Detailed functional design / technical architecture |
+| OD-045 | Employment outcome attribution details and candidate notifications. | Detailed functional design |
+| OD-046 | Whether recording employment acceptance pauses job discovery, and the behavior for resuming discovery. | Detailed functional design |
+| OD-047 | Detailed implementation of token rotation and revocation, application session enforcement, and exclusive Cognito group membership. The accepted token lifetimes, inactivity/maximum session limits and exactly-one-role requirement remain unchanged. | Technical architecture |
