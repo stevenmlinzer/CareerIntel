@@ -1,6 +1,6 @@
 # Open Decision Register (ODR)
 
-**Version 0.3 — 2026-12-30**
+**Version 0.4 — 2026-12-30**
 
 All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
 
@@ -81,3 +81,32 @@ The role model, candidate-initiated application choice, separate requisition/app
 | OD-045 | Employment outcome attribution details and candidate notifications. | Detailed functional design |
 | OD-046 | Whether recording employment acceptance pauses job discovery, and the behavior for resuming discovery. | Detailed functional design |
 | OD-047 | Detailed implementation of token rotation and revocation, application session enforcement, and exclusive Cognito group membership. The accepted token lifetimes, inactivity/maximum session limits and exactly-one-role requirement remain unchanged. | Technical architecture |
+
+## Section 5 assessment and resume alignment
+
+| ID | Open decision | Resolution stage |
+|---|---|---|
+| OD-048 | Scoring model and weights across technologies, professional skills, industry, business domain, education/credentials, responsibilities, experience duration, recency, proficiency, preferences, compensation and work arrangements. Competitiveness is not an interview probability. | Detailed functional design |
+| OD-049 | How requirement importance is determined and applied, including mandatory/preferred distinctions, without silently treating a score as overriding eligibility. DEC-028 remains proposed. | Detailed functional design |
+| OD-050 | Definition and treatment of experience recency, including any job/skill-specific windows and how recency interacts with duration. | Detailed functional design |
+| OD-051 | Current proficiency evaluation and distinction from historical proficiency and experience period. | Detailed functional design |
+| OD-052 | Historical usage periods and how overlapping periods are counted without double-counting total experience. | Detailed functional design |
+| OD-053 | Evidence categories, quality/depth/context and weights; retain DEC-036's guiding hierarchy without turning it into an inflexible formula. | Detailed functional design |
+| OD-054 | Criteria, evidence and weighting for independent industry and business-domain assessments and their directional percentages. | Detailed functional design |
+| OD-055 | Governance for educational/credential substitutions, including acceptable alternatives, employer authorization, validity/expiration and credentials obtainable before or after employment. | Detailed functional design |
+| OD-056 | Rules for independently reevaluating resume alignment, including triggers, evidence comparison and handling of changed profile/resume/requisition data (JM-019 remains proposed). | Detailed functional design |
+| OD-057 | How to represent and use assessment confidence independently of match scores, including confidence evidence, scale, thresholds and consequences (DEC-030 remains proposed). | Detailed functional design |
+| OD-058 | Skill equivalency criteria and assessment framework beyond the accepted administrator skill-equivalency functionality; factors, directional percentages, weights and governance remain proposed (DEC-027). | Detailed functional design |
+| OD-059 | Classification and handling of confirmed qualification gaps versus unknown or unsubstantiated information, including any impact on eligibility or scores (DEC-029 remains proposed). | Detailed functional design |
+| OD-060 | Detailed resume gap classifications and behaviors: qualification, presentation, evidence, terminology, underrepresentation and overrepresentation; supported edits, omitted/unsupported claims and requirement-by-requirement comparison retain their individual BRR statuses. | Detailed functional design |
+
+### Section 5 inconsistencies to resolve
+
+| ID | Issue | Resolution stage |
+|---|---|---|
+| OD-061 | DEC-001 proposed eligibility-first processing and the Section 5 text previously described separate eligibility, relevance and competitiveness, while DEC-028 explicitly remains proposed. Preserve prior statuses: do not treat the assessment sequence or mandatory-versus-weighted separation as accepted until resolved. | Detailed functional design |
+| OD-062 | TR-01 describes 0% requirement satisfaction for an unacceptable alternative while retaining intrinsic equivalency; determine how this interacts with mandatory eligibility and aggregate relevance/competitiveness scores. Do not silently collapse these distinct measures. | Detailed functional design |
+| OD-063 | DEC-031 establishes the master profile as qualification authority and independent resume presentation assessment, while requirement-by-requirement comparisons and independent reevaluation (JM-014, JM-019) remain proposed. Define minimum accepted behavior without upgrading proposed functions implicitly. | Detailed functional design |
+| OD-064 | DEC-036 ranks technology-specific certification above substantial personal/open-source projects in the guiding hierarchy, while JM-036–037 leave experience quality and evidence weighting proposed. Decide how the hierarchy interacts with depth, responsibility, complexity, recency and accomplishments; do not make it an inflexible score formula. | Detailed functional design |
+| OD-065 | Directional industry/domain percentages are accepted in principle (DEC-033), but their criteria, evidence, weighting and governance remain open; avoid treating any illustrative percentage as validated or symmetric. | Detailed functional design |
+| OD-066 | Mandatory credentials require employer-defined qualification/substitution rules (DEC-034–035), while timing of obtainable credentials, verification and configurable rules remain proposed. Define rule precedence and avoid applying substitutions beyond the stated requirement. | Detailed functional design |

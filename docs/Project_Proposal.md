@@ -1,6 +1,6 @@
 # Project Proposal
 
-**CareerIntel v0.3 — 2026-12-30**
+**CareerIntel v0.4 — 2026-12-30**
 
 ## 1. Project vision — Accepted
 
@@ -129,13 +129,19 @@ The shared job repository, objective job analysis once per unique requisition ve
 
 ### 4.4 Review outcome
 
-Section 4 has been reviewed for conceptual scope and acceptance status. The detailed discovery, source, ingestion, identity, versioning, lifecycle and suspicious-posting functions above remain proposed unless marked accepted. Resolve outstanding details in the ODR before implementation. Section 5 is next for review; the project remains in Phase 1.
+Section 4 has been reviewed for conceptual scope and acceptance status. The detailed discovery, source, ingestion, identity, versioning, lifecycle and suspicious-posting functions above remain proposed unless marked accepted. Resolve outstanding details in the ODR before implementation. Section 5 is now reviewed; Section 6 — Employment Barrier Analysis is next, and the project remains in Phase 1.
 
-## 5. Job relevance and competitiveness — Revised, core additions accepted; scoring open
+## 5. Job relevance and competitiveness — Reviewed; detailed assessment decisions remain open
 
-Separate eligibility (mandatory requirements), relevance (qualifications and objectives), and competitiveness (demonstrable suitability). Do not represent a match score as a measured probability of interview.
+The assessment scope is to consider eligibility, relevance and competitiveness independently; this is a proposed assessment framework (DEC-026). Eligibility concerns employer-mandated requirements and candidate hard exclusions; relevance concerns fit with qualifications and career preferences; competitiveness concerns evidence of suitability relative to the role. Do not describe a competitiveness or match score as an interview probability. Whether mandatory eligibility is always evaluated separately from weighted scoring remains proposed (DEC-028; ODR).
 
-Assess individual technologies, proficiency, duration, recency, production context, transferability, responsibility alignment and scope, industry, credentials, career alignment, compensation, work arrangements and résumé alignment. Each assessment needs evidence and explanation. Earlier illustrative overall score (82/100) and technical score (85%) are examples only; granular technology and responsibility assessment replaces the single opaque technology score.
+Evaluate, as applicable, each individual technology, professional skill, industry experience, business domain experience, education, certification and other professional credential, responsibility alignment, experience duration, recency, proficiency, career preferences, compensation and work arrangements. Do not conflate industry with business domain. Directional professional-skill equivalencies are proposed (DEC-027); the already accepted administrator skill-equivalency functionality does not accept the detailed assessment framework. Industry and business-domain equivalency percentages are accepted in principle (DEC-033), but their criteria remain open.
+
+Distinguish confirmed qualification gaps from information that is unknown or not substantiated (DEC-029 remains proposed). Maintain assessment confidence separately from all match, relevance, competitiveness and equivalency scores (DEC-030 remains proposed; technology equivalency confidence is already distinct from its percentage under DEC-011). Preserve the distinction between actual qualifications substantiated by the master candidate profile and how a selected résumé presents them (DEC-031). A poorly written résumé must not lower the assessment of actual qualifications, and polished presentation must not inflate qualifications.
+
+Evaluate total experience, recency, proficiency and level of responsibility as separate dimensions; none substitutes for another (DEC-032). Evaluate industry experience separately from business-domain experience, using directional equivalency percentages; forward and reverse percentages can differ (DEC-033). Education and credentials use explicit qualification and substitution rules, not percentage equivalency alone (DEC-034). Academic degrees and certifications are not workplace experience, proficiency, management experience or responsibility and must not be automatically converted to them (DEC-035). For technology competency, use the evidence hierarchy in DEC-036 as a guiding principle, not an inflexible scoring formula.
+
+The detailed scoring weights, importance of requirements, experience recency, current proficiency, overlapping use periods, evidence weights, education substitution governance and independent resume reevaluation rules are unresolved in the ODR. Earlier illustrative overall score (82/100), technical score (85%) and technology equivalency examples are examples only, not validated or approved metrics.
 
 ### 5.1 Technology-specific matching
 
@@ -189,6 +195,28 @@ Unknown relationships: proposed agent-generated provisional value with rationale
 
 Compare actual versus required dimensions and scale. Example for Director of Enterprise Architecture: candidate may exceed architecture and technical leadership requirements while lacking people management or financial accountability. Evaluate gaps and whether they are mandatory, and career preference. A proposed 0–5 responsibility-dimension chart was illustrative only; definitions and weighting are open. Technical proficiency, title and seniority are not proxies for management or budget authority.
 
+### 5.6 Profile qualifications and resume presentation — Accepted principles; classifications proposed
+
+The master candidate profile is authoritative for substantiated qualifications. Evaluate a selected resume's presentation of those qualifications independently (DEC-031). Proposed detailed gap classifications include qualification gaps, presentation gaps, evidence gaps, terminology gaps, underrepresentation and overrepresentation. Identifying unsupported/overstated claims, omitted qualifications, substantiated resume improvements, requirement-by-requirement comparisons and independent reevaluation are tracked at their individual BRR statuses; acceptance of the core principles does not approve each proposed function.
+
+### 5.7 Experience dimensions — Accepted principle; detailed rules open
+
+Independently evaluate total experience, recency, proficiency and responsibility level (DEC-032). Historical experience periods, calculation of overlapping periods, current versus historical proficiency, period-specific responsibilities and methodologies remain proposed or open (ODR).
+
+### 5.8 Industry and business domain — Accepted principle; criteria open
+
+Assess industry experience independently from business-domain experience. Use directional equivalency percentages; one direction does not determine the reverse (DEC-033). Extend the proposed administrator equivalency portal to technology, professional skill, industry and business-domain repositories. Assessment factors, weighting, governance and physical database structure remain open.
+
+### 5.9 Education, credentials and technology evidence — Accepted principles
+
+Education and professional credentials are evaluated through explicit employer qualification and substitution rules. Mandatory degrees, certifications and occupational licenses must be satisfied according to employer requirements; evaluate validity, expiration and acceptable alternatives (DEC-034). Keep academic degrees and professional experience separate. Do not automatically convert degrees or certifications into workplace experience, proficiency, management experience or responsibility. Employer-authorized substitutions apply only to satisfying the stated requirement, while actual candidate experience remains separately recorded (DEC-035).
+
+For technology competency, the accepted guiding evidence hierarchy is: (1) paid professional production experience; (2) paid professional development and implementation experience; (3) technology-specific professional certification; (4) substantial personal or open-source projects; (5) technology-specific academic coursework; (6) general academic degree; and (7) self-reported familiarity (DEC-036). This is not an inflexible scoring formula. Consider depth, responsibility, complexity, recency and demonstrated accomplishments. Certification is technology-specific knowledge evidence, not automatic satisfaction of professional experience requirements.
+
+### 5.10 Review outcome
+
+Section 5 is reviewed. Accepted principles are recorded in DEC-031–036; proposed principles and unresolved detailed decisions remain explicitly identified in the BRR, ADR and ODR. Section 6 — Employment Barrier Analysis is next. Phase 1 remains in progress.
+
 ## 6. Employment barrier analysis — Pending detailed review
 
 Identify evidence-backed or possible barriers: missing mandatory credentials, weak terminology, generic résumé, poor descriptions of accomplishments, adjacent industry experience, career transitions, title mismatch, compensation mismatch, perceived overqualification and application strategy. Recommend truthful résumé improvements, measurable accomplishments, transferable evidence, credential investigation, networking or direct outreach. Distinguish documented facts from hypotheses; do not infer discriminatory hiring or penalize protected characteristics.
@@ -225,4 +253,4 @@ Proposed primary metric: qualified application-to-interview conversion rate. Sup
 
 ## 13. Project establishment — Working identity; remaining details pending
 
-Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.3 captures the conversation, not a production release. Section 5 is next for review. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.
+Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.4 captures the conversation, not a production release. Section 5 is reviewed and Section 6 is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.

@@ -1,6 +1,6 @@
 # Business Requirements Register (BRR)
 
-**Version 0.3 — 2026-12-30**
+**Version 0.4 — 2026-12-30**
 
 Status key: A = accepted user requirement or explicitly agreed principle; P = proposed; A/P = accepted core, proposed detail. Requirements derived from accepted scope are labeled accordingly; individual IDs were generally introduced by the assistant as proposals. No implementation or acceptance test has yet been executed.
 
@@ -40,6 +40,33 @@ Status key: A = accepted user requirement or explicitly agreed principle; P = pr
 | JM-008 | Keep shared, candidate-independent requisition analysis separate from candidate-specific eligibility, relevance, competitiveness, barriers and application recommendations. | A |
 | JM-009 | Protect candidate identity and profile information when jobs and job analyses are shared; do not disclose one candidate's information to other candidates. | P |
 | JM-010 | Reevaluate only affected candidates when candidate data or relevant equivalency inputs change; reuse job analysis unless requisition content or analysis methodology requires job reanalysis. | A |
+| JM-011 | Treat the master candidate profile as authoritative for substantiated qualifications. | A |
+| JM-012 | Assess selected-resume alignment to those qualifications independently. | A |
+| JM-013 | Do not reduce actual qualification assessment because a resume is deficiently written. | A |
+| JM-014 | Compare profile evidence and resume presentation requirement by requirement. | P |
+| JM-015 | Distinguish qualification gaps from resume-presentation gaps. | A |
+| JM-016 | Identify unsupported or overstated resume claims. | P |
+| JM-017 | Identify substantiated qualifications omitted from a selected resume. | P |
+| JM-018 | Recommend resume changes grounded in substantiated qualifications. | P |
+| JM-019 | Independently reevaluate resume alignment under defined rules. | P |
+| JM-020 | Independently evaluate experience duration, recency, proficiency and responsibility level. | A |
+| JM-021 | Do not treat duration alone as proof of competency. | A |
+| JM-022 | Track historical experience usage periods. | P |
+| JM-023 | Define how overlapping experience periods are calculated. | P |
+| JM-024 | Distinguish historical from current proficiency. | P |
+| JM-025 | Associate responsibilities with the applicable experience period. | P |
+| JM-026 | Identify missing or insufficient experience-period information. | P |
+| JM-027 | Evaluate industry experience independently. | A |
+| JM-028 | Evaluate business-domain experience independently from industry experience. | A |
+| JM-029 | Use directional equivalency percentages for industry experience. | A |
+| JM-030 | Use directional equivalency percentages for business-domain experience; forward and reverse percentages can differ. | A |
+| JM-031 | Preserve the distinction between industry and business domain in assessment. | A |
+| JM-032 | Distinguish paid professional experience from academic, personal, training and other experience types. | A |
+| JM-033 | Treat technology-specific professional certifications as technology competency evidence. | A |
+| JM-034 | Prioritize paid professional experience in the guiding technology evidence hierarchy. | A |
+| JM-035 | Do not let a certification automatically satisfy mandatory professional experience requirements. | A |
+| JM-036 | Evaluate the quality, depth and context of experience. | P |
+| JM-037 | Define differentiated weighting for types/quality of competency evidence. | P |
 
 ## Job discovery and ingestion (JD)
 
@@ -102,6 +129,40 @@ Under DEC-017, the Job Analysis Agent produces candidate-independent technology 
 | TE-022 | Support reevaluation using updated relationships. | P |
 
 DEC-008 additionally establishes the four TR classifications as structured agent output rather than compulsory manual classification. DEC-009 establishes administrator management. The detailed workflow for approval and access remains open.
+
+## Industry/domain equivalency (IE)
+
+| ID | Requirement | Status |
+|---|---|---|
+| IE-001 | Provide administrator management of industry equivalencies. | P |
+| IE-002 | Provide administrator management of business-domain equivalencies. | P |
+| IE-003 | Define factors and criteria for industry/domain equivalency assessments. | P |
+| IE-004 | Version and audit industry/domain equivalency records. | P |
+| IE-005 | Define how industry/domain equivalencies apply to a specific requisition. | P |
+
+Administrator technology and skill equivalency management is accepted (AUTH-007, TE-014–017); extending the equivalency repositories to industry and business domain is accepted in principle by DEC-033, while these detailed administrator functions remain proposed. Factors, weighting, governance and physical database structure remain open.
+
+## Education and credential rules (EQ)
+
+| ID | Requirement | Status |
+|---|---|---|
+| EQ-001 | Apply explicit education and credential qualification rules. | A |
+| EQ-002 | Distinguish mandatory and preferred education/credential requirements. | A |
+| EQ-003 | Do not let percentage equivalency override an employer's mandatory education/credential rule. | A |
+| EQ-004 | Apply only employer-permitted substitutions when satisfying a stated requirement. | A |
+| EQ-005 | Evaluate credential status, including validity and expiration. | A |
+| EQ-006 | Evaluate employer-acceptable credential alternatives. | A |
+| EQ-007 | Define configurable education/credential rules. | P |
+| EQ-008 | Define verification evidence for education and credentials. | P |
+| EQ-009 | Define treatment of credentials obtainable before employment. | P |
+| EQ-010 | Define treatment of credentials obtainable after employment. | P |
+| EQ-011 | Evaluate academic education and workplace experience independently. | A |
+| EQ-012 | Do not automatically convert degrees into years of workplace experience. | A |
+| EQ-013 | Do not infer competency solely from a degree or certification. | A |
+| EQ-014 | Limit employer-permitted substitutions to satisfying the stated requirement. | A |
+| EQ-015 | Preserve actual candidate experience independently of any substitution. | A |
+
+EQ-001–006 and EQ-011–015 reflect DEC-034–035. Configuration, verification and timing details in EQ-007–010 remain proposed.
 
 ## Equivalency factors (EF)
 
@@ -173,7 +234,7 @@ AUTH-019–025 record the accepted Cognito configuration and role policy. Exact 
 
 ## Other requirements not yet assigned IDs
 
-The original user requirements for relevance analysis, candidate-facing profile entry, recommendations, tailored résumé assistance and targeted cover-letter authoring remain accepted project scope. Sections 5–13 contain proposed detailed functions; formal IDs and acceptance criteria will be allocated during section-by-section review rather than invented now. Discovery and ingestion now have JD identifiers above, with proposal/acceptance statuses recorded individually.
+Candidate-facing profile entry, recommendations, tailored résumé assistance and targeted cover-letter authoring remain accepted project scope. Detailed functions for sections not yet reviewed remain proposed; formal IDs and acceptance criteria will be allocated during section-by-section review. Discovery and ingestion have JD identifiers above, with proposal/acceptance statuses recorded individually.
 
 ## Validation notes
 

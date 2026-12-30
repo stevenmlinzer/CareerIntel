@@ -1,6 +1,6 @@
 # Architectural Decision Register (ADR)
 
-**Version 0.3 — 2026-12-30**
+**Version 0.4 — 2026-12-30**
 
 IDs are CareerIntel-local and do not refer to any other project's ADRs. Acceptance follows the conversation, including partially accepted principles. This register preserves unresolved details rather than treating related agreements as blanket approval.
 
@@ -166,6 +166,72 @@ Roles are mutually exclusive. Every authorized user belongs to exactly one of Ad
 
 Candidates may self-register and receive only the Candidate role by default. Public Administrator registration and self-promotion are prohibited. After initial bootstrap, an existing Administrator must create subsequent Administrators. Secure initial bootstrap and prevention of administrative lockout remain open.
 
+## DEC-026 — Independent Eligibility, Relevance and Competitiveness Assessments
+
+**Status:** Proposed.
+
+Assess eligibility, relevance and competitiveness as distinct dimensions. Do not represent competitiveness as an interview probability. Consider individual technologies and professional skills, industry and business-domain experience, education and credentials, responsibility alignment, experience duration, recency, proficiency, career preferences, compensation and work arrangements. The detailed scope, measures and aggregation remain open; no score or formula is accepted by this proposal.
+
+## DEC-027 — Directional Professional Skill Equivalency
+
+**Status:** Proposed; administrator skill-equivalency functionality already accepted.
+
+Assess directional equivalency between professional skills as a proposed framework. The existing accepted administrator skill-equivalency functionality does not approve detailed skill assessment criteria, percentages, weighting, governance or scoring.
+
+## DEC-028 — Mandatory Eligibility Separate from Weighted Scoring
+
+**Status:** Proposed.
+
+Evaluate mandatory eligibility separately from weighted scoring. This remains a proposal and must not silently be treated as accepted based on previous eligibility-first illustrations. See ODR for the interaction with existing TR classifications and DEC-001.
+
+## DEC-029 — Confirmed Gaps Versus Unknown Information
+
+**Status:** Proposed.
+
+Distinguish a confirmed qualification gap from unknown, missing or unsubstantiated information. Missing information alone is not proof that the candidate lacks a qualification. Evidence standards and effects on scoring or review remain open.
+
+## DEC-030 — Assessment Confidence Independent of Match Scores
+
+**Status:** Proposed.
+
+Maintain confidence in an assessment independently of match, relevance, competitiveness or equivalency percentages. Define confidence scales, evidence and downstream use during detailed design. Technology-equivalency confidence already remains distinct from its percentage under DEC-011.
+
+## DEC-031 — Authoritative Master Profile and Independent Resume Alignment
+
+**Status:** Accepted.
+
+The master candidate profile is authoritative for substantiated qualifications. Independently assess how a selected resume presents those qualifications. A poorly written resume must not reduce the actual qualification assessment, and a well-written resume must not inflate qualifications. Detailed classifications for qualification, presentation, evidence, terminology, underrepresentation and overrepresentation gaps remain proposed.
+
+## DEC-032 — Independent Experience Dimensions
+
+**Status:** Accepted.
+
+Independently evaluate total experience, recency, proficiency and level of responsibility; no dimension substitutes for another. Historical experience periods, overlapping-period calculation, current versus historical proficiency, period-specific responsibilities and scoring methodologies remain proposed or open.
+
+## DEC-033 — Independent Industry and Business-Domain Equivalency
+
+**Status:** Accepted.
+
+Evaluate industry experience and business-domain experience independently and distinguish the two. Use directional equivalency percentages; forward and reverse percentages can differ. Extend the proposed administrator portal to technology, professional skill, industry and business-domain equivalency repositories. Assessment factors, weighting, governance and physical database structure remain open.
+
+## DEC-034 — Explicit Education and Credential Qualification Rules
+
+**Status:** Accepted.
+
+Education and professional credentials use explicit qualification and substitution rules, not percentage equivalency alone. Mandatory degrees, certifications and occupational licenses must be satisfied according to employer requirements. Evaluate credential validity, expiration and acceptable alternatives.
+
+## DEC-035 — Academic Education and Workplace Experience Are Separate
+
+**Status:** Accepted.
+
+Do not automatically convert academic degrees or certifications into years of workplace experience, proficiency, management experience or responsibility. Employer-authorized substitutions apply only to satisfying the stated requirement. Preserve and assess actual candidate experience independently.
+
+## DEC-036 — Technology Competency Evidence Hierarchy
+
+**Status:** Accepted.
+
+Use the following as a guiding evidence hierarchy, not an inflexible scoring formula: (1) paid professional production experience; (2) paid professional development and implementation experience; (3) technology-specific professional certification; (4) substantial personal or open-source projects; (5) technology-specific academic coursework; (6) general academic degree; (7) self-reported familiarity. Consider depth, responsibility, complexity, recency and demonstrated accomplishments. Technology-specific certifications evidence knowledge but do not automatically satisfy professional experience requirements.
+
 ## Status summary
 
 | Decision | Register status |
@@ -195,3 +261,14 @@ Candidates may self-register and receive only the Candidate role by default. Pub
 | DEC-023 | Accepted |
 | DEC-024 | Accepted |
 | DEC-025 | Accepted |
+| DEC-026 | Proposed |
+| DEC-027 | Proposed; administrator skill-equivalency functionality accepted |
+| DEC-028 | Proposed |
+| DEC-029 | Proposed |
+| DEC-030 | Proposed |
+| DEC-031 | Accepted |
+| DEC-032 | Accepted |
+| DEC-033 | Accepted |
+| DEC-034 | Accepted |
+| DEC-035 | Accepted |
+| DEC-036 | Accepted |

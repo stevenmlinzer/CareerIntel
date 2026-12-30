@@ -1,6 +1,6 @@
 # Project Development Plan
 
-**Version 0.3 — 2026-12-30**
+**Version 0.4 — 2026-12-30**
 
 ## Accepted methodology (DEC-012)
 
@@ -24,8 +24,8 @@ The phases are accepted. Output descriptions are planning elaborations. No dates
 | 2 Architecture | Accepted as working baseline; detailed revisions proposed |
 | 3 Candidate profile | Revised, under review; clearance, technology and responsibility requirements added |
 | 4 Discovery and ingestion | Reviewed; detailed proposals remain open |
-| 5 Relevance and competitiveness | Revised; accepted equivalency/classification principles; detailed scoring pending |
-| 6 Employment barriers | Pending |
+| 5 Relevance and competitiveness | Reviewed; accepted principles DEC-031–036; proposed principles and detailed decisions remain in ODR |
+| 6 Employment barriers | Next for review |
 | 7 Résumé intelligence | Pending |
 | 8 Cover letter | Pending |
 | 9 Dashboard | Pending |
@@ -34,11 +34,11 @@ The phases are accepted. Output descriptions are planning elaborations. No dates
 | 12 Success metrics | Pending |
 | 13 Project establishment | Working identity; remaining details pending |
 
-Next original section to review: Section 5. Section 4's detailed source, ingestion, identity, versioning, lifecycle and implementation decisions remain tracked as open; review does not make those proposals accepted.
+Next original section to review: Section 6 — Employment Barrier Analysis. Section 4's detailed source, ingestion, identity, versioning, lifecycle and implementation decisions remain tracked as open; review does not make those proposals accepted. Section 5's scoring and other detailed questions are tracked in the ODR; the section review does not approve the proposed DEC-026–030.
 
 The accepted development environment is EC2 with a Mac using VS Code Remote SSH (DEC-013). Section 4's accepted shared-repository and analysis-reuse principles (DEC-017) and reevaluation outcomes (DEC-018) are Phase 1 requirements; their implementation details remain deferred.
 
-Version 0.3 adds accepted cross-cutting authentication, user management and mutually exclusive role permissions (DEC-019, DEC-023–025), candidate-directed application decisions and employment outcome reporting (DEC-020–022). These are Phase 1 requirements; Cognito integration, authorization enforcement and related implementation details remain unresolved or proposed as recorded in the BRR/ODR. Phase 1 remains in progress; Section 5 remains next for review.
+Version 0.4 records the Section 5 review and DEC-026–036. It preserves accepted principles separately from proposed assessment frameworks and unresolved scoring/design choices. Version 0.3's accepted cross-cutting authentication, user management and mutually exclusive role permissions (DEC-019, DEC-023–025), candidate-directed application decisions and employment outcome reporting (DEC-020–022) remain unchanged. These are Phase 1 requirements; Cognito integration, authorization enforcement and related implementation details remain unresolved or proposed as recorded in the BRR/ODR. Phase 1 remains in progress; Section 6 is next for review.
 
 ## Original functional delivery roadmap (proposed)
 
