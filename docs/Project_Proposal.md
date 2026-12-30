@@ -1,0 +1,188 @@
+# Project Proposal
+
+**CareerIntel v0.1 — 2026-12-30**
+
+## 1. Project vision — Accepted
+
+Build an agentic AI system that discovers job requisitions on the web, ingests them, analyzes relevance to a candidate's actual background and constraints, recommends further actions, and assists with applications. A candidate-facing website captures information; the system helps select or tailor a résumé and author a closely matched cover letter for each application.
+
+Existing recommendations often rely on keywords and ignore barriers to interviews. The objective is meaningful interviews from qualified applications, not application volume. The system should answer: Is the candidate qualified? Competitive? What barriers might prevent an interview? How can experience be presented more effectively? Is applying worthwhile?
+
+Initial use case: the user's own job search. Future multi-candidate support is proposed. No assumption that rejection reasons are known; distinguish evidence from hypotheses.
+
+## 2. High-level architecture — Accepted as working baseline
+
+The conceptual flow is candidate web portal → agent orchestrator → logical agent responsibilities → deterministic rules and validation → persistent data. Agent responsibilities need not be separately deployed services.
+
+| Logical component | Responsibility |
+|---|---|
+| Candidate Web Portal | Profile, resumes, priorities, preferences, exclusions |
+| Agent Orchestrator | Coordinate workflows, state and handoffs |
+| Job Discovery Agent | Find and retrieve requisitions |
+| Job Analysis Agent | Extract requirements, responsibilities, alternatives and evidence; classify technology requirements in structured output (DEC-008) |
+| Candidate Matching Agent | Assess eligibility, relevance and competitiveness |
+| Barrier Analysis Agent | Identify qualification gaps and possible application barriers |
+| Résumé Agent | Select and tailor truthful résumé content |
+| Cover Letter Agent | Prepare targeted narrative |
+| Employer Research Agent | Research employer and role context |
+| Feedback Agent | Analyze application outcomes |
+| Technology Equivalency responsibility | Look up directional relationships, interpret context, propose unknown relationships; a dedicated agent is proposed, not mandated |
+| Deterministic layer | Apply eligibility rules, bounded calculations, validation and data integrity |
+| Persistent data layer | Profiles, jobs, technology relationships, evidence, applications, outcomes |
+| Administrator Portal | Create and maintain master technology equivalencies (DEC-009) |
+
+The repository is independent of candidate profiles, individual requisitions and application code. Keep candidate-specific overrides separate from master values as proposed in DEC-010. Deployment boundaries, data schemas, authentication and agent contracts are deferred.
+
+## 3. Candidate profile — Revised, under review
+
+The master professional profile is broader than a résumé. It should record qualifications, disqualifications, career goals and explicit exclusions.
+
+| Category | Information |
+|---|---|
+| Professional history | Employers, positions, dates and actual responsibilities |
+| Accomplishments | Measurable results, achievements and evidence |
+| Technical skills | Individual technology inventory, proficiency and experience |
+| Transferable skills | Leadership, management and communication |
+| Education | Degrees, coursework |
+| Credentials | Certifications and licenses |
+| Security clearances | Current and previous level, access, status and dates |
+| Career objectives | Desired roles and transitions |
+| Compensation | Desired and minimum pay |
+| Geography | Location, commute and relocation |
+| Work preferences | Remote, hybrid, on-site and travel |
+| Employment preferences | Full-time, part-time, consulting |
+| Career challenges | Gaps, transitions and potential overqualification |
+| Eligibility constraints | Requirements the candidate cannot satisfy |
+| Candidate exclusions | Positions the candidate does not wish to pursue |
+| Application history | Applications, interviews and rejections |
+| Supporting evidence | Projects, portfolios, publications and demonstrated work |
+
+### 3.1 Clearance and exclusions
+
+User requirement: represent requisitions for which a candidate would not be considered, especially no current military/government clearance, TS (Top Secret), TS/SCI, and expired clearances. Capture structured level (none, Confidential, Secret, TS), SCI eligibility/access (current, previous, none, unknown), status (current, inactive, expired, revoked, unknown), previously held clearances, sponsor type (military, agency, contractor), relevant dates, polygraph type if relevant, and willingness to obtain, accept sponsorship or pursue reinstatement (yes/no/conditional). Do not assume a former clearance can be reinstated. Distinguish clearance eligibility from access; treat Public Trust separately. These detailed fields are proposed.
+
+Proposed constraint types: hard disqualification (unmet mandatory requirement), hard exclusion (candidate choice), soft constraint (conditional). Candidate-defined criteria should be configurable rather than hardcoded: compensation, location, travel, licenses, degrees, military experience, authorization/sponsorship, employers, industries and work types. Missing data is not automatically disqualifying.
+
+| Example for a candidate without active clearance | Proposed outcome |
+|---|---|
+| Active Secret, TS, TS/SCI or TS/SCI with polygraph required | Disqualified if genuinely mandatory |
+| Ability to obtain clearance; employer sponsorship | Potentially eligible |
+| Prior clearance preferred; inactive clearance acceptable | Evaluate history and exact wording |
+| Clearance preferred but optional | Continue analysis |
+| Public Trust | Separate evaluation |
+| Ambiguous clearance wording | Investigate / clarify |
+| No clearance required | Proceed |
+
+DEC-001 proposes eligibility-first assessment; final exclusion workflow remains open, especially possible human review.
+
+### 3.2 Granular technical competency
+
+The user requires technology-by-technology analysis. Use an extensible taxonomy: languages (Python, Java, C#, JavaScript, TypeScript, COBOL); frameworks (React, Angular, FastAPI, Django, Spring Boot); cloud platforms and services (AWS, Azure, Google Cloud, EC2, S3, Lambda, Bedrock); databases; AI/LLMs/RAG and SDKs; containers/orchestration; DevOps; operating systems; enterprise applications; architecture; integration; security; methodologies; industry-specific technologies.
+
+Each technology record should contain technology/version, duration, first and last used, proficiency, experience type (professional, academic, personal project, training), production experience, responsibility, scale, certifications, evidence and willingness to continue. Years alone do not determine proficiency.
+
+Proposed scale: 0 none; 1 awareness; 2 foundational; 3 practitioner (independent routine work); 4 advanced (complex problems/design); 5 expert (deep expertise, optimization, technical guidance). Proficiency is separate from organizational seniority. Exact scale is not yet approved.
+
+### 3.3 Responsibilities and scope
+
+User requirement: compare the candidate's actual responsibilities with those sought by the employer independently of technology matching. Do not infer actual authority solely from job titles.
+
+Proposed classifications: R1 contributor; R2 independent contributor; R3 senior contributor; R4 technical lead; R5 architect; R6 manager; R7 director; R8 executive. These represent responsibility types/scopes, not a strict hierarchy; multiple can apply.
+
+Capture hands-on development, system design, architecture, technical decision authority, technical leadership, people management, project/program management, financial accountability, strategy, stakeholders, vendors, customers, governance, operations, executive communication and business development. Scope indicators include direct/indirect reports, teams/projects/programs, budgets/revenue, system complexity and users, geographic/organizational reach, decision authority, regulatory complexity, frequency and recency.
+
+Distinguish responsibilities previously/currently performed from those desired, acceptable or avoided. Overqualification should not automatically disqualify: a candidate may deliberately seek a less demanding role or return to hands-on work. Underqualification and overqualification are assessed by evidence and candidate goals, not title alone.
+
+## 4. Job discovery and ingestion — Pending detailed review
+
+Proposed sources: employer career sites, public job boards, applicant tracking systems, job recommendation emails, uploaded files, user-entered URLs and pasted descriptions. Find original employer postings when possible. Identify duplicates, expired postings, potentially fraudulent postings, conflicting requirements and repeatedly advertised jobs. Prefer authorized APIs, permitted methods and publicly accessible postings; some boards restrict scraping. Discovery scope, frequency, sources, access permissions and deduplication rules are not finalized.
+
+## 5. Job relevance and competitiveness — Revised, core additions accepted; scoring open
+
+Separate eligibility (mandatory requirements), relevance (qualifications and objectives), and competitiveness (demonstrable suitability). Do not represent a match score as a measured probability of interview.
+
+Assess individual technologies, proficiency, duration, recency, production context, transferability, responsibility alignment and scope, industry, credentials, career alignment, compensation, work arrangements and résumé alignment. Each assessment needs evidence and explanation. Earlier illustrative overall score (82/100) and technical score (85%) are examples only; granular technology and responsibility assessment replaces the single opaque technology score.
+
+### 5.1 Technology-specific matching
+
+Extract each technology requirement, mandatory/preferred status, wording, years, proficiency and role context. Compare independently; identify exact, equivalent, transferable, partially transferable, missing or unknown experience. E.g., Python 8 years vs 5 required; AWS 5 vs 3; Docker 3 vs 2; REST APIs 10 vs 5; Kubernetes 1 vs 3; Terraform/PostgreSQL preferred and met; Azure preferred with no documented experience. Investigate whether equivalent experience is accepted. An alternative cannot override a genuinely strict eligibility criterion.
+
+### 5.2 Directional technology equivalency — Accepted principle
+
+Source = candidate's demonstrated technology; target = employer's requested technology. Baseline percentage measures transferable knowledge/skills, not an interview probability or literal years of direct experience. Each direction can differ. Example: TypeScript → JavaScript 95%, reverse 85%; C++ → C 90%, reverse 60%; C# ↔ Java 80% in this illustrative example. Other illustrative values: Java required from Python 55%, from Kotlin 85%; Oracle Database required from PostgreSQL 80%; SQL Server required from Oracle 75%; AWS required from Azure 70%; Azure required from Google Cloud 70%; React required from Angular 60%; FastAPI required from Flask 75%; Jenkins required from GitHub Actions 75%; Docker required from Kubernetes is context dependent; Kubernetes required from Docker 40%; REST required from SOAP 45%; OpenAI Agents SDK required from LangGraph 65%. Values are unvalidated, not approved defaults.
+
+Forward/reverse values may be maintained independently; no automatic reverse inference. Non-transitivity is a proposed safeguard, not an accepted rule: A→B and B→C must not automatically determine A→C without evaluation.
+
+Five accepted assessment factors (DEC-011): relative learning curve, breadth of functionality, shared concepts, specialized skills, and ecosystem differences (libraries, frameworks, tools, runtimes, deployment). Factors apply in each direction to agent and administrator assessments. Context matters: Java/C# design patterns may transfer much more readily than runtime optimization or framework-specific development. Factor weights, scoring, aggregate formula, override authority and validation are open for detailed design.
+
+### 5.3 Requisition-specific requirements — Accepted classification principle
+
+The Job Analysis Agent produces structured output, not manual per-technology entry.
+
+| ID | Employer's wording | Effective requirement assessment for alternative experience |
+|---|---|---|
+| TR-01 | Only requested technology acceptable | Alternative does not satisfy; 0% requirement satisfaction; underlying baseline retained |
+| TR-02 | Requested technology, no explicit substitution language | Baseline equivalency |
+| TR-03 | Requested technology preferred, another acceptable | Above baseline and below 100%; agent determines adjustment |
+| TR-04 | Either technology equally acceptable | 100% transferability for the technology selection requirement |
+
+Example: C# → Java baseline 80%; specific Java = 80%; Java preferred and C# acceptable = e.g., 92%; Java or C# = 100%. Exclusive Java without direct experience = 0% requirement satisfaction, 80% intrinsic equivalency; mandatory eligibility fails if strict. Even 100% selection transferability does not imply experience duration, proficiency or scope is satisfied. Ambiguity and mandatory status are separate dimensions; exact wording and evidence retained.
+
+Proposed bounded model: T = E + (1 − E) × A, where E is baseline, A is agent-determined adjustment strictly between 0 and 1 for TR-03, and T is effective transferability; E=.80, A=.60 gives .92. Deterministic layer performs calculation and validation. Edge case E=100% or rounding to 100% under TR-03 is unresolved. This formula is not approved.
+
+Illustrative structured output fields: required_technology, candidate_technology, requirement_classification (TR-03), requirement_mandatory, baseline_equivalency (80), effective_transferability (92), equivalency_source (administrator_approved), equivalency_record_id (TE-0001), equivalency_version, confidence, requisition_evidence, rationale, human_review_required. Exact schema and confidence thresholds deferred.
+
+Illustrative unweighted technology report:
+
+| Requirement | Candidate | Baseline | Effective |
+|---|---|---:|---:|
+| Java; C# acceptable | C# | 80% | 92% |
+| AWS or Azure | Azure | 70% | 100% |
+| PostgreSQL | Oracle | 80% | 80% |
+| React preferred; Angular acceptable | Angular | 60% | 85% |
+| Docker | Docker | 100% | 100% |
+| Kubernetes | Docker | 40% | 40% |
+| REST APIs | REST APIs | 100% | 100% |
+| Unweighted average | Illustrative only | 75.7% | 85.3% |
+
+### 5.4 Administrator equivalency management — Accepted capability
+
+Authorized administrator can add and maintain master equivalency relationships without code changes. Proposed functions: search, add technology, independent forward/reverse percentages, optional symmetric entry, rationale, review, edit, deactivate and historical audit. Proposed fields: ID, source, target, baseline %, category, type, direction, shared competencies, differences, rationale, source, confidence, approval status, version, last review and active status. Confidence is separate from equivalency percentage.
+
+Unknown relationships: proposed agent-generated provisional value with rationale and admin review queue; permanent approval reserved to authorized administrator. Provisional scoring policy open. Candidate can review/override individual job assessments; master changes are a distinct administrator action (DEC-010 proposed). Optional review for unambiguous/known relationships; proposed exception-based or configurable HITL for low confidence, ambiguity, unknown relationship, disqualification and repository changes. No mandatory manual classification of every technology. Decision gates for final exclusions and approval are unresolved.
+
+### 5.5 Independent responsibility assessment
+
+Compare actual versus required dimensions and scale. Example for Director of Enterprise Architecture: candidate may exceed architecture and technical leadership requirements while lacking people management or financial accountability. Evaluate gaps and whether they are mandatory, and career preference. A proposed 0–5 responsibility-dimension chart was illustrative only; definitions and weighting are open. Technical proficiency, title and seniority are not proxies for management or budget authority.
+
+## 6. Employment barrier analysis — Pending detailed review
+
+Identify evidence-backed or possible barriers: missing mandatory credentials, weak terminology, generic résumé, poor descriptions of accomplishments, adjacent industry experience, career transitions, title mismatch, compensation mismatch, perceived overqualification and application strategy. Recommend truthful résumé improvements, measurable accomplishments, transferable evidence, credential investigation, networking or direct outreach. Distinguish documented facts from hypotheses; do not infer discriminatory hiring or penalize protected characteristics.
+
+## 7. Résumé intelligence — Pending detailed review
+
+Map requisition requirements to verified master-profile evidence and selected existing résumés. Generate position-specific ATS-friendly résumé, summary, accomplishments and skill section, including alternatives. Example: replace a generic team statement with a specific cross-functional delivery statement only if the candidate confirms it is accurate. Never fabricate achievements, skills, history, credentials or metrics. Save versions per requisition; human verifies proposed changes.
+
+## 8. Cover letter generation — Pending detailed review
+
+Use the job requisition, master candidate profile, selected résumé, employer research, gaps and candidate's motivation to create a targeted narrative explaining fit and value. Avoid generic or invented claims. Save each letter as a job-specific version alongside the résumé. Candidate review/approval before submission is proposed; automated submission policy remains open.
+
+## 9. Candidate dashboard — Pending detailed review
+
+Proposed dashboard: discovered/recommended jobs, applications, interviews, prioritized opportunities showing employer, role, match/evidence and next action; pipeline stages under evaluation, preparing, submitted, interviewing, offers. Identify disqualified/excluded or uncertain opportunities for review as proposed. Example actions: apply, tailor résumé, investigate gap, deprioritize. Prior dashboard numerical counts and match scores were synthetic only.
+
+## 10. Technology stack — Pending detailed review
+
+Preliminary recommendations, not technical decisions: Python/FastAPI backend; React/TypeScript frontend; OpenAI Agents SDK and OpenAI API; PostgreSQL with pgvector; Python document processing; AWS S3; Celery/Redis if needed; Docker; Cognito or equivalent; GitHub; AWS EC2/VS Code development and AWS deployment. Reuse familiar tooling where appropriate without coupling to any other project. Avoid unnecessary initial infrastructure.
+
+## 11. Development roadmap — Pending detailed review of delivery scope
+
+Original functional delivery sequence: candidate profile/master résumé, then ingestion/extraction, eligibility/relevance/barriers, targeted résumé/cover letter, automated discovery/email, tracking/employer research, feedback, then multi-user security/scalability. Prioritize reliable assessment before large-scale discovery. This is a proposed feature roadmap, distinct from the seven accepted development methodology phases in the Development Plan (DEC-012).
+
+## 12. Success metrics — Pending detailed review
+
+Proposed primary metric: qualified application-to-interview conversion rate. Supporting measures: recommendation precision, mandatory requirement identification accuracy, gap analysis accuracy, elapsed application-preparation time, résumé modification acceptance, generated document factual accuracy, interview-to-offer conversion. Calibrate on outcomes; employer rejection reasons are often unavailable. Denominators, targets, evaluation data and validation design remain open.
+
+## 13. Project establishment — Working identity; remaining details pending
+
+Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-user platform; human-in-the-loop operating model and candidate-reviewed applications proposed. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.1 captures the conversation, not a production release. Independent project with its own registers and documentation; no Claims Decision requirements carried over.

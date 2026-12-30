@@ -1,0 +1,50 @@
+# Open Decision Register (ODR)
+
+**Version 0.1 — 2026-12-30**
+
+All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
+
+## Five explicitly deferred equivalency decisions
+
+| ID | Open decision | Resolution stage |
+|---|---|---|
+| OD-001 | Relative weighting of the five EF factors; fixed vs technology-category or context-specific weights | Detailed functional design |
+| OD-002 | Individual factor scoring and calibration definitions | Detailed functional design |
+| OD-003 | Aggregate baseline calculation and bounds; treatment of missing inputs and uncertainty | Detailed functional design |
+| OD-004 | Administrator override of calculated equivalency; rationale and audit requirements | Detailed functional design |
+| OD-005 | Validation of agent-generated equivalencies; evidence, review, permitted provisional use | Detailed functional design; validation in testing |
+
+## Inconsistencies and unresolved interfaces
+
+| ID | Issue | Resolution stage |
+|---|---|---|
+| OD-006 | TR-01: earlier example called strict Java requirement 80% technical equivalency but later 0% requirement match. Both can coexist as separate fields; confirm exact effective score semantics and eligibility. | Detailed functional design |
+| OD-007 | TR-02: unspecified substitutions receive baseline; some language such as “Java required” may still be strictly mandatory. Distinguish actual mandatory criterion, explicit exclusion and ambiguity; do not silently convert all requirements to preferred. | Detailed functional design |
+| OD-008 | TR-03 must remain strictly above baseline and below 100%; baseline 100% makes that impossible and rounding can falsely reach 100%. Formula, precision and boundary rule open. | Detailed functional design |
+| OD-009 | Earlier architecture proposed dedicated Technology Equivalency Agent; DEC-008 assigns classification to Job Analysis Agent. Decide ownership of research, contextual equivalency, retrieval, adjustment and deterministic computation without duplicating responsibilities. | Technical architecture |
+| OD-010 | Earlier flow auto-excludes failed mandatory requirements; later proposed human review for final disqualification. Decide exception-based/configurable HITL, override permissions, evidence and how excluded jobs appear. | Detailed functional design |
+| OD-011 | Agent-generated unknown equivalency proposed to help provisional scoring before admin approval; also required human review before permanent approval. Decide how unvalidated values affect rankings and confidence. | Detailed functional design |
+| OD-012 | Administrator reverse-copy UI earlier offered symmetric values, later independent values. Independent directional relationships accepted; specify optional symmetric entry vs explicit independent approval and whether non-transitivity is adopted. | Detailed functional design |
+| OD-013 | Earlier example showed PostgreSQL → Oracle 80%; later report showed Oracle → PostgreSQL 80%. This is not evidence of validated symmetry. Examples are separate illustrative values; actual directions require separate approval. | Detailed functional design |
+| OD-014 | Examples varied in contextual equivalency and terminology, including Docker/Kubernetes, skill vs technology and generic vs framework-specific experience. Define canonical taxonomy and context model; do not treat examples as seed truth. | Detailed functional design / technical architecture |
+| OD-015 | R1–R8 labels appear ordered but the discussion says they are nonhierarchical; separately illustrated 0–5 dimension scores are undefined. Establish responsibility types, evidence, scales and comparisons. | Detailed functional design |
+| OD-016 | Proposed role permissions, candidate override and administrator governance are not fully accepted; determine owner, data access, auditing, versioning, deactivation, reevaluation and conflict resolution. | Detailed functional design / technical architecture |
+| OD-017 | Master baseline vs job-specific overrides: principle accepted, governance DEC-010 proposed. Confirm record identity, historical version retention, and audit details. | Detailed functional design / technical architecture |
+| OD-018 | Historical assistant UI mockups permit direct editing and save locally; not application implementations. Confirm portal workflows and validation. | Detailed functional design |
+
+## Further pending section decisions
+
+| ID | Decision / topic | Resolution stage |
+|---|---|---|
+| OD-019 | Candidate fields, proficiency scale, clearance categories/definitions, custom exclusions and missing-data handling | Phase 1 review / detailed functional design |
+| OD-020 | Eligibility rules, technical/relevance/competitiveness aggregation, mandatory vs preferred weights and recommendation thresholds | Detailed functional design |
+| OD-021 | Job source access, permitted ingestion, search cadence, freshness, duplicates, fraudulent posting criteria, original source attribution | Phase 1 review / detailed functional design |
+| OD-022 | Barrier hypotheses, evidence standards and actionable guidance | Phase 1 review / detailed functional design |
+| OD-023 | Résumé and letter versioning, formats, evidence verification, approval and whether/how applications are submitted | Phase 1 review / detailed functional design |
+| OD-024 | Dashboard, excluded-jobs visibility, pipeline and feedback workflows | Phase 1 review / detailed functional design |
+| OD-025 | Stack, hosting, authentication, data privacy/security, retention, agent orchestration and integration architecture | Technical architecture; establish requirements in Phase 1 |
+| OD-026 | Pilot scope, multi-user transition, deployment milestones and support | Phase 1 review / technical architecture |
+| OD-027 | Metric definitions, initial benchmarks, success thresholds, representative evaluation sets and acceptance-test design | Detailed functional design / testing |
+| OD-028 | Formal BRR IDs for sections 4 and 6–13 and outstanding nonfunctional requirements | Phase 1 review |
+
+Note: the conversation asked whether “six decisions” were deferred; there are five expressly listed scoring decisions plus the already accepted DEC-011 principle. Resolve the five during detailed design, not after implementation. Calibration may follow testing/pilot.

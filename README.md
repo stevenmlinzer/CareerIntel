@@ -1,0 +1,28 @@
+# CareerIntel — Career Intelligence
+
+**Version:** 0.1 | **Baseline date:** 2026-12-30 | **Status:** Phase 1 — in progress
+
+CareerIntel is an independent agentic job-search and application intelligence project. Its purpose is to increase meaningful interviews from qualified, targeted applications, rather than maximize applications or keyword matches. The first pilot is intended to support one candidate; a multi-candidate platform is a proposed future direction.
+
+This is a documentation baseline, not an implemented application, and does not establish a connection to Claims Decision. No code, database, job crawling, or live candidate records are included.
+
+## Documentation map
+
+| File | Purpose |
+|---|---|
+| [Project_Proposal.md](docs/Project_Proposal.md) | All 13 original sections, with current revisions and status |
+| [Business_Requirements.md](docs/Business_Requirements.md) | CP, JM, TE and EF requirements and their approval status |
+| [Architectural_Decisions.md](docs/Architectural_Decisions.md) | DEC-001 through DEC-012 |
+| [Open_Decisions.md](docs/Open_Decisions.md) | Deferred questions, unresolved conflicts and resolution stages |
+| [Development_Plan.md](docs/Development_Plan.md) | Seven accepted development phases and proposed functional delivery roadmap |
+| [Change_Log.md](docs/Change_Log.md) | Conversation-derived history and baseline changes |
+
+The empty src/ and tests/ directories reserve space for future implementation. Markdown is the editable source; the Word version is a consolidated snapshot of these files.
+
+## Governance
+
+Accepted means expressly agreed in the discussion, or a directly expressed user requirement. Proposed means suggested but not explicitly approved. Open means an unresolved decision. Illustrative examples are not specifications or validated metrics. A section-level acceptance does not automatically approve every subsequent detail. Where a decision is only partially accepted, its approved scope is stated explicitly.
+
+Continue reviewing the 13 sections individually; resolve applicable detailed functional decisions before writing component code. Update the registers and change log whenever a decision changes. Maintain CareerIntel identifiers and artifacts independently from any other project.
+
+**Source:** Current CareerIntel conversation; no external research, independent calibration, or implementation validation was performed for this baseline.
