@@ -1,6 +1,6 @@
 # Project Development Plan
 
-**Version 0.1 — 2026-12-30**
+**Version 0.2 — 2026-12-30**
 
 ## Accepted methodology (DEC-012)
 
@@ -23,7 +23,7 @@ The phases are accepted. Output descriptions are planning elaborations. No dates
 | 1 Vision | Accepted |
 | 2 Architecture | Accepted as working baseline; detailed revisions proposed |
 | 3 Candidate profile | Revised, under review; clearance, technology and responsibility requirements added |
-| 4 Discovery and ingestion | Pending |
+| 4 Discovery and ingestion | Reviewed; detailed proposals remain open |
 | 5 Relevance and competitiveness | Revised; accepted equivalency/classification principles; detailed scoring pending |
 | 6 Employment barriers | Pending |
 | 7 Résumé intelligence | Pending |
@@ -34,11 +34,13 @@ The phases are accepted. Output descriptions are planning elaborations. No dates
 | 12 Success metrics | Pending |
 | 13 Project establishment | Working identity; remaining details pending |
 
-Next original section to review: Section 4, unless user elects to revisit sections 3 or 5.
+Next original section to review: Section 5. Section 4's detailed source, ingestion, identity, versioning, lifecycle and implementation decisions remain tracked as open; review does not make those proposals accepted.
+
+The accepted development environment is EC2 with a Mac using VS Code Remote SSH (DEC-013). Section 4's accepted shared-repository and analysis-reuse principles (DEC-017) and reevaluation outcomes (DEC-018) are Phase 1 requirements; their implementation details remain deferred.
 
 ## Original functional delivery roadmap (proposed)
 
-This eight-step feature roadmap is not the seven-phase methodology; it is a potential sequencing of implementation work after applicable design decisions are resolved.
+This eight-step feature roadmap is not the seven-phase methodology; it is a potential sequencing of implementation work after applicable design decisions are resolved. Candidate-initiated discovery may contribute jobs to the shared repository before automated discovery is built; step 5 describes a potential later automated-discovery feature, not a prerequisite for JD-024.
 
 | Step | Feature deliverable |
 |---|---|

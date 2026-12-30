@@ -1,6 +1,6 @@
 # Open Decision Register (ODR)
 
-**Version 0.1 — 2026-12-30**
+**Version 0.2 — 2026-12-30**
 
 All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
 
@@ -38,13 +38,28 @@ All entries are open. The resolution stage is a planning designation, not a comm
 |---|---|---|
 | OD-019 | Candidate fields, proficiency scale, clearance categories/definitions, custom exclusions and missing-data handling | Phase 1 review / detailed functional design |
 | OD-020 | Eligibility rules, technical/relevance/competitiveness aggregation, mandatory vs preferred weights and recommendation thresholds | Detailed functional design |
-| OD-021 | Job source access, permitted ingestion, search cadence, freshness, duplicates, fraudulent posting criteria, original source attribution | Phase 1 review / detailed functional design |
+| OD-021 | Source permissions and authorized access by source type; permitted employer-site, ATS, job-board, email and manual-ingestion methods; source coverage, cadence, freshness and attribution | Phase 1 review / detailed functional design |
 | OD-022 | Barrier hypotheses, evidence standards and actionable guidance | Phase 1 review / detailed functional design |
 | OD-023 | Résumé and letter versioning, formats, evidence verification, approval and whether/how applications are submitted | Phase 1 review / detailed functional design |
 | OD-024 | Dashboard, excluded-jobs visibility, pipeline and feedback workflows | Phase 1 review / detailed functional design |
 | OD-025 | Stack, hosting, authentication, data privacy/security, retention, agent orchestration and integration architecture | Technical architecture; establish requirements in Phase 1 |
 | OD-026 | Pilot scope, multi-user transition, deployment milestones and support | Phase 1 review / technical architecture |
 | OD-027 | Metric definitions, initial benchmarks, success thresholds, representative evaluation sets and acceptance-test design | Detailed functional design / testing |
-| OD-028 | Formal BRR IDs for sections 4 and 6–13 and outstanding nonfunctional requirements | Phase 1 review |
+| OD-028 | Formal BRR IDs for sections 6–13 and outstanding nonfunctional requirements | Phase 1 review |
+
+## Discovery, shared analysis and reevaluation
+
+| ID | Open decision | Resolution stage |
+|---|---|---|
+| OD-029 | Canonical requisition identity across employer and board sources, duplicate confidence, requisition-to-posting relationships, version identity, version retention and source attribution. DEC-015 remains proposed; DEC-017 accepts a shared repository without prescribing these rules. | Detailed functional design / technical architecture |
+| OD-030 | What constitutes a material employer change that requires a new requisition version and job reanalysis, how changes are detected, and how source conflicts or corrections are resolved. | Detailed functional design |
+| OD-031 | Implementation of DEC-018 reevaluation triggers: affected-candidate selection, dependency tracking, invalidation, ordering, retries, notifications and audit of reevaluations. Do not duplicate work for duplicate discovery. | Detailed functional design / technical architecture |
+| OD-032 | Concurrency and consistency when multiple candidates or discovery sources create/update the same requisition, version or analysis; deduplication races and idempotency behavior. | Technical architecture |
+| OD-033 | Privacy and access boundaries for a shared repository: candidate identity/profile isolation, candidate-submitted material, shared job visibility, retention, consent and audit requirements. | Phase 1 requirements / technical architecture |
+| OD-034 | Credential management for permitted authenticated sources and email ingestion, including storage, access, rotation, revocation and handling of source-specific authorization. | Technical architecture |
+| OD-035 | Agent contracts and ownership between discovery, ingestion, Job Analysis Agent, Candidate Matching Agent and orchestration, including inputs, outputs, evidence, errors and version references. | Detailed functional design / technical architecture |
+| OD-036 | Administrator-managed source governance: onboarding, authorization verification, source status, permission changes, review and monitoring (DEC-016 remains proposed). | Detailed functional design |
+
+DEC-018 accepts reevaluation outcomes, not their execution mechanics. DEC-017 accepts shared job analysis and reuse, not a canonical identity algorithm, access model or architecture. These remain open. Do not finalize scoring formulas or implementation details in this Phase 1 update.
 
 Note: the conversation asked whether “six decisions” were deferred; there are five expressly listed scoring decisions plus the already accepted DEC-011 principle. Resolve the five during detailed design, not after implementation. Calibration may follow testing/pilot.

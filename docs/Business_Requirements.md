@@ -1,6 +1,6 @@
 # Business Requirements Register (BRR)
 
-**Version 0.1 — 2026-12-30**
+**Version 0.2 — 2026-12-30**
 
 Status key: A = accepted user requirement or explicitly agreed principle; P = proposed; A/P = accepted core, proposed detail. Requirements derived from accepted scope are labeled accordingly; individual IDs were generally introduced by the assistant as proposals. No implementation or acceptance test has yet been executed.
 
@@ -36,6 +36,43 @@ Status key: A = accepted user requirement or explicitly agreed principle; P = pr
 | JM-004 | Identify potential responsibility overqualification and underqualification. | P |
 | JM-005 | Do not infer competency or responsibility solely from titles. | A/P |
 | JM-006 | Provide supporting evidence for technology and responsibility assessments. | P |
+| JM-007 | Produce an independent candidate assessment for each candidate using a shared job analysis. | A |
+| JM-008 | Keep shared, candidate-independent requisition analysis separate from candidate-specific eligibility, relevance, competitiveness, barriers and application recommendations. | A |
+| JM-009 | Protect candidate identity and profile information when jobs and job analyses are shared; do not disclose one candidate's information to other candidates. | P |
+| JM-010 | Reevaluate only affected candidates when candidate data or relevant equivalency inputs change; reuse job analysis unless requisition content or analysis methodology requires job reanalysis. | A |
+
+## Job discovery and ingestion (JD)
+
+JD-001–JD-020 are proposed capabilities. They describe intended discovery and ingestion behavior; they do not grant permission to access a source or approve a specific source, cadence, schema or implementation.
+
+| ID | Requirement | Status |
+|---|---|---|
+| JD-001 | Discover potential job requisitions through web discovery. | P |
+| JD-002 | Support discovery from employer career websites and their applicant tracking system pages. | P |
+| JD-003 | Support job-board discovery only where source access and use are authorized. | P |
+| JD-004 | Ingest job-alert or recommendation messages from email. | P |
+| JD-005 | Let a candidate submit a job manually by URL, uploaded file or pasted description. | P |
+| JD-006 | Provide configurable candidate discovery preferences, including relevant role, skill, location, work arrangement and other search criteria. | P |
+| JD-007 | Record source provenance for each discovery and ingested posting, including available source and capture details. | P |
+| JD-008 | Preserve the original requisition content as captured, subject to source permissions and retention decisions. | P |
+| JD-009 | Maintain a separately identifiable normalized requisition representation derived from source content. | P |
+| JD-010 | Detect repeated or likely duplicate discoveries, associate them with the same requisition when appropriate, and identify recurring or renewed advertisements. | P |
+| JD-011 | Establish canonical requisition identity across sources and captures. | P |
+| JD-012 | Retain requisition version history when captured job content changes. | P |
+| JD-013 | Track posting lifecycle, including active, closed, expired, withdrawn, unavailable or under-review states. | P |
+| JD-014 | Track posting freshness and availability, and identify stale or unavailable source copies. | P |
+| JD-015 | Flag suspicious or potentially fraudulent postings for review without treating a signal as a definitive finding. | P |
+| JD-016 | Provide an administrator-managed catalog of discovery sources and their operational status. | P |
+| JD-017 | Represent source permissions, access restrictions and applicable usage conditions for managed sources. | P |
+| JD-018 | Preserve traceability from normalized fields and extracted requirements to original source evidence. | P |
+| JD-019 | Associate multiple discovery sources and candidate submissions with the relevant shared requisition and version. | P |
+| JD-020 | Configure discovery scope and operational controls, such as source coverage and search cadence, without assuming unrestricted access. | P |
+| JD-021 | Maintain a shared job repository available for reuse across candidates. | A |
+| JD-022 | Objectively analyze each unique requisition version once, with candidate-independent job analysis. | A |
+| JD-023 | Reuse the shared job analysis across candidates rather than duplicating job analysis for each candidate. | A |
+| JD-024 | Allow candidate-initiated discovery to contribute a job to the shared repository. | A |
+
+Under DEC-017, the Job Analysis Agent produces candidate-independent technology classifications; each candidate's experience and directional technology equivalencies are applied by the Candidate Matching Agent. JD-024 does not authorize automated access to a source. Candidate-data privacy and access controls remain proposed/open (JM-009, OD-033).
 
 ## Technology equivalency (TE)
 
@@ -78,9 +115,9 @@ DEC-008 additionally establishes the four TR classifications as structured agent
 
 Apply factors independently for each direction and to administrator- and agent-defined equivalencies, with documented rationale (DEC-011). Weighting and scoring not approved.
 
-## Requirements not yet assigned IDs
+## Other requirements not yet assigned IDs
 
-The original user requirements for web job discovery, requisition ingestion, relevance analysis, candidate-facing profile entry, recommendations, tailored résumé assistance and targeted cover-letter authoring are accepted project scope. Sections 4 and 6–13 contain proposed detailed functions; formal IDs and acceptance criteria will be allocated during section-by-section review rather than invented now.
+The original user requirements for relevance analysis, candidate-facing profile entry, recommendations, tailored résumé assistance and targeted cover-letter authoring remain accepted project scope. Sections 5–13 contain proposed detailed functions; formal IDs and acceptance criteria will be allocated during section-by-section review rather than invented now. Discovery and ingestion now have JD identifiers above, with proposal/acceptance statuses recorded individually.
 
 ## Validation notes
 

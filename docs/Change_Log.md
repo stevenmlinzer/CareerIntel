@@ -1,8 +1,10 @@
 # Change Log
 
-**Baseline:** v0.1 — 2026-12-30
+**Current version:** v0.2 — 2026-12-30
 
-This chronology follows conversational sequence, not individual message timestamps. No prior file version or repository existed in the discussion. All entries are consolidated into the initial documentation baseline.
+**Previous baseline:** v0.1 — 2026-12-30
+
+This chronology follows conversational sequence, not individual message timestamps. The initial documentation baseline was v0.1; this log records the v0.2 update as sequence 13.
 
 | Sequence | Change | Result / status |
 |---|---|---|
@@ -18,11 +20,13 @@ This chronology follows conversational sequence, not individual message timestam
 | 10 | Accept seven-phase development sequence and three project registers. | DEC-012 accepted; Phase 1 in progress |
 | 11 | Ask whether proposal is written separately. | Documentation plan proposed; discussion had not been consolidated |
 | 12 | Request package with 13 sections, registers, README, plan and change log; ZIP and Word, version 0.1. | This documentation baseline prepared |
+| 13 | Update documentation to v0.2; establish the EC2/Remote SSH/GitHub working environment (DEC-013); review Section 4 and record shared job-analysis principles and reevaluation behavior (DEC-017–018, JD-001–024, JM-007–010). | Section 4 reviewed; detailed proposals remain open; Section 5 next; Phase 1 continues |
 
 ## Editorial and verification notes
 
 - Original illustrative UI mockups are represented by functional descriptions, fields and examples rather than executable prototypes.
 - Approval scope and inconsistencies are recorded explicitly in ADR and ODR, including strict eligibility vs score, missing approval mechanics, formula edge cases, and the two distinct development sequences.
 - No sample equivalency percentage, scoring formula, technology stack or feature roadmap is promoted to approved production configuration.
-- No external research, coding, live job discovery, platform deployment or integration occurred.
+- No external research, application-code changes, live job discovery, platform deployment or integration occurred for this documentation revision.
+- The v0.2 update does not implement source access, shared-repository behavior, job analysis or reevaluation. Proposed discovery/ingestion requirements and open implementation decisions remain explicitly labeled.
 - Future revisions should record date, change, decision/requirement IDs, approval status and rationale.

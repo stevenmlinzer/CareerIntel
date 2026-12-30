@@ -1,6 +1,6 @@
 # Project Proposal
 
-**CareerIntel v0.1 — 2026-12-30**
+**CareerIntel v0.2 — 2026-12-30**
 
 ## 1. Project vision — Accepted
 
@@ -93,9 +93,31 @@ Capture hands-on development, system design, architecture, technical decision au
 
 Distinguish responsibilities previously/currently performed from those desired, acceptable or avoided. Overqualification should not automatically disqualify: a candidate may deliberately seek a less demanding role or return to hands-on work. Underqualification and overqualification are assessed by evidence and candidate goals, not title alone.
 
-## 4. Job discovery and ingestion — Pending detailed review
+## 4. Job discovery and ingestion — Reviewed; detailed proposals remain open
 
-Proposed sources: employer career sites, public job boards, applicant tracking systems, job recommendation emails, uploaded files, user-entered URLs and pasted descriptions. Find original employer postings when possible. Identify duplicates, expired postings, potentially fraudulent postings, conflicting requirements and repeatedly advertised jobs. Prefer authorized APIs, permitted methods and publicly accessible postings; some boards restrict scraping. Discovery scope, frequency, sources, access permissions and deduplication rules are not finalized.
+Discovery, ingestion and analysis are distinct responsibilities (proposed DEC-014). Discovery locates potential opportunities and records where/how they were found; ingestion captures and preserves requisition content; analysis extracts and classifies job requirements. These conceptual boundaries do not prescribe separate deployed agents or technical components. The accepted shared-repository and reuse principles are DEC-017.
+
+### 4.1 Proposed discovery sources and preferences
+
+Proposed discovery channels include public web discovery, employer career websites and applicant tracking system pages, job boards only where access and use are authorized, job-alert/recommendation emails, and candidate-submitted URLs, files or pasted job descriptions. Prefer the original employer posting when it can be identified. Follow source terms, permissions, and applicable access restrictions; no source is approved merely because it is publicly reachable. Candidate discovery preferences should be configurable, potentially including role/title, skills, industry, geography, work arrangement, compensation, employment type, travel and exclusions. These details, source coverage, search cadence and preference controls remain proposed.
+
+An administrator-managed catalog of discovery sources is proposed (DEC-016). Candidate-initiated discovery is accepted as a way to contribute a job to the shared repository (JD-024); it does not imply authorization to access the source by automated means. Candidate identity handling and privacy controls remain open (JM-009, OD-033).
+
+### 4.2 Proposed ingestion, provenance and lifecycle
+
+For each captured requisition, retain the available original posting content and a separately identifiable normalized representation. Record source provenance such as source URL/name, employer or ATS, discovery channel, capture time and relevant source identifiers. Preserve source evidence so extracted/normalized fields can be traced to the original; the schema and retention policy remain open.
+
+The proposed canonical job repository would deduplicate repeated discoveries, retain source associations, and maintain version history when a posting changes. Distinguish a unique requisition and its versions from separate requisitions that happen to share an employer, title or text. Track posting lifecycle states such as active, closed, expired, withdrawn, unavailable and under review; define source-of-truth and transition rules during detailed design. A posting withdrawal should update status and candidate recommendation without erasing its history (accepted behavior under DEC-018).
+
+Proposed detection includes duplicate or near-duplicate postings, repeated/renewed advertisements, material requirement changes, stale or unavailable postings, conflicting source copies and suspicious or potentially fraudulent postings. Suspicion is an investigation signal, not a definitive fraud finding. Administrator management of source catalog entries and source status is proposed; permissions, review workflow and monitoring behavior are unresolved.
+
+### 4.3 Accepted shared analysis behavior
+
+The shared job repository, objective job analysis once per unique requisition version, reuse of that analysis across candidates, and contribution from candidate-initiated discovery are accepted (DEC-017, JD-021–024). The Job Analysis Agent's technology classifications are candidate-independent. The Candidate Matching Agent separately uses each candidate's experience and directional technology equivalencies; eligibility, relevance, competitiveness, barriers and application recommendations remain candidate-specific. Triggered reevaluation behavior is in DEC-018 and JM-010. These accepted principles do not approve a canonical identity algorithm, version detection method, scoring formula, access model or implementation design.
+
+### 4.4 Review outcome
+
+Section 4 has been reviewed for conceptual scope and acceptance status. The detailed discovery, source, ingestion, identity, versioning, lifecycle and suspicious-posting functions above remain proposed unless marked accepted. Resolve outstanding details in the ODR before implementation. Section 5 is next for review; the project remains in Phase 1.
 
 ## 5. Job relevance and competitiveness — Revised, core additions accepted; scoring open
 
@@ -173,7 +195,7 @@ Proposed dashboard: discovered/recommended jobs, applications, interviews, prior
 
 ## 10. Technology stack — Pending detailed review
 
-Preliminary recommendations, not technical decisions: Python/FastAPI backend; React/TypeScript frontend; OpenAI Agents SDK and OpenAI API; PostgreSQL with pgvector; Python document processing; AWS S3; Celery/Redis if needed; Docker; Cognito or equivalent; GitHub; AWS EC2/VS Code development and AWS deployment. Reuse familiar tooling where appropriate without coupling to any other project. Avoid unnecessary initial infrastructure.
+Preliminary recommendations, not technical decisions: Python/FastAPI backend; React/TypeScript frontend; OpenAI Agents SDK and OpenAI API; PostgreSQL with pgvector; Python document processing; AWS S3; Celery/Redis if needed; Docker; Cognito or equivalent; GitHub; AWS deployment. EC2 as the primary development environment, with a Mac using VS Code Remote SSH, is accepted separately in DEC-013. Reuse familiar tooling where appropriate without coupling to any other project. Avoid unnecessary initial infrastructure.
 
 ## 11. Development roadmap — Pending detailed review of delivery scope
 
@@ -185,4 +207,4 @@ Proposed primary metric: qualified application-to-interview conversion rate. Sup
 
 ## 13. Project establishment — Working identity; remaining details pending
 
-Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-user platform; human-in-the-loop operating model and candidate-reviewed applications proposed. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.1 captures the conversation, not a production release. Independent project with its own registers and documentation; no Claims Decision requirements carried over.
+Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-user platform; human-in-the-loop operating model and candidate-reviewed applications proposed. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.2 captures the conversation, not a production release. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.
