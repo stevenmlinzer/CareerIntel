@@ -1,6 +1,6 @@
 # Architectural Decision Register (ADR)
 
-**Version 0.7 — 2026-12-31**
+**Version 0.8 — 2026-12-31**
 
 IDs are CareerIntel-local and do not refer to any other project's ADRs. Acceptance follows the conversation, including partially accepted principles. This register preserves unresolved details rather than treating related agreements as blanket approval.
 
@@ -334,6 +334,42 @@ Maintain requisition-specific cover-letter version history and preserve previous
 
 Generate an initial cover-letter draft automatically using substantiated candidate information and the requisition. Ask targeted questions when additional candidate input can improve personalization. Incorporate candidate-confirmed motivation and relevant accomplishments. Offer newly disclosed qualifications for inclusion in the master profile rather than silently modifying it. Allow candidate review and revision.
 
+## DEC-054 — Action-Oriented Candidate Dashboard
+
+**Status:** Accepted principle; implementation details proposed.
+
+Provide a role-specific candidate dashboard that presents actionable opportunity summaries, supporting evidence and candidate-directed actions. Layout, prioritization rules and detailed controls remain open.
+
+## DEC-055 — Candidate-Controlled Discovery and Evaluation Execution
+
+**Status:** Proposed.
+
+Allow candidates to initiate discovery, evaluation and reevaluation runs and inspect run status and results. Reuse objective, candidate-independent job analyses while preserving candidate-specific assessments and history.
+
+## DEC-056 — Candidate Application Pipeline and Task Management
+
+**Status:** Proposed.
+
+Provide candidate-specific application lifecycle and task management, including preparation, submission, interview and follow-up activities, while preserving separate requisition and application status.
+
+## DEC-057 — Independent Career Improvement Dashboard
+
+**Status:** Proposed; consistent with accepted DEC-041.
+
+Provide a career improvement dashboard separate from the job evaluation dashboard. It may summarize recurring barriers and development opportunities but shall not automatically alter individual job qualification assessments.
+
+## DEC-058 — Configurable Notifications and Dashboard Preferences
+
+**Status:** Accepted for opportunity sorting; remaining details proposed.
+
+Support candidate-configurable opportunity sorting and dashboard preferences. Notification methods, frequency and related controls remain open.
+
+## DEC-059 — Action-First Default Dashboard and Candidate-Controlled Prioritization
+
+**Status:** Accepted.
+
+The default candidate dashboard shall prioritize actionable tasks, pending application preparation, upcoming interviews and newly identified relevant opportunities. Candidates may independently sort opportunities by relevance, competitiveness, posting date, compensation and other supported criteria. Sorting shall not modify underlying assessments or scores.
+
 ## Status summary
 
 | Decision | Register status |
@@ -391,3 +427,9 @@ Generate an initial cover-letter draft automatically using substantiated candida
 | DEC-051 | Proposed |
 | DEC-052 | Proposed |
 | DEC-053 | Accepted |
+| DEC-054 | Accepted principle; implementation details proposed |
+| DEC-055 | Proposed |
+| DEC-056 | Proposed |
+| DEC-057 | Proposed |
+| DEC-058 | Accepted for opportunity sorting; remaining details proposed |
+| DEC-059 | Accepted |

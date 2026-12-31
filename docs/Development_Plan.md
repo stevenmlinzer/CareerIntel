@@ -1,6 +1,6 @@
 # Project Development Plan
 
-**Version 0.7 — 2026-12-31**
+**Version 0.8 — 2026-12-31**
 
 ## Accepted methodology (DEC-012)
 
@@ -28,17 +28,17 @@ The phases are accepted. Output descriptions are planning elaborations. No dates
 | 6 Employment barriers | Reviewed; detailed proposals remain open; DEC-037–040 proposed and DEC-041 accepted |
 | 7 Résumé intelligence | Reviewed; detailed proposals remain open; DEC-042–046 proposed and DEC-047 accepted |
 | 8 Cover letter | Reviewed; detailed proposals remain open; DEC-048–052 proposed and DEC-053 accepted |
-| 9 Dashboard | Next for review |
-| 10 Technology stack | Pending |
+| 9 Dashboard | Reviewed; detailed proposals remain open; DEC-054–057 proposed and DEC-058–059 accepted |
+| 10 Technology stack | Next for review |
 | 11 Roadmap | Pending |
 | 12 Success metrics | Pending |
 | 13 Project establishment | Working identity; remaining details pending |
 
-Next original section to review: Section 9 — Candidate Dashboard. Sections 4 through 8 remain reviewed with detailed proposals and unresolved decisions tracked in the ODR. Section 8 adds accepted hybrid generation and candidate-confirmation safeguards while detailed research, quality, disclosure, templates, export and reevaluation decisions remain open.
+Next original section to review: Section 10 — Technology Stack. Sections 4 through 9 remain reviewed with detailed proposals and unresolved decisions tracked in the ODR. Section 9 adds accepted action-first prioritization and candidate-controlled sorting without changing underlying assessments.
 
 The accepted development environment is EC2 with a Mac using VS Code Remote SSH (DEC-013). Section 4's accepted shared-repository and analysis-reuse principles (DEC-017) and reevaluation outcomes (DEC-018) are Phase 1 requirements; their implementation details remain deferred.
 
-Version 0.7 records the Section 8 review and DEC-048–053. DEC-048–052 and CL-001–018 remain proposed; DEC-053 and CL-019–021 are accepted. The master profile, resume truthfulness/privacy, candidate selection and existing workflow safeguards remain unchanged. Phase 1 remains in progress; Section 9 is next for review.
+Version 0.8 records the Section 9 review and DEC-054–059. DEC-054–057 and CD-001–019 remain proposed; DEC-058–059 and CD-020–022 are accepted. Action-first prioritization and candidate-controlled sorting are accepted without changing underlying assessments. Phase 1 remains in progress; Section 10 is next for review.
 
 ## Original functional delivery roadmap (proposed)
 

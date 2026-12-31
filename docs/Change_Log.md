@@ -1,10 +1,10 @@
 # Change Log
 
-**Current version:** v0.7 — 2026-12-31
+**Current version:** v0.8 — 2026-12-31
 
-**Previous baseline:** v0.6 — 2026-12-31
+**Previous baseline:** v0.7 — 2026-12-31
 
-This chronology follows conversational sequence, not individual message timestamps. The initial documentation baseline was v0.1; sequence 13 records v0.2, sequence 14 records v0.3, sequence 15 records v0.4, sequence 16 records v0.5, sequence 17 records v0.6 and sequence 18 records v0.7.
+This chronology follows conversational sequence, not individual message timestamps. The initial documentation baseline was v0.1; sequence 13 records v0.2, sequence 14 records v0.3, sequence 15 records v0.4, sequence 16 records v0.5, sequence 17 records v0.6, sequence 18 records v0.7 and sequence 19 records v0.8.
 
 | Sequence | Change | Result / status |
 |---|---|---|
@@ -26,6 +26,7 @@ This chronology follows conversational sequence, not individual message timestam
 | 16 | Update documentation to v0.5; review Section 6; add proposed DEC-037–040 and accepted DEC-041; extend the BRR with EB-001–018; expand ODR barrier and career-improvement decisions; update architecture and status. | Section 6 reviewed; Section 7 — Resume Intelligence next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
 | 17 | Update documentation to v0.6; review Section 7; add proposed DEC-042–046 and accepted DEC-047; extend the BRR with RI-001–020; expand ODR resume selection, parsing, templates, validation, workflow, versioning, scoring, ATS and export decisions. | Section 7 reviewed; Section 8 — Cover Letter Generation next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
 | 18 | Update documentation to v0.7; review Section 8; add proposed DEC-048–052 and accepted DEC-053; extend the BRR with CL-001–021; expand ODR cover-letter research, quality, questions, disclosure, templates, export, validation, versioning and reevaluation decisions. | Section 8 reviewed; Section 9 — Candidate Dashboard next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
+| 19 | Update documentation to v0.8; review Section 9; add proposed DEC-054–057 and accepted DEC-058–059; extend the BRR with CD-001–022; expand ODR dashboard layout, prioritization, filters, thresholds, run controls, notifications, workflow, metrics, accessibility and responsive design. | Section 9 reviewed; Section 10 — Technology Stack next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
 
 ## Editorial and verification notes
 
@@ -39,4 +40,5 @@ This chronology follows conversational sequence, not individual message timestam
 - The v0.5 update is documentation-only. It records Section 6 proposals and acceptance statuses, retains unresolved barrier and career-improvement detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
 - The v0.6 update is documentation-only. It records Section 7 proposals and acceptance statuses, retains unresolved resume-intelligence detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
 - The v0.7 update is documentation-only. It records Section 8 proposals and acceptance statuses, retains unresolved cover-letter detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
+- The v0.8 update is documentation-only. It records Section 9 proposals and acceptance statuses, retains unresolved dashboard detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
 - Future revisions should record date, change, decision/requirement IDs, approval status and rationale.

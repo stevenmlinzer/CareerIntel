@@ -1,6 +1,6 @@
 # Open Decision Register (ODR)
 
-**Version 0.7 — 2026-12-31**
+**Version 0.8 — 2026-12-31**
 
 All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
 
@@ -153,3 +153,17 @@ The role model, candidate-initiated application choice, separate requisition/app
 | OD-092 | Factual validation and resume consistency, including evidence thresholds, source precedence, unsupported claim handling and candidate correction. | Detailed functional design |
 | OD-093 | Cover letter versioning and application traceability, including immutable submitted copies, requisition association, retention and comparison. | Detailed functional design |
 | OD-094 | Reevaluation rules for cover letters, including relevant input changes, affected versions, notification and candidate approval of revised drafts. | Detailed functional design |
+
+## Section 9 candidate dashboard
+
+| ID | Open decision | Resolution stage |
+|---|---|---|
+| OD-095 | Dashboard layout, role-specific navigation, information density and placement of opportunity, task and action summaries. | Detailed functional design |
+| OD-096 | Action-prioritization rules, including urgency, deadlines, pending preparation, upcoming interviews and newly relevant opportunities. | Detailed functional design |
+| OD-097 | Default dashboard filters, scope and candidate preference behavior, including treatment of excluded and uncertain requisitions. | Detailed functional design |
+| OD-098 | Scoring thresholds and display rules for eligibility, relevance, competitiveness and candidate-directed sorting. Sorting must not change underlying assessments. | Detailed functional design |
+| OD-099 | Candidate-initiated run controls, scheduling, cancellation, retry, partial/failure handling and reuse of objective job analyses. | Detailed functional design / technical architecture |
+| OD-100 | Notification methods and frequency, including in-app, email and configurable alerts for changed requisitions, outdated assessments and required actions. | Detailed functional design |
+| OD-101 | Application workflow details, task ownership, status transitions, interview/follow-up activities and synchronization with requisition status. | Detailed functional design |
+| OD-102 | Dashboard metric definitions, denominators, time ranges and search-performance or employment-outcome reporting. | Detailed functional design / testing |
+| OD-103 | Accessibility and responsive-design requirements for candidate dashboard layouts and controls. | Phase 1 requirements / detailed functional design |

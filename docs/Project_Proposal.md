@@ -1,6 +1,6 @@
 # Project Proposal
 
-**CareerIntel v0.7 — 2026-12-31**
+**CareerIntel v0.8 — 2026-12-31**
 
 ## 1. Project vision — Accepted
 
@@ -331,9 +331,33 @@ Cover letters shall support Word, PDF, plain-text and email-body formats. Employ
 
 Section 8 is reviewed. DEC-048–052 and CL-001–018 remain proposed. DEC-053 and CL-019–021 are accepted. Section 9 — Candidate Dashboard is next. Phase 1 remains in progress.
 
-## 9. Candidate dashboard — Pending detailed review
+## 9. Candidate dashboard — Reviewed; detailed proposals remain open
 
-Proposed dashboard: discovered/recommended jobs, applications, interviews, prioritized opportunities showing employer, role, match/evidence and next action; pipeline stages under evaluation, preparing, submitted, interviewing, offers. Identify disqualified/excluded or uncertain opportunities for review as proposed. Example actions: apply, tailor résumé, investigate gap, deprioritize. Prior dashboard numerical counts and match scores were synthetic only.
+The candidate dashboard shall use role-specific navigation and present personalized, actionable opportunity summaries. The default dashboard shall prioritize actionable tasks, pending application preparation, upcoming interviews and newly identified relevant opportunities (DEC-059). Candidates may independently sort opportunities by relevance, competitiveness, posting date, compensation and other supported criteria; display ordering shall not modify underlying assessments or scores (DEC-058–059).
+
+### 9.1 Assessment, discovery and reevaluation
+
+Display eligibility, relevance and competitiveness independently, with detailed requisition assessments and supporting evidence. Preserve source references and assessment history. Provide candidate-initiated discovery, evaluation and reevaluation runs, with status and completed, partial or failed results. Reuse objective candidate-independent job analyses without hiding candidate-specific assessments.
+
+Provide configurable opportunity filters and sorting. Identify changed requisitions and outdated assessments. Allow access to uncertain and excluded requisitions for review rather than silently hiding them.
+
+### 9.2 Application pipeline and preparation
+
+Support each candidate's individual application lifecycle and task management, including pipeline stages for evaluation, preparation, submitted, interviewing and offers. Candidates shall be able to manage resume and cover-letter preparation, Go Forward, Defer and Decline decisions, upcoming tasks and actions requiring attention.
+
+Notifications and dashboard preferences shall be configurable, subject to unresolved method, frequency and default-policy decisions.
+
+### 9.3 Career improvement and outcomes
+
+Provide an independent career improvement dashboard consistent with DEC-041. It may present recurring barriers, development opportunities, search strategy and longer-term objectives without automatically changing individual job qualification assessments.
+
+Report employment outcomes and search-performance metrics for the candidate. Metrics, denominators and thresholds remain open.
+
+### 9.4 Isolation and review outcome
+
+Candidate-specific data, assessments, decisions and application history shall remain isolated from other candidates.
+
+Section 9 is reviewed. DEC-054–057 and CD-001–019 remain proposed. DEC-058–059 and CD-020–022 are accepted. Section 10 — Technology Stack is next. Phase 1 remains in progress.
 
 ### 9.1 Candidate application and employment workflow — Accepted
 
@@ -355,4 +379,4 @@ Proposed primary metric: qualified application-to-interview conversion rate. Sup
 
 ## 13. Project establishment — Working identity; remaining details pending
 
-Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.7 captures the conversation, not a production release. Sections 5, 6, 7 and 8 are reviewed; Section 9 — Candidate Dashboard is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.
+Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.8 captures the conversation, not a production release. Sections 5, 6, 7, 8 and 9 are reviewed; Section 10 — Technology Stack is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.

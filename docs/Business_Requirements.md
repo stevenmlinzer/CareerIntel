@@ -1,6 +1,6 @@
 # Business Requirements Register (BRR)
 
-**Version 0.7 — 2026-12-31**
+**Version 0.8 — 2026-12-31**
 
 Status key: A = accepted user requirement or explicitly agreed principle; P = proposed; A/P = accepted core, proposed detail. Requirements derived from accepted scope are labeled accordingly; individual IDs were generally introduced by the assistant as proposals. No implementation or acceptance test has yet been executed.
 
@@ -305,6 +305,33 @@ AUTH-019–025 record the accepted Cognito configuration and role policy. Exact 
 | CL-019 | Support hybrid automatic and interactive cover letter generation. | A |
 | CL-020 | Ask targeted candidate questions where additional input improves personalization. | A |
 | CL-021 | Require confirmation before adding newly disclosed qualifications to the master profile. | A |
+
+## Candidate dashboard (CD)
+
+| ID | Requirement | Status |
+|---|---|---|
+| CD-001 | Provide a personalized candidate dashboard. | P |
+| CD-002 | Display independent eligibility, relevance and competitiveness assessments. | P |
+| CD-003 | Provide detailed job assessments and supporting evidence. | P |
+| CD-004 | Provide configurable opportunity filters and sorting. | P |
+| CD-005 | Allow candidate-initiated CareerIntel runs. | P |
+| CD-006 | Show discovery and evaluation run status. | P |
+| CD-007 | Show completed, partial and failed run results. | P |
+| CD-008 | Support Go Forward, Defer and Decline decisions. | P |
+| CD-009 | Provide an individual application pipeline. | P |
+| CD-010 | Support resume and cover letter preparation. | P |
+| CD-011 | Identify actions requiring candidate attention. | P |
+| CD-012 | Support configurable notifications. | P |
+| CD-013 | Provide independent career improvement recommendations. | P |
+| CD-014 | Provide job search performance metrics. | P |
+| CD-015 | Support employment outcome reporting. | P |
+| CD-016 | Provide access to excluded and uncertain requisitions. | P |
+| CD-017 | Identify outdated assessments and changed requisitions. | P |
+| CD-018 | Isolate candidate-specific data. | P |
+| CD-019 | Provide source references and assessment history. | P |
+| CD-020 | Use an action-first default candidate dashboard. | A |
+| CD-021 | Allow candidate-configurable opportunity sorting. | A |
+| CD-022 | Keep display ordering independent of underlying assessment scores. | A |
 
 ## Other requirements not yet assigned IDs
 
