@@ -1,6 +1,6 @@
 # CareerIntel — Career Intelligence
 
-**Version:** 0.6 | **Baseline date:** 2026-12-31 | **Status:** Phase 1 — in progress
+**Version:** 0.7 | **Baseline date:** 2026-12-31 | **Status:** Phase 1 — in progress
 
 CareerIntel is an independent agentic job-search and application intelligence project. Its purpose is to increase meaningful interviews from qualified, targeted applications, rather than maximize applications or keyword matches. The first pilot is intended to support one candidate; a multi-candidate platform is a proposed future direction.
 
@@ -12,7 +12,7 @@ This is a documentation baseline, not an implemented application, and does not e
 |---|---|
 | [Project_Proposal.md](docs/Project_Proposal.md) | All 13 original sections, with current revisions and status |
 | [Business_Requirements.md](docs/Business_Requirements.md) | CP, JM, JD, TE, IE, EQ, EF, AUTH, EO and EB requirements and their approval status |
-| [Architectural_Decisions.md](docs/Architectural_Decisions.md) | DEC-001 through DEC-047 |
+| [Architectural_Decisions.md](docs/Architectural_Decisions.md) | DEC-001 through DEC-053 |
 | [Open_Decisions.md](docs/Open_Decisions.md) | Deferred questions, unresolved conflicts and resolution stages |
 | [Development_Plan.md](docs/Development_Plan.md) | Seven accepted development phases and proposed functional delivery roadmap |
 | [Change_Log.md](docs/Change_Log.md) | Conversation-derived history and baseline changes |
@@ -25,8 +25,8 @@ Accepted means expressly agreed in the discussion, or a directly expressed user 
 
 Authentication, user management and mutually exclusive Administrator/Candidate role-based access control are cross-cutting requirements. Accepted authentication architecture uses AWS Cognito User Pools in us-east-1 under the stevenmlinzer AWS account; detailed implementation questions remain in the registers.
 
-Continue reviewing the 13 sections individually; Sections 1–7 have been reviewed, with unresolved Section 7 details preserved in the ODR and Section 8 next. Resume tailoring and generation from substantiated master-profile information are accepted alternatives (DEC-047); detailed resume selection, parsing, templates, validation and export rules remain proposed. Resolve applicable detailed functional decisions before writing component code. Update the registers and change log whenever a decision changes. Maintain CareerIntel identifiers and artifacts independently from any other project. The candidate controls whether to Go Forward; that choice does not automatically submit an application.
+Continue reviewing the 13 sections individually; Sections 1–8 have been reviewed, with unresolved Section 8 details preserved in the ODR and Section 9 next. Hybrid cover letter generation is accepted (DEC-053); detailed research, quality, disclosure, template, export and reevaluation rules remain proposed. Resolve applicable detailed functional decisions before writing component code. Update the registers and change log whenever a decision changes. Maintain CareerIntel identifiers and artifacts independently from any other project. The candidate controls whether to Go Forward; that choice does not automatically submit an application.
 
 The accepted development environment is an EC2 instance, accessed from a Mac using VS Code Remote SSH. The GitHub repository is `stevenmlinzer/CareerIntel`; the verified project root is `/home/ubuntu/CareerIntel` (DEC-013).
 
-**Source:** Current CareerIntel conversation; no external research, independent calibration, or implementation validation was performed for this baseline. Version 0.6 records the Section 7 review, including resume tailoring/generation alternatives and proposed resume intelligence details; it does not provision Cognito or implement the application.
+**Source:** Current CareerIntel conversation; no external research, independent calibration, or implementation validation was performed for this baseline. Version 0.7 records the Section 8 review, including accepted hybrid cover letter generation and proposed personalization, quality, provenance and workflow details; it does not provision Cognito or implement the application.

@@ -1,6 +1,6 @@
 # Business Requirements Register (BRR)
 
-**Version 0.6 — 2026-12-31**
+**Version 0.7 — 2026-12-31**
 
 Status key: A = accepted user requirement or explicitly agreed principle; P = proposed; A/P = accepted core, proposed detail. Requirements derived from accepted scope are labeled accordingly; individual IDs were generally introduced by the assistant as proposals. No implementation or acceptance test has yet been executed.
 
@@ -279,6 +279,32 @@ AUTH-019–025 record the accepted Cognito configuration and role policy. Exact 
 | RI-018 | Identify potential master profile inconsistencies. | P |
 | RI-019 | Support tailoring existing resumes. | A |
 | RI-020 | Allow comparison and selection of generated alternatives. | A |
+
+## Cover letter generation (CL)
+
+| ID | Requirement | Status |
+|---|---|---|
+| CL-001 | Produce requisition-specific cover letters. | P |
+| CL-002 | Use substantiated master candidate profile information. | P |
+| CL-003 | Maintain consistency with the selected resume. | P |
+| CL-004 | Prioritize important employer requirements. | P |
+| CL-005 | Use verified employer research. | P |
+| CL-006 | Support candidate writing preferences. | P |
+| CL-007 | Incorporate candidate-provided motivation. | P |
+| CL-008 | Handle employment barriers appropriately. | P |
+| CL-009 | Prevent fabrication. | P |
+| CL-010 | Support candidate review, editing and approval. | P |
+| CL-011 | Provide independent cover letter quality assessment. | P |
+| CL-012 | Maintain requisition-specific version history. | P |
+| CL-013 | Preserve previously submitted letters. | P |
+| CL-014 | Identify reevaluation triggers. | P |
+| CL-015 | Support Word, PDF, plain-text and email-body formats. | P |
+| CL-016 | Respect employer-specific cover letter instructions. | P |
+| CL-017 | Prevent unauthorized sensitive information disclosure. | P |
+| CL-018 | Retain evidence and employer research provenance. | P |
+| CL-019 | Support hybrid automatic and interactive cover letter generation. | A |
+| CL-020 | Ask targeted candidate questions where additional input improves personalization. | A |
+| CL-021 | Require confirmation before adding newly disclosed qualifications to the master profile. | A |
 
 ## Other requirements not yet assigned IDs
 

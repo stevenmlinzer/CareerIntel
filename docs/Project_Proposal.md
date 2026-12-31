@@ -1,6 +1,6 @@
 # Project Proposal
 
-**CareerIntel v0.6 — 2026-12-31**
+**CareerIntel v0.7 — 2026-12-31**
 
 ## 1. Project vision — Accepted
 
@@ -269,7 +269,7 @@ Employment outcome feedback may inform reevaluation and career improvement analy
 
 ### 6.6 Review outcome
 
-Section 6 is reviewed. The detailed Section 6 design proposals above remain proposed unless explicitly accepted in DEC-041 or other accepted requirements. DEC-037–040 and EB-001–015 are proposed. DEC-041 and EB-016–018 establish accepted, independent job evaluation and career improvement functions. Section 7 — Résumé Intelligence is reviewed and Section 8 — Cover Letter Generation is next. Phase 1 remains in progress.
+Section 6 is reviewed. The detailed Section 6 design proposals above remain proposed unless explicitly accepted in DEC-041 or other accepted requirements. DEC-037–040 and EB-001–015 are proposed. DEC-041 and EB-016–018 establish accepted, independent job evaluation and career improvement functions. Section 7 — Résumé Intelligence is reviewed and Section 8 — Cover Letter Generation is reviewed. Section 9 — Candidate Dashboard is next. Phase 1 remains in progress.
 
 ## 7. Résumé intelligence — Reviewed; detailed proposals remain open
 
@@ -299,9 +299,37 @@ Resume alignment shall be reassessed independently after relevant changes. Prese
 
 Section 7 is reviewed. DEC-042–046 and RI-001–002, RI-005–008, RI-010–016 and RI-018 remain proposed. DEC-047, RI-003–004, RI-009, RI-017 and RI-019–020 are accepted. Section 8 — Cover Letter Generation is next. Phase 1 remains in progress.
 
-## 8. Cover letter generation — Pending detailed review
+## 8. Cover letter generation — Reviewed; detailed proposals remain open
 
-Use the job requisition, master candidate profile, selected résumé, employer research, gaps and candidate's motivation to create a targeted narrative explaining fit and value. Avoid generic or invented claims. Save each letter as a job-specific version alongside the résumé. Candidate review before submission is accepted (DEC-020); automated submission policy remains open.
+Generate requisition-specific cover letters from the master candidate profile, selected resume, shared requisition analysis, candidate matching, barrier analysis, employer research and candidate preferences. Requirement-specific content shall be prioritized so that relevant substantiated evidence is presented clearly and accurately.
+
+### 8.1 Evidence, research and personalization
+
+Employer research shall use verifiable source provenance and distinguish employer facts from interpretation or generated narrative. Transferable experience shall be represented accurately, with evidence and context rather than overstated equivalency.
+
+Employment barriers shall be handled appropriately and only with authorized use of relevant candidate information. Sensitive or personal details shall not be disclosed merely because they may appear in a candidate profile or barrier assessment.
+
+Candidate writing preferences may configure style, length, emphasis and motivation. A cover letter shall incorporate candidate-confirmed motivation and relevant accomplishments.
+
+### 8.2 Factual validation and quality
+
+Generated letters shall be factually validated and consistent with the selected resume and substantiated master-profile evidence. Fabrication, unsupported accomplishment or credential claims and contradictions with the selected resume shall be prevented.
+
+Cover letter quality shall be assessed independently from eligibility, qualification, resume alignment and application recommendation. Quality assessment shall not silently alter those assessments.
+
+### 8.3 Hybrid workflow, review and history
+
+CareerIntel shall automatically generate an initial draft using substantiated candidate information and the requisition. Where additional candidate input can improve personalization, it shall ask targeted questions. Newly disclosed qualifications shall be offered for inclusion in the master profile and shall not be added without candidate confirmation.
+
+Candidates shall review, revise and approve cover letters. Requisition-specific versions shall preserve history and previously submitted letters. Relevant input changes, including profile, resume, requisition, matching, barrier or employer-research changes, shall trigger reevaluation as defined.
+
+### 8.4 Formats and submission boundary
+
+Cover letters shall support Word, PDF, plain-text and email-body formats. Employer-specific cover-letter instructions shall be respected. Generation is separate from application submission; automated submission remains outside the generation workflow and requires separate authorization.
+
+### 8.5 Review outcome
+
+Section 8 is reviewed. DEC-048–052 and CL-001–018 remain proposed. DEC-053 and CL-019–021 are accepted. Section 9 — Candidate Dashboard is next. Phase 1 remains in progress.
 
 ## 9. Candidate dashboard — Pending detailed review
 
@@ -327,4 +355,4 @@ Proposed primary metric: qualified application-to-interview conversion rate. Sup
 
 ## 13. Project establishment — Working identity; remaining details pending
 
-Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.6 captures the conversation, not a production release. Sections 5, 6 and 7 are reviewed; Section 8 — Cover Letter Generation is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.
+Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.7 captures the conversation, not a production release. Sections 5, 6, 7 and 8 are reviewed; Section 9 — Candidate Dashboard is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.

@@ -1,6 +1,6 @@
 # Project Development Plan
 
-**Version 0.6 — 2026-12-31**
+**Version 0.7 — 2026-12-31**
 
 ## Accepted methodology (DEC-012)
 
@@ -27,18 +27,18 @@ The phases are accepted. Output descriptions are planning elaborations. No dates
 | 5 Relevance and competitiveness | Reviewed; accepted principles DEC-031–036; proposed principles and detailed decisions remain in ODR |
 | 6 Employment barriers | Reviewed; detailed proposals remain open; DEC-037–040 proposed and DEC-041 accepted |
 | 7 Résumé intelligence | Reviewed; detailed proposals remain open; DEC-042–046 proposed and DEC-047 accepted |
-| 8 Cover letter | Next for review |
-| 9 Dashboard | Pending |
+| 8 Cover letter | Reviewed; detailed proposals remain open; DEC-048–052 proposed and DEC-053 accepted |
+| 9 Dashboard | Next for review |
 | 10 Technology stack | Pending |
 | 11 Roadmap | Pending |
 | 12 Success metrics | Pending |
 | 13 Project establishment | Working identity; remaining details pending |
 
-Next original section to review: Section 8 — Cover Letter Generation. Sections 4, 5, 6 and 7 remain reviewed with detailed proposals and unresolved decisions tracked in the ODR. Section 7 preserves the master profile as the qualification authority and adds accepted resume tailoring/generation alternatives while detailed selection, parsing, templates, validation and export decisions remain open.
+Next original section to review: Section 9 — Candidate Dashboard. Sections 4 through 8 remain reviewed with detailed proposals and unresolved decisions tracked in the ODR. Section 8 adds accepted hybrid generation and candidate-confirmation safeguards while detailed research, quality, disclosure, templates, export and reevaluation decisions remain open.
 
 The accepted development environment is EC2 with a Mac using VS Code Remote SSH (DEC-013). Section 4's accepted shared-repository and analysis-reuse principles (DEC-017) and reevaluation outcomes (DEC-018) are Phase 1 requirements; their implementation details remain deferred.
 
-Version 0.6 records the Section 7 review and DEC-042–047. DEC-042–046 and RI-001–002, RI-005–008, RI-010–016 and RI-018 remain proposed; DEC-047 and RI-003–004, RI-009, RI-017 and RI-019–020 are accepted. Version 0.5's Section 6 principles and accepted independent job evaluation/career improvement functions remain unchanged. Phase 1 remains in progress; Section 8 is next for review.
+Version 0.7 records the Section 8 review and DEC-048–053. DEC-048–052 and CL-001–018 remain proposed; DEC-053 and CL-019–021 are accepted. The master profile, resume truthfulness/privacy, candidate selection and existing workflow safeguards remain unchanged. Phase 1 remains in progress; Section 9 is next for review.
 
 ## Original functional delivery roadmap (proposed)
 

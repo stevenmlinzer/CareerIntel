@@ -1,6 +1,6 @@
 # Open Decision Register (ODR)
 
-**Version 0.6 — 2026-12-31**
+**Version 0.7 — 2026-12-31**
 
 All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
 
@@ -139,3 +139,17 @@ The role model, candidate-initiated application choice, separate requisition/app
 | OD-083 | Presentation-gap scoring and prioritization, including whether/how gaps affect alignment scores, relevance and recommendations. | Detailed functional design |
 | OD-084 | ATS-compatible formatting and any permitted compatibility guidance, without unsupported ATS ranking or pass/fail claims. | Detailed functional design |
 | OD-085 | Word, PDF and plain-text export implementation, including fidelity, accessibility, security, metadata and validation. | Technical architecture / detailed functional design |
+
+## Section 8 cover letter generation
+
+| ID | Open decision | Resolution stage |
+|---|---|---|
+| OD-086 | Employer research sources, authorization, freshness, source ranking and required provenance for employer claims used in cover letters. | Detailed functional design |
+| OD-087 | Cover letter quality scoring, criteria, thresholds and how quality assessment remains independent from qualification and application recommendations. | Detailed functional design |
+| OD-088 | Candidate interview triggers, including which missing facts justify targeted questions, question timing, confirmation and handling of declined answers. | Detailed functional design |
+| OD-089 | Sensitive information disclosure rules, including which barrier, accessibility, compensation, clearance or personal details may be used and how candidate authorization is enforced. | Phase 1 requirements / detailed functional design |
+| OD-090 | Cover letter templates, writing styles and configurable emphasis, length and tone, including candidate customization and employer instruction precedence. | Detailed functional design |
+| OD-091 | Export-format implementation for Word, PDF, plain text and email body, including fidelity, security, metadata and content extraction. | Technical architecture / detailed functional design |
+| OD-092 | Factual validation and resume consistency, including evidence thresholds, source precedence, unsupported claim handling and candidate correction. | Detailed functional design |
+| OD-093 | Cover letter versioning and application traceability, including immutable submitted copies, requisition association, retention and comparison. | Detailed functional design |
+| OD-094 | Reevaluation rules for cover letters, including relevant input changes, affected versions, notification and candidate approval of revised drafts. | Detailed functional design |

@@ -1,6 +1,6 @@
 # Architectural Decision Register (ADR)
 
-**Version 0.6 — 2026-12-31**
+**Version 0.7 — 2026-12-31**
 
 IDs are CareerIntel-local and do not refer to any other project's ADRs. Acceptance follows the conversation, including partially accepted principles. This register preserves unresolved details rather than treating related agreements as blanket approval.
 
@@ -298,6 +298,42 @@ Reevaluate resume alignment independently from the master-profile qualification 
 
 Support both tailoring an existing resume and generating a new requisition-specific resume from substantiated master-profile information. Allow candidates to compare alternatives and select their preferred resume.
 
+## DEC-048 — Requisition-Specific, Evidence-Based Cover Letter Generation
+
+**Status:** Proposed.
+
+Generate a cover letter for the specific requisition using substantiated candidate evidence and the requisition's requirements. Prioritize requirement-specific content and preserve consistency with the selected resume.
+
+## DEC-049 — Employer Research and Candidate Personalization
+
+**Status:** Proposed.
+
+Use employer research and candidate preferences to personalize cover letters. Retain verifiable source provenance for employer claims and avoid unsupported employer motives or sensitive inferences.
+
+## DEC-050 — Independent Cover Letter Quality Assessment
+
+**Status:** Proposed.
+
+Assess cover letter quality independently from job qualification, resume alignment and application recommendation. Quality assessment shall not silently alter candidate qualifications or eligibility.
+
+## DEC-051 — Candidate Review and Approval of Cover Letters
+
+**Status:** Proposed.
+
+Require candidate review, revision and approval of cover letters. Preserve the candidate's authority to edit or reject generated content.
+
+## DEC-052 — Cover Letter Versioning and Application Traceability
+
+**Status:** Proposed.
+
+Maintain requisition-specific cover-letter version history and preserve previously submitted letters. Associate the approved and submitted version with its application where available.
+
+## DEC-053 — Hybrid Cover Letter Generation
+
+**Status:** Accepted.
+
+Generate an initial cover-letter draft automatically using substantiated candidate information and the requisition. Ask targeted questions when additional candidate input can improve personalization. Incorporate candidate-confirmed motivation and relevant accomplishments. Offer newly disclosed qualifications for inclusion in the master profile rather than silently modifying it. Allow candidate review and revision.
+
 ## Status summary
 
 | Decision | Register status |
@@ -349,3 +385,9 @@ Support both tailoring an existing resume and generating a new requisition-speci
 | DEC-045 | Proposed |
 | DEC-046 | Proposed |
 | DEC-047 | Accepted |
+| DEC-048 | Proposed |
+| DEC-049 | Proposed |
+| DEC-050 | Proposed |
+| DEC-051 | Proposed |
+| DEC-052 | Proposed |
+| DEC-053 | Accepted |
