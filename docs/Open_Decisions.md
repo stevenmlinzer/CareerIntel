@@ -1,6 +1,6 @@
 # Open Decision Register (ODR)
 
-**Version 0.4 — 2026-12-30**
+**Version 0.5 — 2026-12-31**
 
 All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
 
@@ -110,3 +110,18 @@ The role model, candidate-initiated application choice, separate requisition/app
 | OD-064 | DEC-036 ranks technology-specific certification above substantial personal/open-source projects in the guiding hierarchy, while JM-036–037 leave experience quality and evidence weighting proposed. Decide how the hierarchy interacts with depth, responsibility, complexity, recency and accomplishments; do not make it an inflexible score formula. | Detailed functional design |
 | OD-065 | Directional industry/domain percentages are accepted in principle (DEC-033), but their criteria, evidence, weighting and governance remain open; avoid treating any illustrative percentage as validated or symmetric. | Detailed functional design |
 | OD-066 | Mandatory credentials require employer-defined qualification/substitution rules (DEC-034–035), while timing of obtainable credentials, verification and configurable rules remain proposed. Define rule precedence and avoid applying substitutions beyond the stated requirement. | Detailed functional design |
+
+## Section 6 employment barriers and career improvement
+
+| ID | Open decision | Resolution stage |
+|---|---|---|
+| OD-067 | Barrier severity definitions and thresholds for critical, high, moderate, low and informational classifications, including how severity interacts with eligibility and recommendations. | Detailed functional design |
+| OD-068 | Evidence and confidence assessment for confirmed, supported, suspected and unknown barrier classifications, including evidence quality, minimum evidence, uncertainty and consequences. | Detailed functional design |
+| OD-069 | Remediation classifications and criteria for immediately addressable, short-term, long-term, conditional, not currently addressable and unknown, including candidate control and time horizons. | Detailed functional design |
+| OD-070 | Recurring barrier identification and aggregation across requisitions, including pattern thresholds, source retention, deduplication and treatment of corrected or dismissed barriers. | Detailed functional design |
+| OD-071 | Employment outcome analysis and attribution, including funnel metrics, association versus causation, feedback provenance and whether outcome data can alter barrier or application recommendations. | Detailed functional design |
+| OD-072 | Handling incomplete employer feedback, including silence, generic rejection, missing stages, contradictory feedback and confidence when the employer provides no reason. | Detailed functional design |
+| OD-073 | Career improvement recommendation methodology, including recurring-pattern selection, prioritization, action planning and independent reevaluation from job-specific qualifications. | Detailed functional design |
+| OD-074 | Candidate barrier review and override mechanisms, including correction, dismissal, supporting context, audit history, permitted changes and reevaluation triggers. | Detailed functional design |
+| OD-075 | Detailed separation of job evaluation and career improvement workflows, including shared authorized information, workflow handoffs, separate outputs and when each function is invoked. | Detailed functional design |
+| OD-076 | Career development and training recommendation criteria, including relevance, prerequisites, cost/time, credential evidence, recency, job-market needs and safeguards against automatically changing qualification assessments. | Detailed functional design |

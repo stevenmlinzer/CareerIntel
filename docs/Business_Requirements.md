@@ -1,6 +1,6 @@
 # Business Requirements Register (BRR)
 
-**Version 0.4 — 2026-12-30**
+**Version 0.5 — 2026-12-31**
 
 Status key: A = accepted user requirement or explicitly agreed principle; P = proposed; A/P = accepted core, proposed detail. Requirements derived from accepted scope are labeled accordingly; individual IDs were generally introduced by the assistant as proposals. No implementation or acceptance test has yet been executed.
 
@@ -231,6 +231,29 @@ AUTH-019–025 record the accepted Cognito configuration and role policy. Exact 
 | EO-003 | Define employment outcome attribution categories. | P |
 | EO-004 | Define employment outcome metrics and reporting. | P |
 | EO-005 | Decide whether employment acceptance suspends or pauses job discovery, including suspend/resume behavior. | P |
+
+## Employment barriers (EB)
+
+| ID | Requirement | Status |
+|---|---|---|
+| EB-001 | Identify candidate-specific employment barriers. | P |
+| EB-002 | Classify barriers by category. | P |
+| EB-003 | Assign severity independently of remediation difficulty. | P |
+| EB-004 | Distinguish confirmed, supported, suspected and unknown barriers. | P |
+| EB-005 | Provide supporting evidence. | P |
+| EB-006 | Distinguish qualification from presentation barriers. | P |
+| EB-007 | Evaluate potential overqualification and underqualification without automatic exclusion. | P |
+| EB-008 | Evaluate career transitions and experience gaps. | P |
+| EB-009 | Recommend barrier-specific corrective actions. | P |
+| EB-010 | Maintain barrier history. | P |
+| EB-011 | Identify recurring barriers across requisitions. | P |
+| EB-012 | Analyze application, interview and employment outcomes. | P |
+| EB-013 | Distinguish observed associations from proven reasons for unsuccessful applications. | P |
+| EB-014 | Permit candidates to review, correct or dismiss barrier assessments. | P |
+| EB-015 | Reevaluate barriers following relevant candidate information changes. | P |
+| EB-016 | Support independent career improvement analysis. | A |
+| EB-017 | Produce separate job-specific and career improvement assessments and recommendations. | A |
+| EB-018 | Prevent career improvement recommendations from automatically altering individual job qualification assessments. | A |
 
 ## Other requirements not yet assigned IDs
 

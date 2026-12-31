@@ -1,6 +1,6 @@
 # Architectural Decision Register (ADR)
 
-**Version 0.4 — 2026-12-30**
+**Version 0.5 — 2026-12-31**
 
 IDs are CareerIntel-local and do not refer to any other project's ADRs. Acceptance follows the conversation, including partially accepted principles. This register preserves unresolved details rather than treating related agreements as blanket approval.
 
@@ -232,6 +232,36 @@ Do not automatically convert academic degrees or certifications into years of wo
 
 Use the following as a guiding evidence hierarchy, not an inflexible scoring formula: (1) paid professional production experience; (2) paid professional development and implementation experience; (3) technology-specific professional certification; (4) substantial personal or open-source projects; (5) technology-specific academic coursework; (6) general academic degree; (7) self-reported familiarity. Consider depth, responsibility, complexity, recency and demonstrated accomplishments. Technology-specific certifications evidence knowledge but do not automatically satisfy professional experience requirements.
 
+## DEC-037 — Evidence-Based Employment Barrier Classification
+
+**Status:** Proposed.
+
+Classify candidate employment barriers from supporting evidence and distinguish confirmed, supported, suspected and unknown classifications. Identify barrier categories and requisition-specific effects without inferring protected characteristics or unsupported employer motives. Observed associations are not established reasons for unsuccessful applications.
+
+## DEC-038 — Independent Barrier Severity and Remediation Assessment
+
+**Status:** Proposed.
+
+Assess barrier severity independently from remediation difficulty. Barrier severity may be critical, high, moderate, low or informational. Independent remediation classification may be immediately addressable, short-term, long-term, conditional, not currently addressable or unknown. A severe barrier may be easy or difficult to remediate, and a minor barrier may require substantial time or external conditions.
+
+## DEC-039 — Requisition-Specific and Cumulative Candidate Barrier Analysis
+
+**Status:** Proposed.
+
+Analyze barriers for each requisition independently and aggregate recurring barriers across requisitions for candidate review. Preserve requisition-specific evidence and outcomes; cumulative findings may identify patterns but do not silently change a different requisition's eligibility or application recommendation.
+
+## DEC-040 — Employment Outcome Feedback and Barrier Reevaluation
+
+**Status:** Proposed.
+
+Use application, interview and employment outcome information to reevaluate barriers when relevant authorized information changes. Distinguish observed associations from proven reasons for unsuccessful applications. Handle missing or incomplete employer feedback explicitly, and do not treat silence or generic outcomes as confirmed causes.
+
+## DEC-041 — Independent Job Evaluation and Career Improvement Functions
+
+**Status:** Accepted.
+
+CareerIntel shall support both individual job evaluation and career improvement analysis as independent functions. Job evaluation assesses individual eligibility, relevance, competitiveness, barriers and application recommendations. Career improvement assesses recurring barriers, professional development opportunities, search strategy and longer-term career objectives. They may share authorized information but shall produce separate assessments and recommendations. Career development suggestions shall not automatically alter candidate qualification assessments.
+
 ## Status summary
 
 | Decision | Register status |
@@ -272,3 +302,8 @@ Use the following as a guiding evidence hierarchy, not an inflexible scoring for
 | DEC-034 | Accepted |
 | DEC-035 | Accepted |
 | DEC-036 | Accepted |
+| DEC-037 | Proposed |
+| DEC-038 | Proposed |
+| DEC-039 | Proposed |
+| DEC-040 | Proposed |
+| DEC-041 | Accepted |

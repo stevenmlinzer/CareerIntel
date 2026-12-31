@@ -1,6 +1,6 @@
 # Project Proposal
 
-**CareerIntel v0.4 — 2026-12-30**
+**CareerIntel v0.5 — 2026-12-31**
 
 ## 1. Project vision — Accepted
 
@@ -21,7 +21,9 @@ The conceptual flow is candidate web portal → agent orchestrator → logical a
 | Job Discovery Agent | Find and retrieve requisitions |
 | Job Analysis Agent | Extract requirements, responsibilities, alternatives and evidence; classify technology requirements in structured output (DEC-008) |
 | Candidate Matching Agent | Assess eligibility, relevance and competitiveness |
-| Barrier Analysis Agent | Identify qualification gaps and possible application barriers |
+| Barrier Analysis Agent | Identify and explain candidate-specific employment barriers for individual requisitions |
+| Job Evaluation responsibility | Coordinate the separate candidate-specific job assessment and application recommendation across matching and barrier analysis |
+| Career Improvement responsibility | Independently analyze recurring barriers, development opportunities, search strategy and longer-term objectives; do not alter job qualification assessments |
 | Résumé Agent | Select and tailor truthful résumé content |
 | Cover Letter Agent | Prepare targeted narrative |
 | Employer Research Agent | Research employer and role context |
@@ -129,7 +131,7 @@ The shared job repository, objective job analysis once per unique requisition ve
 
 ### 4.4 Review outcome
 
-Section 4 has been reviewed for conceptual scope and acceptance status. The detailed discovery, source, ingestion, identity, versioning, lifecycle and suspicious-posting functions above remain proposed unless marked accepted. Resolve outstanding details in the ODR before implementation. Section 5 is now reviewed; Section 6 — Employment Barrier Analysis is next, and the project remains in Phase 1.
+Section 4 has been reviewed for conceptual scope and acceptance status. The detailed discovery, source, ingestion, identity, versioning, lifecycle and suspicious-posting functions above remain proposed unless marked accepted. Resolve outstanding details in the ODR before implementation. Sections 5 and 6 are now reviewed; Section 7 — Résumé Intelligence is next, and the project remains in Phase 1.
 
 ## 5. Job relevance and competitiveness — Reviewed; detailed assessment decisions remain open
 
@@ -215,11 +217,59 @@ For technology competency, the accepted guiding evidence hierarchy is: (1) paid 
 
 ### 5.10 Review outcome
 
-Section 5 is reviewed. Accepted principles are recorded in DEC-031–036; proposed principles and unresolved detailed decisions remain explicitly identified in the BRR, ADR and ODR. Section 6 — Employment Barrier Analysis is next. Phase 1 remains in progress.
+Section 5 is reviewed. Accepted principles are recorded in DEC-031–036; proposed principles and unresolved detailed decisions remain explicitly identified in the BRR, ADR and ODR. Section 6 — Employment Barrier Analysis is reviewed with detailed proposals retained in the BRR, ADR and ODR. Section 7 — Résumé Intelligence is next. Phase 1 remains in progress.
 
-## 6. Employment barrier analysis — Pending detailed review
+## 6. Employment barrier analysis — Reviewed; detailed proposals remain open
 
-Identify evidence-backed or possible barriers: missing mandatory credentials, weak terminology, generic résumé, poor descriptions of accomplishments, adjacent industry experience, career transitions, title mismatch, compensation mismatch, perceived overqualification and application strategy. Recommend truthful résumé improvements, measurable accomplishments, transferable evidence, credential investigation, networking or direct outreach. Distinguish documented facts from hypotheses; do not infer discriminatory hiring or penalize protected characteristics.
+Employment barriers are candidate-specific factors that may affect eligibility, qualification, presentation, competitiveness or application success. Analyze them for each requisition and preserve cumulative candidate patterns separately. Barrier analysis shall include eligibility, qualification, responsibility, presentation, career alignment, employment conditions and external barriers. It shall not infer protected characteristics or unsupported employer motives.
+
+### 6.1 Barrier categories and distinctions
+
+Proposed categories include:
+
+- eligibility barriers: unmet or uncertain employer-mandated requirements;
+- qualification barriers: insufficient, missing or questionable demonstrated qualifications;
+- responsibility barriers: mismatched responsibility level or scope;
+- presentation barriers: unclear, omitted or weak presentation of otherwise substantiated qualifications;
+- career alignment barriers: differences between candidate goals and the role or career direction;
+- employment condition barriers: compensation, location, travel, schedule, work arrangement or other stated conditions;
+- external barriers: conditions outside the candidate's direct qualifications, such as posting availability or hiring-process constraints.
+
+Qualification barriers concern actual substantiated qualifications. Presentation barriers concern how qualifications are expressed or omitted in a resume or application. A poor presentation shall not reduce the assessment of actual qualifications, and polished presentation shall not inflate them.
+
+Potential overqualification and underqualification shall be evaluated as evidence-based concerns, not automatic exclusions. Consider candidate goals, willingness, role scope, responsibility level, career transition objectives and the actual requisition. Do not infer that a candidate will reject or accept a role solely from title or experience.
+
+Career transitions, employment gaps and technology experience recency shall be evaluated with context. Candidate reasons, intervening work, continuing education, demonstrated current capability, responsibilities and evidence may affect interpretation. Absence of a reason or information is not proof of an adverse condition.
+
+### 6.2 Severity, remediation and evidence
+
+Severity and remediation difficulty are independent. Proposed severity levels are critical, high, moderate, low and informational. Proposed independent remediation classifications are immediately addressable, short-term, long-term, conditional, not currently addressable and unknown.
+
+Proposed evidence classifications are confirmed, supported, suspected and unknown. A confirmed barrier has sufficient direct evidence; supported is substantiated by multiple or reliable indications; suspected is plausible but incomplete or indirect; unknown means relevant evidence is unavailable or insufficient to classify. Missing information alone is not a confirmed gap.
+
+Each barrier should retain supporting evidence, source, requisition context, candidate-authored context and assessment history. No barrier assessment may assert a protected characteristic or an employer's undisclosed motive. Observed associations, for example a higher frequency of a barrier among unsuccessful applications, are not established hiring decisions or proven reasons for rejection.
+
+### 6.3 Requisition-specific and cumulative analysis
+
+Analyze a candidate's barriers for each requisition independently, including its requirements, alternatives, conditions and application context. A requisition-specific recommendation shall explain whether a barrier affects eligibility, qualification, presentation, competitiveness or application strategy.
+
+Separately identify recurring barriers across requisitions. Cumulative analysis may summarize patterns and trends but shall preserve each source requisition and shall not silently transfer a conclusion or correction to every other requisition.
+
+### 6.4 Recommendations and candidate review
+
+Barrier-specific recommendations may include truthful resume improvements, measurable accomplishment evidence, transferable experience evidence, credential investigation, training or development planning, role targeting, networking, direct outreach or application sequencing. Recommendations shall be actionable and tied to the supporting evidence and barrier classification.
+
+Candidates may review, correct, dismiss or add context to a barrier assessment. Corrections and relevant candidate information changes shall trigger reevaluation as appropriate. Maintain barrier history, including prior classifications, evidence, candidate actions, recommendations and outcome-related reevaluation.
+
+### 6.5 Application funnel and outcomes
+
+Analyze application, interview and employment outcomes when authorized and available. Preserve funnel stages and outcome evidence without assuming that a listed barrier caused a decision. Incomplete or unavailable employer feedback shall remain incomplete; generic rejection, silence or missing details shall not be converted into a confirmed employer reason.
+
+Employment outcome feedback may inform reevaluation and career improvement analysis, but observed associations remain distinct from proven reasons for unsuccessful applications.
+
+### 6.6 Review outcome
+
+Section 6 is reviewed. The detailed Section 6 design proposals above remain proposed unless explicitly accepted in DEC-041 or other accepted requirements. DEC-037–040 and EB-001–015 are proposed. DEC-041 and EB-016–018 establish accepted, independent job evaluation and career improvement functions. Section 7 — Résumé Intelligence is next. Phase 1 remains in progress.
 
 ## 7. Résumé intelligence — Pending detailed review
 
@@ -253,4 +303,4 @@ Proposed primary metric: qualified application-to-interview conversion rate. Sup
 
 ## 13. Project establishment — Working identity; remaining details pending
 
-Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.4 captures the conversation, not a production release. Section 5 is reviewed and Section 6 is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.
+Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.5 captures the conversation, not a production release. Sections 5 and 6 are reviewed; Section 7 — Résumé Intelligence is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.
