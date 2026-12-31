@@ -1,10 +1,10 @@
 # Change Log
 
-**Current version:** v0.5 — 2026-12-31
+**Current version:** v0.6 — 2026-12-31
 
-**Previous baseline:** v0.4 — 2026-12-30
+**Previous baseline:** v0.5 — 2026-12-31
 
-This chronology follows conversational sequence, not individual message timestamps. The initial documentation baseline was v0.1; sequence 13 records v0.2, sequence 14 records v0.3, sequence 15 records v0.4 and sequence 16 records v0.5.
+This chronology follows conversational sequence, not individual message timestamps. The initial documentation baseline was v0.1; sequence 13 records v0.2, sequence 14 records v0.3, sequence 15 records v0.4, sequence 16 records v0.5 and sequence 17 records v0.6.
 
 | Sequence | Change | Result / status |
 |---|---|---|
@@ -24,6 +24,7 @@ This chronology follows conversational sequence, not individual message timestam
 | 14 | Update documentation to v0.3; add cross-cutting authentication, user management and mutually exclusive Administrator/Candidate access; record DEC-019–025 and accepted Cognito configuration; document candidate-controlled application workflow, separate requisition/application statuses and employment acceptance tracking; extend BRR and ODR. | Phase 1 continues; Section 5 remains next; no application code, AWS resources, ZIP, commit or push |
 | 15 | Update documentation to v0.4; review Section 5; add proposed DEC-026–030 and accepted DEC-031–036; extend BRR with JM-011–037, IE-001–005 and EQ-001–015; extend ODR with assessment questions and explicit inconsistencies; update project status and next section. | Section 5 reviewed; Section 6 — Employment Barrier Analysis next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
 | 16 | Update documentation to v0.5; review Section 6; add proposed DEC-037–040 and accepted DEC-041; extend the BRR with EB-001–018; expand ODR barrier and career-improvement decisions; update architecture and status. | Section 6 reviewed; Section 7 — Resume Intelligence next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
+| 17 | Update documentation to v0.6; review Section 7; add proposed DEC-042–046 and accepted DEC-047; extend the BRR with RI-001–020; expand ODR resume selection, parsing, templates, validation, workflow, versioning, scoring, ATS and export decisions. | Section 7 reviewed; Section 8 — Cover Letter Generation next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
 
 ## Editorial and verification notes
 
@@ -35,4 +36,5 @@ This chronology follows conversational sequence, not individual message timestam
 - The v0.3 update is documentation-only. It records accepted authentication and workflow requirements alongside proposed implementation controls and open decisions; it does not provision Cognito, implement identity/access controls, or change application behavior.
 - The v0.4 update is documentation-only. It records Section 5 principles and their approval statuses, retains unresolved detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
 - The v0.5 update is documentation-only. It records Section 6 proposals and acceptance statuses, retains unresolved barrier and career-improvement detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
+- The v0.6 update is documentation-only. It records Section 7 proposals and acceptance statuses, retains unresolved resume-intelligence detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
 - Future revisions should record date, change, decision/requirement IDs, approval status and rationale.

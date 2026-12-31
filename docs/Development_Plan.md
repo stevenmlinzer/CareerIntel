@@ -1,6 +1,6 @@
 # Project Development Plan
 
-**Version 0.5 — 2026-12-31**
+**Version 0.6 — 2026-12-31**
 
 ## Accepted methodology (DEC-012)
 
@@ -26,19 +26,19 @@ The phases are accepted. Output descriptions are planning elaborations. No dates
 | 4 Discovery and ingestion | Reviewed; detailed proposals remain open |
 | 5 Relevance and competitiveness | Reviewed; accepted principles DEC-031–036; proposed principles and detailed decisions remain in ODR |
 | 6 Employment barriers | Reviewed; detailed proposals remain open; DEC-037–040 proposed and DEC-041 accepted |
-| 7 Résumé intelligence | Next for review |
-| 8 Cover letter | Pending |
+| 7 Résumé intelligence | Reviewed; detailed proposals remain open; DEC-042–046 proposed and DEC-047 accepted |
+| 8 Cover letter | Next for review |
 | 9 Dashboard | Pending |
 | 10 Technology stack | Pending |
 | 11 Roadmap | Pending |
 | 12 Success metrics | Pending |
 | 13 Project establishment | Working identity; remaining details pending |
 
-Next original section to review: Section 7 — Résumé Intelligence. Sections 4 and 5 remain reviewed with their detailed proposals and unresolved decisions tracked in the ODR. Section 6 is reviewed; its detailed design proposals remain proposed unless explicitly accepted, while DEC-041 establishes independent job evaluation and career improvement functions.
+Next original section to review: Section 8 — Cover Letter Generation. Sections 4, 5, 6 and 7 remain reviewed with detailed proposals and unresolved decisions tracked in the ODR. Section 7 preserves the master profile as the qualification authority and adds accepted resume tailoring/generation alternatives while detailed selection, parsing, templates, validation and export decisions remain open.
 
 The accepted development environment is EC2 with a Mac using VS Code Remote SSH (DEC-013). Section 4's accepted shared-repository and analysis-reuse principles (DEC-017) and reevaluation outcomes (DEC-018) are Phase 1 requirements; their implementation details remain deferred.
 
-Version 0.5 records the Section 6 review and DEC-037–041. DEC-037–040 and EB-001–015 remain proposed; DEC-041 and EB-016–018 are accepted and require independent job evaluation and career improvement assessments and recommendations. Version 0.4's accepted principles and proposed assessment frameworks remain unchanged, as do the v0.3 cross-cutting authentication, user management, mutually exclusive role permissions (DEC-019, DEC-023–025), candidate-directed application decisions and employment outcome reporting (DEC-020–022). These are Phase 1 requirements; Cognito integration, authorization enforcement and related implementation details remain unresolved or proposed as recorded in the BRR/ODR. Phase 1 remains in progress; Section 7 is next for review.
+Version 0.6 records the Section 7 review and DEC-042–047. DEC-042–046 and RI-001–002, RI-005–008, RI-010–016 and RI-018 remain proposed; DEC-047 and RI-003–004, RI-009, RI-017 and RI-019–020 are accepted. Version 0.5's Section 6 principles and accepted independent job evaluation/career improvement functions remain unchanged. Phase 1 remains in progress; Section 8 is next for review.
 
 ## Original functional delivery roadmap (proposed)
 

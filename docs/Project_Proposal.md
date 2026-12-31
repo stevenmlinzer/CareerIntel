@@ -1,6 +1,6 @@
 # Project Proposal
 
-**CareerIntel v0.5 — 2026-12-31**
+**CareerIntel v0.6 — 2026-12-31**
 
 ## 1. Project vision — Accepted
 
@@ -131,7 +131,7 @@ The shared job repository, objective job analysis once per unique requisition ve
 
 ### 4.4 Review outcome
 
-Section 4 has been reviewed for conceptual scope and acceptance status. The detailed discovery, source, ingestion, identity, versioning, lifecycle and suspicious-posting functions above remain proposed unless marked accepted. Resolve outstanding details in the ODR before implementation. Sections 5 and 6 are now reviewed; Section 7 — Résumé Intelligence is next, and the project remains in Phase 1.
+Section 4 has been reviewed for conceptual scope and acceptance status. The detailed discovery, source, ingestion, identity, versioning, lifecycle and suspicious-posting functions above remain proposed unless marked accepted. Resolve outstanding details in the ODR before implementation. Sections 5, 6 and 7 are now reviewed; Section 8 — Cover Letter Generation is next, and the project remains in Phase 1.
 
 ## 5. Job relevance and competitiveness — Reviewed; detailed assessment decisions remain open
 
@@ -217,7 +217,7 @@ For technology competency, the accepted guiding evidence hierarchy is: (1) paid 
 
 ### 5.10 Review outcome
 
-Section 5 is reviewed. Accepted principles are recorded in DEC-031–036; proposed principles and unresolved detailed decisions remain explicitly identified in the BRR, ADR and ODR. Section 6 — Employment Barrier Analysis is reviewed with detailed proposals retained in the BRR, ADR and ODR. Section 7 — Résumé Intelligence is next. Phase 1 remains in progress.
+Section 5 is reviewed. Accepted principles are recorded in DEC-031–036; proposed principles and unresolved detailed decisions remain explicitly identified in the BRR, ADR and ODR. Section 6 — Employment Barrier Analysis is reviewed with detailed proposals retained in the BRR, ADR and ODR. Section 7 — Résumé Intelligence is reviewed with detailed proposals retained in the BRR, ADR and ODR. Section 8 — Cover Letter Generation is next. Phase 1 remains in progress.
 
 ## 6. Employment barrier analysis — Reviewed; detailed proposals remain open
 
@@ -269,11 +269,35 @@ Employment outcome feedback may inform reevaluation and career improvement analy
 
 ### 6.6 Review outcome
 
-Section 6 is reviewed. The detailed Section 6 design proposals above remain proposed unless explicitly accepted in DEC-041 or other accepted requirements. DEC-037–040 and EB-001–015 are proposed. DEC-041 and EB-016–018 establish accepted, independent job evaluation and career improvement functions. Section 7 — Résumé Intelligence is next. Phase 1 remains in progress.
+Section 6 is reviewed. The detailed Section 6 design proposals above remain proposed unless explicitly accepted in DEC-041 or other accepted requirements. DEC-037–040 and EB-001–015 are proposed. DEC-041 and EB-016–018 establish accepted, independent job evaluation and career improvement functions. Section 7 — Résumé Intelligence is reviewed and Section 8 — Cover Letter Generation is next. Phase 1 remains in progress.
 
-## 7. Résumé intelligence — Pending detailed review
+## 7. Résumé intelligence — Reviewed; detailed proposals remain open
 
-Map requisition requirements to verified master-profile evidence and selected existing résumés. Generate position-specific ATS-friendly résumé, summary, accomplishments and skill section, including alternatives. Example: replace a generic team statement with a specific cross-functional delivery statement only if the candidate confirms it is accurate. Never fabricate achievements, skills, history, credentials or metrics. Save versions per requisition; human verifies proposed changes.
+The master candidate profile remains the authoritative source for substantiated qualifications. Candidates may upload and maintain multiple base resumes for different career objectives. CareerIntel may recommend an appropriate base resume for a requisition, but the candidate selects the preferred resume. Candidates may tailor an existing resume or generate a new requisition-specific resume from substantiated master-profile information. Candidates may compare alternatives and select the resume they prefer.
+
+### 7.1 Evidence and gap analysis
+
+Map each requisition requirement to evidence in the master candidate profile and the candidate-selected base resume. Identify requirement-by-requirement presentation gaps separately from qualification gaps. Presentation analysis may identify omitted, weakly described or inconsistently presented substantiated evidence without reducing the actual qualification assessment.
+
+Proposed resume generation explains and substantiates each material modification. Evidence-based factual validation shall prevent fabrication or misrepresentation of achievements, skills, history, credentials, metrics or qualifications. Candidate confirmation and source traceability remain safeguards. Potential inconsistencies in the master profile or between profile evidence and a base resume shall be identified for candidate review rather than silently resolved.
+
+### 7.2 Tailoring, prioritization and formatting
+
+Prioritize relevant content for the requisition while preserving truthful scope and chronology. A tailored resume or newly generated resume may include a position-specific summary, accomplishments and skill sections grounded in substantiated evidence.
+
+Formatting shall be ATS-compatible where practical, including stable, readable structure and plain-text-extractable content. ATS compatibility does not establish or imply a validated ATS ranking, pass/fail or interview-probability claim.
+
+Professional templates may support consistent, readable presentation. Candidate customization, template governance and exact implementation remain open. Export support shall include Word, PDF and plain-text formats.
+
+### 7.3 Candidate control and history
+
+Candidates shall review proposed changes and may accept, reject or revise them. Final resume approval shall remain with the candidate. Approved requisition-specific resumes shall be associated with their requisitions, with version history retained and the exact submitted version preserved.
+
+Resume alignment shall be reassessed independently after relevant changes. Presentation optimization shall not inflate qualifications or reduce the assessment of substantiated qualifications.
+
+### 7.4 Review outcome
+
+Section 7 is reviewed. DEC-042–046 and RI-001–002, RI-005–008, RI-010–016 and RI-018 remain proposed. DEC-047, RI-003–004, RI-009, RI-017 and RI-019–020 are accepted. Section 8 — Cover Letter Generation is next. Phase 1 remains in progress.
 
 ## 8. Cover letter generation — Pending detailed review
 
@@ -303,4 +327,4 @@ Proposed primary metric: qualified application-to-interview conversion rate. Sup
 
 ## 13. Project establishment — Working identity; remaining details pending
 
-Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.5 captures the conversation, not a production release. Sections 5 and 6 are reviewed; Section 7 — Résumé Intelligence is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.
+Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.6 captures the conversation, not a production release. Sections 5, 6 and 7 are reviewed; Section 8 — Cover Letter Generation is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.

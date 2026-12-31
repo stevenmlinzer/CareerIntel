@@ -1,6 +1,6 @@
 # Architectural Decision Register (ADR)
 
-**Version 0.5 — 2026-12-31**
+**Version 0.6 — 2026-12-31**
 
 IDs are CareerIntel-local and do not refer to any other project's ADRs. Acceptance follows the conversation, including partially accepted principles. This register preserves unresolved details rather than treating related agreements as blanket approval.
 
@@ -262,6 +262,42 @@ Use application, interview and employment outcome information to reevaluate barr
 
 CareerIntel shall support both individual job evaluation and career improvement analysis as independent functions. Job evaluation assesses individual eligibility, relevance, competitiveness, barriers and application recommendations. Career improvement assesses recurring barriers, professional development opportunities, search strategy and longer-term career objectives. They may share authorized information but shall produce separate assessments and recommendations. Career development suggestions shall not automatically alter candidate qualification assessments.
 
+## DEC-042 — Multiple Base Resumes and Automated Resume Selection
+
+**Status:** Proposed.
+
+Support multiple candidate-provided base resumes tailored to different career objectives and recommend an appropriate base resume for a requisition. Selection methodology, ranking and candidate override behavior remain open.
+
+## DEC-043 — Evidence-Based Resume Generation and Factual Validation
+
+**Status:** Proposed.
+
+Resume generation shall use substantiated master-profile information and the selected requisition. Propose and explain modifications from evidence, validate factual claims, and prevent fabrication or unsupported qualification, accomplishment, credential, history or metric claims. Existing truthfulness safeguards remain accepted.
+
+## DEC-044 — Candidate Review and Approval of Tailored Resumes
+
+**Status:** Proposed.
+
+Candidates shall be able to review, accept, reject or revise proposed resume modifications and approve the final resume before use or submission.
+
+## DEC-045 — Requisition-Specific Resume Versioning and Submission History
+
+**Status:** Proposed.
+
+Maintain resume version history and associate approved requisition-specific resumes with their requisitions. Preserve the exact version that was submitted and the related approval and submission history.
+
+## DEC-046 — Independent Resume Optimization and Alignment Reassessment
+
+**Status:** Proposed.
+
+Reevaluate resume alignment independently from the master-profile qualification assessment. Presentation optimization shall not inflate qualifications or reduce the assessment of substantiated qualifications.
+
+## DEC-047 — Tailoring Existing Resumes and Generating New Resumes
+
+**Status:** Accepted.
+
+Support both tailoring an existing resume and generating a new requisition-specific resume from substantiated master-profile information. Allow candidates to compare alternatives and select their preferred resume.
+
 ## Status summary
 
 | Decision | Register status |
@@ -307,3 +343,9 @@ CareerIntel shall support both individual job evaluation and career improvement 
 | DEC-039 | Proposed |
 | DEC-040 | Proposed |
 | DEC-041 | Accepted |
+| DEC-042 | Proposed |
+| DEC-043 | Proposed |
+| DEC-044 | Proposed |
+| DEC-045 | Proposed |
+| DEC-046 | Proposed |
+| DEC-047 | Accepted |

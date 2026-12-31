@@ -1,6 +1,6 @@
 # Business Requirements Register (BRR)
 
-**Version 0.5 — 2026-12-31**
+**Version 0.6 — 2026-12-31**
 
 Status key: A = accepted user requirement or explicitly agreed principle; P = proposed; A/P = accepted core, proposed detail. Requirements derived from accepted scope are labeled accordingly; individual IDs were generally introduced by the assistant as proposals. No implementation or acceptance test has yet been executed.
 
@@ -254,6 +254,31 @@ AUTH-019–025 record the accepted Cognito configuration and role policy. Exact 
 | EB-016 | Support independent career improvement analysis. | A |
 | EB-017 | Produce separate job-specific and career improvement assessments and recommendations. | A |
 | EB-018 | Prevent career improvement recommendations from automatically altering individual job qualification assessments. | A |
+
+## Resume intelligence (RI)
+
+| ID | Requirement | Status |
+|---|---|---|
+| RI-001 | Upload and maintain multiple resumes. | P |
+| RI-002 | Recommend an appropriate base resume. | P |
+| RI-003 | Candidate selects preferred resume. | A |
+| RI-004 | Generate targeted resumes from substantiated master profile data. | A |
+| RI-005 | Identify qualification-specific presentation gaps. | P |
+| RI-006 | Explain and substantiate modifications. | P |
+| RI-007 | Accept, reject or revise modifications. | P |
+| RI-008 | Require approval of final resume. | P |
+| RI-009 | Prevent fabrication or misrepresentation. | A |
+| RI-010 | Maintain resume version history. | P |
+| RI-011 | Associate approved resumes with requisitions. | P |
+| RI-012 | Preserve submitted resume versions. | P |
+| RI-013 | Independently reevaluate resume alignment. | P |
+| RI-014 | Support ATS-compatible formatting. | P |
+| RI-015 | Support multiple professional templates. | P |
+| RI-016 | Export Word, PDF and plain text. | P |
+| RI-017 | Protect resume information from unauthorized access. | A |
+| RI-018 | Identify potential master profile inconsistencies. | P |
+| RI-019 | Support tailoring existing resumes. | A |
+| RI-020 | Allow comparison and selection of generated alternatives. | A |
 
 ## Other requirements not yet assigned IDs
 

@@ -1,6 +1,6 @@
 # Open Decision Register (ODR)
 
-**Version 0.5 — 2026-12-31**
+**Version 0.6 — 2026-12-31**
 
 All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
 
@@ -125,3 +125,17 @@ The role model, candidate-initiated application choice, separate requisition/app
 | OD-074 | Candidate barrier review and override mechanisms, including correction, dismissal, supporting context, audit history, permitted changes and reevaluation triggers. | Detailed functional design |
 | OD-075 | Detailed separation of job evaluation and career improvement workflows, including shared authorized information, workflow handoffs, separate outputs and when each function is invoked. | Detailed functional design |
 | OD-076 | Career development and training recommendation criteria, including relevance, prerequisites, cost/time, credential evidence, recency, job-market needs and safeguards against automatically changing qualification assessments. | Detailed functional design |
+
+## Section 7 resume intelligence
+
+| ID | Open decision | Resolution stage |
+|---|---|---|
+| OD-077 | Resume selection methodology for recommending a base resume from multiple candidate resumes, including career objective, requisition fit, evidence and candidate override behavior. | Detailed functional design |
+| OD-078 | Resume file parsing, normalization and supported formats, including extraction quality, confidence, correction and preservation of source formatting/evidence. | Detailed functional design |
+| OD-079 | Professional resume templates and template governance, including responsive layout, accessibility, candidate customization and supported file formats. | Detailed functional design |
+| OD-080 | Factual claim validation and profile inconsistency resolution, including evidence thresholds, source authority, candidate confirmation and handling of unsupported or conflicting claims. | Detailed functional design |
+| OD-081 | Resume review workflow, including proposed-change presentation, accept/reject/revise controls, approval, audit and candidate notification behavior. | Detailed functional design |
+| OD-082 | Resume versioning and submission history, including version identity, association with requisitions, immutable submitted copies, retention and comparison. | Detailed functional design |
+| OD-083 | Presentation-gap scoring and prioritization, including whether/how gaps affect alignment scores, relevance and recommendations. | Detailed functional design |
+| OD-084 | ATS-compatible formatting and any permitted compatibility guidance, without unsupported ATS ranking or pass/fail claims. | Detailed functional design |
+| OD-085 | Word, PDF and plain-text export implementation, including fidelity, accessibility, security, metadata and validation. | Technical architecture / detailed functional design |
