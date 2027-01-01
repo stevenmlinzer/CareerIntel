@@ -1,6 +1,6 @@
 # Project Proposal
 
-**CareerIntel v0.12 — 2027-01-01**
+**CareerIntel v0.13 — 2027-01-01**
 
 ## 1. Project vision — Accepted
 
@@ -353,7 +353,15 @@ Provide an independent career improvement dashboard consistent with DEC-041. It 
 
 Report employment outcomes and search-performance metrics for the candidate. Metrics, denominators and thresholds remain open.
 
-### 9.4 Isolation and review outcome
+### 9.4 Usage reporting
+
+Candidates shall receive daily and monthly token-consumption reports, historical consumption, usage by agent and functionality, input and output token totals, and estimated or finalized charges where applicable. Remaining usage allowances may be displayed when later configured. Candidates may access only their own usage records.
+
+Administrators shall receive system-wide usage reporting, including consumption across users, individual candidate usage, shared platform expenses, model and provider consumption, pricing-configuration management, usage limits and spending thresholds, abnormal-consumption monitoring, billing-data export and provider-invoice reconciliation support. Administrative reporting shall not require unrestricted access to private candidate documents.
+
+Quota, pricing and reconciliation policies remain open.
+
+### 9.5 Isolation and review outcome
 
 Candidate-specific data, assessments, decisions and application history shall remain isolated from other candidates.
 
@@ -374,6 +382,18 @@ Docker and Docker Compose provide reproducible application environments. pytest 
 ### 10.1 Architecture and boundaries
 
 CareerIntel shall use a modular monolith with clearly defined functional boundaries and a separate background-processing worker. AI agents shall not be deployed as separate microservices. Independent logical modules shall cover identity, candidate profiles, jobs, equivalencies, qualification analysis, employment barriers, resumes, cover letters, applications, orchestration and auditing.
+
+The accepted modular monolith shall include a persistent usage metering and cost-attribution component. PostgreSQL shall store structured usage records, pricing configurations, historical consumption and billing attribution. Metering shall support synchronous and asynchronous agent execution.
+
+Technical design shall define provider usage capture, idempotency, reconciliation, retry handling, access control and historical-record integrity. No additional microservice or external billing provider is required at this stage.
+
+Every applicable LLM request shall record a unique usage identifier, applicable user and initiating-user identifiers, agent, operation and execution identifiers, provider request identifier when available, provider and model, input/output/cached/reasoning/total token consumption, provider or calculated cost, candidate billable amount when determined, pricing configuration version, execution timestamp, associated requisition where applicable, attribution classification and execution/reconciliation status.
+
+Usage capture shall use provider-reported values where available and avoid double counting tokens included in other provider-reported categories. Estimated, unavailable and finalized usage shall be distinguishable. Actual consumption shall be recorded even after operations fail following token consumption. Retries that incur provider consumption shall remain distinct from duplicate usage records. Usage recording and reconciliation shall be idempotent.
+
+Cost attribution categories are shared platform consumption, candidate-specific consumption and administrative consumption. Shared objective job-requisition analysis is a platform operating expense and shall not be charged entirely to the initiating candidate. Reuse shall not create additional consumption unless a new model request occurs. Candidate-specific matching, barrier analysis, career improvement, resume processing and cover-letter generation shall be attributed to the candidate. Administrative AI operations shall normally be platform expenses. Attribution shall depend on operation scope and purpose rather than agent identity alone.
+
+Actual token consumption, actual or calculated provider cost and candidate billable amount shall remain independent measurements. Pricing configurations and historical billing calculations shall be versioned and auditable. No commercial billing formula shall be established before pricing-policy approval.
 
 Deterministic business rules shall be separated from AI interpretation and generation. Administrator-approved equivalencies are the baseline, and substitution logic shall obey established business rules. Maintain a shared, versioned job requisition repository and candidate-specific evaluations.
 
@@ -411,13 +431,13 @@ Phase 1 remains in progress. The lifecycle phases are distinct from the nine fun
 
 | Milestone | Scope | Completion criteria |
 |---|---|---|
-| 1 — Application Foundation | Backend, frontend, database/migrations, Cognito authentication and authorization, candidate self-registration, administrator account management, isolation, Docker, logging, error handling and automated testing | Foundations operate end-to-end under accepted security and test policies; requirements and tests are traceable |
+| 1 — Application Foundation | Backend, frontend, database/migrations, Cognito authentication and authorization, candidate self-registration, administrator account management, isolation, usage metering foundation, Docker, logging, error handling and automated testing | Foundations operate end-to-end under accepted security, usage-traceability and test policies; requirements and tests are traceable |
 | 2 — Candidate Profile Management | Master profile, employment history, technologies, skills, industry/domain experience, education, certifications, clearances, restrictions/preferences, independent experience dimensions and resume upload/management | Candidate profile and resume workflows are complete, isolated and covered by tests |
-| 3 — Administrative Configuration | Technology/skill catalogs, directional equivalencies, qualification/substitution rules, configuration history/auditability, reevaluation and administrator updates without source changes | Authorized administrators can configure and audit approved values; rules are enforceable and traceable |
+| 3 — Administrative Configuration | Technology/skill catalogs, directional equivalencies, qualification/substitution rules, configuration history/auditability, reevaluation, usage/pricing configuration and administrator updates without source changes | Authorized administrators can configure and audit approved values; usage, pricing and rule changes are enforceable and traceable |
 | 4 — Job Requisition Ingestion | Shared repository, manual entry, uploads, supported URLs, deduplication, versioning, Job Analysis Agent, structured outputs, attribution/history and reuse | Requisitions are captured, versioned, attributed and objectively reusable across candidates |
 | 5 — Candidate Qualification and Barrier Analysis | Mandatory eligibility, relevance, competitiveness, approved directional equivalencies, responsibilities, barriers, career improvement and evidence-backed recommendations | Candidate-specific assessments are accurate, independent, evidenced and reevaluable |
 | 6 — Resume and Cover Letter Intelligence | Existing-resume tailoring, master-profile generation, candidate comparison/selection, hybrid letters, clarification questions, editing, approval, versioning, export and fabrication prevention | Generated documents are factual, candidate-approved, traceable and covered by tests |
-| 7 — Candidate Dashboard and Application Tracking | Action-first dashboard, configurable sorting, integrated analyses, preparation/submission/interview/offer/employment tracking and outside-CareerIntel employment | Candidate actions, pipeline state and outcomes are usable and isolated |
+| 7 — Candidate Dashboard and Application Tracking | Action-first dashboard, configurable sorting, integrated analyses, preparation/submission/interview/offer/employment tracking, outside-CareerIntel employment and candidate usage reporting | Candidate actions, pipeline state, outcomes and usage records are usable and isolated |
 | 8 — Automated Job Discovery | Administrator-configured sources, approved APIs, permitted web ingestion, email recommendations, scheduling, deduplication, freshness, background processing and automatic relevant evaluation | Discovery operates only through authorized sources and preserves shared-repository reuse |
 | 9 — Pilot Readiness | End-to-end integration, functional testing, AI evaluation, authorization/isolation validation, equivalency/barrier/factual/deduplication/failure validation and cost/performance measurement | Approved acceptance criteria are met; unresolved quantitative thresholds remain explicitly tracked |
 
@@ -425,9 +445,9 @@ Each milestone requires defined deliverables, completion criteria, test coverage
 
 ### 11.3 Minimum viable product
 
-The MVP includes candidate and administrator authentication; master candidate profiles and resume management; administrator-managed equivalencies; a shared job requisition repository; manual and limited automated ingestion; candidate qualification and competitiveness analysis; employment barrier analysis; career improvement recommendations; resume and cover-letter generation; the candidate dashboard; and application/employment acceptance tracking.
+The MVP includes candidate and administrator authentication; master candidate profiles and resume management; administrator-managed equivalencies; a shared job requisition repository; manual and limited automated ingestion; candidate qualification and competitiveness analysis; employment barrier analysis; career improvement recommendations; resume and cover-letter generation; the candidate dashboard; application/employment acceptance tracking; per-user, per-agent and per-operation token usage tracking; shared and candidate-specific cost attribution; historical usage records; candidate and administrator usage reporting; and billing-data export.
 
-Deferred MVP features include large-scale automated job crawling, advanced employer research, automated application submission, subscription/billing, mobile applications and large-scale production infrastructure. Deferral does not exclude a future roadmap.
+Deferred MVP features include large-scale automated job crawling, advanced employer research, automated application submission, automated invoice generation, subscription management, payment processing, commercial billing-platform integration, mobile applications and large-scale production infrastructure. Deferral does not exclude a future roadmap.
 
 ### 11.4 Incremental pilot strategy
 
@@ -533,6 +553,8 @@ Preserve the accepted evidence hierarchy. Training, education and certifications
 ### 12.10 Operational performance and costs
 
 Measure cost per objective job-requisition analysis, cost per candidate-specific evaluation, cost per resume and cover-letter generation, cost per active candidate per month, shared-analysis reuse rate, duplicate-analysis rate, background-job completion rate, median and 95th-percentile processing latency, failure and retry rates and LLM token consumption.
+
+Also measure tokens consumed per candidate, tokens consumed per agent and operation, input, output and cached token consumption, shared-platform token consumption, candidate-specific token consumption, cost per candidate, cost per model and provider, actual versus estimated provider cost, usage-attribution accuracy, duplicate usage-recording rate, reconciliation discrepancies and billing-export completeness.
 
 Separate shared-analysis costs from candidate-specific processing costs. Cost, latency, reliability and availability targets remain open pending implementation benchmarks.
 

@@ -1,6 +1,6 @@
 # Business Requirements Register (BRR)
 
-**Version 0.12 — 2027-01-01**
+**Version 0.13 — 2027-01-01**
 
 Status key: A = accepted user requirement or explicitly agreed principle; P = proposed; A/P = accepted core, proposed detail. Requirements derived from accepted scope are labeled accordingly; individual IDs were generally introduced by the assistant as proposals. No implementation or acceptance test has yet been executed.
 
@@ -363,6 +363,32 @@ AUTH-019–025 record the accepted Cognito configuration and role policy. Exact 
 | SM-024 | Retain numerical performance targets, dataset sizing, metric thresholds and cost/performance targets as provisional until calibrated in detailed design, testing or pilot measurement. | A/P | DEC-080–090 |
 | SM-025 | Resolve metric definitions, follow-up periods, pending outcomes, reference-review procedures, critical-failure definitions, confidence requirements and regression procedures through the ODR. | P | DEC-080–090 |
 
+## Usage metering, cost attribution and billing (UM)
+
+| ID | Requirement | Status | Decision trace |
+|---|---|---|---|
+| UM-001 | Record consumption for every applicable LLM request with unique usage, user, initiating-user, agent, operation, execution and provider-request identifiers where available. | A | DEC-101 |
+| UM-002 | Record provider/model, input, output, cached, reasoning and total actual token consumption and execution timing. | A | DEC-101 |
+| UM-003 | Record provider or calculated cost, candidate billable amount when determined, pricing configuration version and attribution classification. | A | DEC-103 |
+| UM-004 | Distinguish estimated, unavailable and finalized usage and preserve actual consumption after failed operations. | A | DEC-101, DEC-103 |
+| UM-005 | Prevent duplicate usage recording and distinguish retries that consume additional tokens. | A | DEC-101 |
+| UM-006 | Support idempotent usage recording and reconciliation for synchronous and asynchronous execution. | A | DEC-101 |
+| UM-007 | Attribute shared objective job requisition analysis to platform operating expenses. | A | DEC-088, DEC-102 |
+| UM-008 | Attribute candidate-specific matching, barrier, career-improvement, resume and cover-letter processing to the applicable candidate. | A | DEC-102 |
+| UM-009 | Attribute administrative AI operations normally to platform operating expenses. | A | DEC-102 |
+| UM-010 | Attribute cost according to operation scope and purpose rather than agent identity alone. | A | DEC-102 |
+| UM-011 | Preserve separate actual token consumption, provider cost and candidate billable amount measurements. | A | DEC-103 |
+| UM-012 | Retain versioned pricing configurations and historical billing calculations. | A | DEC-104 |
+| UM-013 | Record usage for shared and candidate-specific processing without double counting reused analysis. | A | DEC-102 |
+| UM-014 | Provide candidates with daily, monthly and historical usage, agent/function usage, input/output totals and applicable estimated/finalized charges. | A | DEC-105 |
+| UM-015 | Restrict candidate usage access to that candidate's own records. | A | DEC-105 |
+| UM-016 | Provide administrators with system-wide, candidate, shared-expense, model/provider and reconciliation usage reporting. | A | DEC-105 |
+| UM-017 | Support usage-limit, spending-threshold and abnormal-consumption configuration and monitoring. | A | DEC-105 |
+| UM-018 | Support billing-data export and provider-invoice reconciliation without requiring unrestricted private-document access. | A | DEC-105 |
+| UM-019 | Include usage metering, cost attribution, historical usage reporting and billing-data export in the MVP. | A | DEC-106 |
+| UM-020 | Defer automated billing, subscription management, payment processing and commercial billing-platform integration. | A | DEC-106 |
+| UM-021 | Do not establish a commercial billing formula until pricing policy is approved. | A | DEC-103, DEC-106 |
+
 ## Project governance and documentation (PG)
 
 | ID | Requirement | Status | Decision trace |
@@ -418,7 +444,7 @@ The outcomes below trace to DEC-060–071. Detailed implementation choices remai
 | RD-005 | Prioritize job and candidate qualification accuracy before large-scale automated discovery. | A | DEC-075 |
 | RD-006 | Deliver a complete, limited-scope MVP before advanced or large-scale capabilities. | A | DEC-077 |
 | RD-007 | Include candidate and administrator authentication, profile/resume management, equivalencies, shared requisitions, ingestion, qualification/barrier analysis, career improvement, resume/cover-letter intelligence, dashboard and application/employment tracking in the MVP. | A | DEC-077 |
-| RD-008 | Defer large-scale crawling, advanced employer research, automated submission, billing, mobile applications and large-scale production infrastructure from the MVP. | A | DEC-077 |
+| RD-008 | Defer large-scale crawling, advanced employer research, automated submission, automated invoicing, subscription management, payment processing, commercial billing-platform integration, mobile applications and large-scale production infrastructure from the MVP. | A | DEC-077, DEC-106 |
 | RD-009 | Design for multiple candidates from the beginning. | A | DEC-078 |
 | RD-010 | Introduce live pilot participation incrementally through one candidate, approximately 3–5 candidates and approximately 10–25 candidates. | A/P | DEC-078 |
 | RD-011 | Test multi-user authorization and candidate data isolation before any live pilot, including Stage 1. | A | DEC-073, DEC-078 |

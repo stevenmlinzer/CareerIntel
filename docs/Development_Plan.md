@@ -1,6 +1,6 @@
 # Project Development Plan
 
-**Version 0.12 — 2027-01-01**
+**Version 0.13 — 2027-01-01**
 
 ## Accepted methodology (DEC-012)
 
@@ -61,20 +61,25 @@ Phase 2 is proposed planning only. This documentation does not commence Phase 2 
 | FD-13 Administration and configuration management | Administrator configuration, audit, governance and permissions |
 | FD-14 Agent workflows and reevaluation behavior | Agent contracts, orchestration, triggers, retries and reevaluation |
 | FD-15 Success metrics, evaluation and acceptance criteria | Metric definitions, datasets, scoring, gates and traceability |
+| FD-16 Usage Metering, Cost Attribution and Billing | Usage event definitions, cost-attribution rules, pricing configuration, aggregation, candidate/administrator reporting, billing export, reconciliation, usage limits and thresholds, authorization rules and acceptance criteria |
+
+FD-16 depends on FD-01 Authentication, authorization and account lifecycle; FD-13 Administration and configuration management; FD-14 Agent workflows and reevaluation behavior; and FD-15 Success metrics, evaluation and acceptance criteria.
 
 Each workstream shall produce detailed functional requirements, business rules, workflow definitions, decision tables where applicable, input/output definitions, validation rules, exception handling, representative scenarios and edge cases, requirements and architectural-decision traceability, and testable acceptance criteria.
+
+Usage metering remains proposed Phase 2 planning only. Phase 1 remains open pending audit review and formal project-owner closure approval. No Phase 2 design or implementation is commenced.
 
 ## Accepted nine-milestone functional roadmap
 
 | Milestone | Deliverables and completion criteria |
 |---|---|
-| 1 — Application Foundation | Backend, frontend, database/migrations, Cognito authentication/authorization, self-registration, administrator management, isolation, Docker, logging, error handling and automated testing; end-to-end foundational behavior and traceability |
+| 1 — Application Foundation | Backend, frontend, database/migrations, Cognito authentication/authorization, self-registration, administrator management, isolation, foundational usage metering, Docker, logging, error handling and automated testing; end-to-end foundational behavior and traceability |
 | 2 — Candidate Profile Management | Master profile, history, technologies, skills, industry/domain experience, education, certifications, clearances, restrictions/preferences, independent experience dimensions and resume management; isolated, tested workflows |
-| 3 — Administrative Configuration | Catalogs, directional equivalencies, qualification/substitution rules, history/auditability, reevaluation and administrator changes without source changes; enforceable, traceable configuration |
+| 3 — Administrative Configuration | Catalogs, directional equivalencies, qualification/substitution rules, history/auditability, reevaluation, usage/pricing configuration and administrator changes without source changes; enforceable, traceable configuration |
 | 4 — Job Requisition Ingestion | Shared repository, manual entry/uploads/supported URLs, deduplication, versioning, Job Analysis Agent, structured outputs, source attribution/history and reuse; validated requisition capture and reuse |
 | 5 — Candidate Qualification and Barrier Analysis | Eligibility, relevance, competitiveness, equivalencies, responsibilities, barriers, career improvement, evidence-backed recommendations and independent profile/resume analysis; accurate, isolated, evidenced and reevaluable outputs |
 | 6 — Resume and Cover Letter Intelligence | Existing-resume tailoring, master-profile generation, candidate comparison/selection, hybrid letters, clarification questions, editing/approval/versioning/export and fabrication prevention; factual, approved and traceable documents |
-| 7 — Candidate Dashboard and Application Tracking | Action-first dashboard, sorting, integrated analyses, preparation/submission/interviews/offers/employment tracking and outside-CareerIntel employment; usable, isolated candidate workflow |
+| 7 — Candidate Dashboard and Application Tracking | Action-first dashboard, sorting, integrated analyses, preparation/submission/interviews/offers/employment tracking, outside-CareerIntel employment and candidate usage reporting; usable, isolated candidate workflow |
 | 8 — Automated Job Discovery | Configured authorized sources/APIs/web ingestion/email, scheduling, deduplication, freshness, background processing and relevant evaluation; authorized, reusable and failure-aware discovery |
 | 9 — Pilot Readiness | End-to-end integration and testing, independently reviewed AI evaluation, authorization/isolation, equivalency/barrier/factual/deduplication/failure validation, operational/cost measurement and mandatory quality gates; approved readiness criteria and provisional numerical calibration |
 
@@ -82,7 +87,7 @@ Each milestone requires defined deliverables, completion criteria, test coverage
 
 ## Minimum viable product and incremental pilot
 
-The MVP includes authentication, profiles/resumes, administrator equivalencies, shared requisitions, manual and limited automated ingestion, qualification/competitiveness/barrier/career improvement analysis, resume/cover-letter intelligence, dashboard and application/employment tracking. Large-scale crawling, advanced employer research, automated submission, billing, mobile applications and large-scale production infrastructure are deferred.
+The MVP includes authentication, profiles/resumes, administrator equivalencies, shared requisitions, manual and limited automated ingestion, qualification/competitiveness/barrier/career improvement analysis, resume/cover-letter intelligence, dashboard and application/employment tracking, usage metering, shared/candidate cost attribution, historical usage records, usage reporting and billing-data export. Large-scale crawling, advanced employer research, automated submission, automated invoicing, subscriptions, payment processing, commercial billing-platform integration, mobile applications and large-scale production infrastructure are deferred.
 
 Pilot stages are one candidate, approximately 3–5 candidates and approximately 10–25 candidates. Stage 2 and Stage 3 counts are proposed planning targets. Multi-user authorization and isolation must be tested before live pilot use. Progression requires demonstrated quality, security, usefulness and operational readiness.
 

@@ -1,6 +1,6 @@
 # Open Decision Register (ODR)
 
-**Version 0.12 — 2027-01-01**
+**Version 0.13 — 2027-01-01**
 
 All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
 
@@ -227,3 +227,24 @@ The success-measurement framework and mandatory quality gates are accepted under
 | OD-138 | Processing latency, reliability, availability and scalability targets. | Detailed functional design / testing |
 | OD-139 | Detailed regression-testing procedures, methodology-versioning rules and comparison baselines. | Testing / continuous improvement |
 | OD-140 | Operational reporting intervals, dashboards and handling of missing or delayed outcome data. | Detailed functional design / testing |
+
+## Section 10 usage metering, cost attribution and billing
+
+Usage metering and attribution are accepted for the MVP under DEC-101 through DEC-106. Commercial billing policies and payment automation remain open.
+
+| ID | Open decision | Resolution stage |
+|---|---|---|
+| OD-141 | Commercial pricing model and candidate billing formula. | Detailed functional design / project-owner approval |
+| OD-142 | Subscription versus consumption-based billing. | Detailed functional design / project-owner approval |
+| OD-143 | Token markup and shared operating-cost recovery model. | Detailed functional design / project-owner approval |
+| OD-144 | Usage allowances and free-trial policy. | Detailed functional design / pilot planning |
+| OD-145 | Usage quotas and spending limits, including enforcement and override behavior. | Detailed functional design / testing |
+| OD-146 | Treatment of failed or canceled candidate operations that consumed tokens. | Detailed functional design |
+| OD-147 | Provider pricing configuration schema, effective dates and approval workflow. | Detailed functional design / technical architecture |
+| OD-148 | Currency, rounding and monetary precision for provider and candidate calculations. | Detailed functional design / technical architecture |
+| OD-149 | Provider invoice reconciliation procedures and discrepancy handling. | Detailed functional design / pilot planning |
+| OD-150 | Usage record retention, correction and audit-history policy. | Detailed functional design / technical architecture |
+| OD-151 | Billing export formats, fields, filtering and delivery controls. | Detailed functional design / testing |
+| OD-152 | Usage metering acceptance criteria, including provider capture, idempotency and reconciliation. | Detailed functional design / testing |
+| OD-153 | Administrative threshold and alert policies for abnormal consumption. | Detailed functional design / pilot planning |
+| OD-154 | Future automated invoicing and payment integration, including provider selection and safeguards. | Deferred / technical architecture |

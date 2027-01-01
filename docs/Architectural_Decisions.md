@@ -1,6 +1,6 @@
 # Architectural Decision Register (ADR)
 
-**Version 0.12 — 2027-01-01**
+**Version 0.13 — 2027-01-01**
 
 IDs are CareerIntel-local and do not refer to any other project's ADRs. Acceptance follows the conversation, including partially accepted principles. This register preserves unresolved details rather than treating related agreements as blanket approval.
 
@@ -730,6 +730,78 @@ The default candidate dashboard shall prioritize actionable tasks, pending appli
 
 **Remaining implementation questions:** Tag signature, repository permissions and post-tag change procedure.
 
+## DEC-101 — User and Agent Token Usage Tracking
+
+**Status:** Accepted.
+
+**Decision:** CareerIntel shall maintain per-user, per-agent and per-operation token consumption records.
+
+**Rationale:** Consumption records are required to understand cost, enforce later limits and support candidate and administrator reporting.
+
+**Implications:** Applicable LLM requests shall record identifiers, model/provider data, token categories, timing, execution status and attribution inputs.
+
+**Remaining implementation questions:** Exact usage schema, provider capture behavior and asynchronous-event correlation.
+
+## DEC-102 — Shared and Candidate-Specific Attribution
+
+**Status:** Accepted.
+
+**Decision:** Shared platform consumption and candidate-specific consumption shall be separately attributed without double counting. Shared objective job analysis shall be a platform operating expense.
+
+**Rationale:** Shared analysis is reusable and should not be charged entirely to the candidate who initiated discovery or analysis.
+
+**Implications:** Usage attribution shall follow operation scope and purpose; candidate-specific matching, barrier, career-improvement, resume and cover-letter work shall remain candidate-attributed.
+
+**Remaining implementation questions:** Attribution edge cases, failed operations and shared-cost allocation reporting.
+
+## DEC-103 — Independent Cost Measurements
+
+**Status:** Accepted.
+
+**Decision:** Actual token consumption, provider costs and candidate billable amounts shall be maintained independently.
+
+**Rationale:** Provider consumption, provider cost and commercial billing are distinct measurements and may use different timing and pricing inputs.
+
+**Implications:** Historical calculations shall retain the pricing configuration used and distinguish actual, estimated and unavailable values.
+
+**Remaining implementation questions:** Monetary precision, currency, cost-calculation formulas and commercial billing policy.
+
+## DEC-104 — Historical Usage and Pricing Integrity
+
+**Status:** Accepted.
+
+**Decision:** Historical usage and pricing records shall be auditable and version-controlled.
+
+**Rationale:** Reconciliation, reporting and regression analysis require immutable historical inputs and calculation context.
+
+**Implications:** Usage records and pricing configurations shall retain versions and reconciliation history without silently changing prior calculations.
+
+**Remaining implementation questions:** Retention, correction workflow and record integrity controls.
+
+## DEC-105 — Usage Reporting and Access Control
+
+**Status:** Accepted.
+
+**Decision:** Candidates shall have access to their own usage records, and administrators shall have access to system-wide usage reporting.
+
+**Rationale:** Usage reporting is useful to candidates and operators but requires candidate-data isolation and limited administrative access.
+
+**Implications:** Candidate access shall be user-scoped; administrative reporting shall not require unrestricted access to private candidate documents.
+
+**Remaining implementation questions:** Report detail, retention, export authorization and abnormal-consumption alerts.
+
+## DEC-106 — MVP Usage Metering and Deferred Payments
+
+**Status:** Accepted.
+
+**Decision:** Usage metering and billing attribution shall be included in the MVP, while automated billing, subscription management and payment processing remain deferred.
+
+**Rationale:** Consumption and attribution are operational requirements even before commercial billing is implemented.
+
+**Implications:** MVP includes usage records and reporting; automated invoices, subscriptions and payment-provider integration are out of scope.
+
+**Remaining implementation questions:** Commercial billing formula, quota policies and future payment integration.
+
 ## DEC-080 — Primary Business Success Metric
 
 **Status:** Accepted.
@@ -966,3 +1038,9 @@ The default candidate dashboard shall prioritize actionable tasks, pending appli
 | DEC-098 | Accepted |
 | DEC-099 | Accepted |
 | DEC-100 | Accepted |
+| DEC-101 | Accepted |
+| DEC-102 | Accepted |
+| DEC-103 | Accepted |
+| DEC-104 | Accepted |
+| DEC-105 | Accepted |
+| DEC-106 | Accepted |
