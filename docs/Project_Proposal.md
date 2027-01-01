@@ -1,6 +1,6 @@
 # Project Proposal
 
-**CareerIntel v0.10 — 2026-12-31**
+**CareerIntel v0.11 — 2027-01-01**
 
 ## 1. Project vision — Accepted
 
@@ -443,10 +443,143 @@ Stage 2 and Stage 3 counts are proposed planning targets, not binding commitment
 
 Section 11 is reviewed and accepted. DEC-072–079 establish milestone, security, configuration, intelligence-first, traceability, MVP and pilot principles. Development schedules, detailed tasks, staffing, participant selection, exact pilot duration/counts, discovery sources, budget, quantitative thresholds and production-release criteria remain open.
 
-## 12. Success metrics — Pending detailed review
+## 12. Success metrics — Reviewed and accepted
 
-Proposed primary metric: qualified application-to-interview conversion rate. Supporting measures: recommendation precision, mandatory requirement identification accuracy, gap analysis accuracy, elapsed application-preparation time, résumé modification acceptance, generated document factual accuracy, interview-to-offer conversion. Calibrate on outcomes; employer rejection reasons are often unavailable. Denominators, targets, evaluation data and validation design remain open.
+### 12.1 Primary business success metric
+
+The primary business success metric is the qualified application-to-interview conversion rate:
+
+**Qualified applications resulting in interviews / qualified applications submitted × 100**
+
+CareerIntel shall prioritize meaningful employment interviews rather than application volume. Conversion across all submitted applications shall also be measured to prevent selective or misleading reporting. Substantive interviews shall be defined separately from automated acknowledgments and unsolicited recruiter communications.
+
+Qualification reference definitions, follow-up periods, pending outcomes and denominator rules remain open.
+
+### 12.2 Independent measurement categories
+
+Measure the following categories independently:
+
+- Employment outcomes.
+- Job recommendation accuracy.
+- Employment barrier accuracy.
+- Resume and cover letter quality.
+- Candidate productivity.
+- Operational performance and costs.
+
+Career improvement effectiveness shall also be evaluated independently of current candidate qualifications. Strong performance in one category shall not compensate for critical failures in another category.
+
+### 12.3 Employment outcomes
+
+Measure qualified application-to-interview conversion, overall application-to-interview conversion, interview-to-offer conversion, offer acceptance rate, time to first interview, time to accepted employment, applications per interview and applications per offer.
+
+Distinguish opportunities discovered by CareerIntel, opportunities discovered externally but assisted by CareerIntel, and opportunities pursued independently. Independently obtained employment shall not be attributed to CareerIntel.
+
+### 12.4 Job recommendation accuracy
+
+Measure true-positive, false-positive, true-negative and false-negative recommendations, plus recommendation precision and recall. Independently evaluate mandatory and preferred requirement classification, technology identification accuracy, technology substitution classification, responsibility-level assessment and opportunities requiring further investigation against independently reviewed reference classifications.
+
+Do not automatically classify uncertain requirements as satisfied or unsatisfied.
+
+The following targets are **PROVISIONAL** pending calibration during detailed functional design:
+
+- Recommendation precision: >= 90%.
+- Suitable opportunity recall: >= 85%.
+- Mandatory requirement extraction accuracy: >= 95%.
+- Preferred requirement classification: >= 90%.
+- Technology identification accuracy: >= 95%.
+- Responsibility-level assessment accuracy: >= 90%.
+- Technology substitution classification: >= 95%.
+
+### 12.5 Employment barrier accuracy
+
+Evaluate mandatory employment barriers independently of technical relevance and competitiveness. Include active and expired clearances, mandatory certifications, experience requirements, technology substitution restrictions and other accepted barriers. Measure both missed mandatory disqualifiers and incorrect exclusions.
+
+The following targets are **PROVISIONAL**:
+
+- Mandatory barrier detection recall: >= 98%.
+- Mandatory barrier classification precision: >= 98%.
+
+Mandatory release gates require no observed critical mandatory disqualifier misses in the approved acceptance suite and no representation of uncertain requirements as confirmed facts.
+
+### 12.6 Qualification and equivalency accuracy
+
+Independently evaluate total experience, recency, proficiency, responsibility level, technology and professional skill equivalencies, industry and business-domain equivalencies, education and certification requirements, and evidence hierarchy and substitution rules.
+
+Distinguish correctness of deterministic calculations from validity of underlying equivalency values. Deterministic business rules must pass all approved applicable acceptance tests. AI qualification interpretation agreement of >= 90% remains a **PROVISIONAL** target.
+
+### 12.7 Resume and cover letter quality
+
+Factual integrity is a mandatory release criterion. CareerIntel shall not invent qualifications, employment history, skills, accomplishments or materially misleading claims. Material factual claims shall be traceable to the master candidate profile or candidate-confirmed evidence.
+
+Independently evaluate factual accuracy, relevance and representation of documented qualifications. The following targets are **PROVISIONAL**:
+
+- Representation of applicable documented qualifications: >= 95%.
+- Candidate acceptance of generated or tailored documents: >= 80%.
+
+Candidate acceptance alone does not establish factual accuracy.
+
+### 12.8 Candidate productivity
+
+Measure time spent reviewing opportunities, time investigating unsuitable opportunities, manual and assisted application preparation time, resume and cover-letter editing effort, productive applications per hour, candidate clarification requests and time saved through CareerIntel assistance.
+
+Establish measurable baselines before adopting quantitative productivity targets.
+
+### 12.9 Career improvement effectiveness
+
+Measure skill-gap identification accuracy, recommendation actionability, recurring qualification gaps, completion of improvement activities, documented qualification improvements and expanded opportunity eligibility.
+
+Preserve the accepted evidence hierarchy. Training, education and certifications shall not automatically be treated as paid workplace experience.
+
+### 12.10 Operational performance and costs
+
+Measure cost per objective job-requisition analysis, cost per candidate-specific evaluation, cost per resume and cover-letter generation, cost per active candidate per month, shared-analysis reuse rate, duplicate-analysis rate, background-job completion rate, median and 95th-percentile processing latency, failure and retry rates and LLM token consumption.
+
+Separate shared-analysis costs from candidate-specific processing costs. Cost, latency, reliability and availability targets remain open pending implementation benchmarks.
+
+### 12.11 AI evaluation dataset
+
+Maintain independently reviewed reference assessments. Separate development and calibration datasets from held-out acceptance test cases.
+
+The proposed initial 200-case planning distribution is **PROVISIONAL**:
+
+- 50 direct qualification matches.
+- 50 mandatory barrier cases.
+- 40 technology and skill equivalency cases.
+- 30 experience and responsibility mismatch cases.
+- 20 ambiguous requirement cases.
+- 10 adversarial cases.
+
+Refine categories, coverage and sample sizes during detailed evaluation design. Each evaluation case should contain the original requisition, candidate profile, relevant source evidence, applicable equivalency relationships, expected mandatory qualification outcomes, expected recommendation, expected employment barriers and an evidence-backed explanation.
+
+Provide separate acceptance suites for document generation, security, deterministic business rules and other applicable functionality.
+
+### 12.12 Mandatory quality gates
+
+The following are accepted mandatory release principles:
+
+- No observed critical mandatory eligibility failures.
+- Full compliance with approved deterministic business-rule acceptance tests.
+- No observed fabricated material candidate claims.
+- No observed unauthorized candidate data access.
+- No critical adversarial test failures.
+- No unresolved critical security defects.
+
+A passing aggregate evaluation score shall not override a failed mandatory release gate. These gates apply to the approved acceptance suites. Passing tests shall not be represented as proof that production failures are impossible.
+
+Definitions of critical failures, test coverage and release-verification procedures remain open.
+
+The following overall validation targets are **PROVISIONAL**:
+
+- Overall AI evaluation pass rate: >= 90%.
+- Clear and unambiguous cases: >= 95%.
+- Complex and ambiguous cases: >= 85%.
+
+### 12.13 Business outcome improvement
+
+Establish historical candidate job-search baselines where credible information is available and compare historical with CareerIntel-assisted results. Account for differences in job types, qualifications, labor-market conditions, discovery sources, pending applications and incomplete records. Report absolute counts as well as percentages.
+
+Do not claim causal improvement based solely on before-and-after comparisons. A 50% relative improvement in qualified application-to-interview conversion remains a **PROVISIONAL** business outcome objective, not a pre-pilot release gate.
 
 ## 13. Project establishment — Working identity; remaining details pending
 
-Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.10 captures the conversation, not a production release. Sections 5 through 11 are reviewed; Section 12 — Success Metrics is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.
+Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.11 captures the conversation, not a production release. Sections 1 through 12 are reviewed and accepted at their documented scope; Section 13 — Project Establishment is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.

@@ -1,6 +1,6 @@
 # Business Requirements Register (BRR)
 
-**Version 0.10 — 2026-12-31**
+**Version 0.11 — 2027-01-01**
 
 Status key: A = accepted user requirement or explicitly agreed principle; P = proposed; A/P = accepted core, proposed detail. Requirements derived from accepted scope are labeled accordingly; individual IDs were generally introduced by the assistant as proposals. No implementation or acceptance test has yet been executed.
 
@@ -332,6 +332,36 @@ AUTH-019–025 record the accepted Cognito configuration and role policy. Exact 
 | CD-020 | Use an action-first default candidate dashboard. | A |
 | CD-021 | Allow candidate-configurable opportunity sorting. | A |
 | CD-022 | Keep display ordering independent of underlying assessment scores. | A |
+
+## Success measurement, evaluation and quality (SM)
+
+| ID | Requirement | Status | Decision trace |
+|---|---|---|---|
+| SM-001 | Use qualified application-to-interview conversion as the primary business success metric and measure overall application-to-interview conversion separately. | A | DEC-080 |
+| SM-002 | Measure employment outcomes independently, including interview, offer, acceptance, elapsed-time and applications-per-outcome metrics. | A | DEC-081 |
+| SM-003 | Distinguish CareerIntel-discovered opportunities, externally discovered opportunities assisted by CareerIntel and independently pursued opportunities; do not attribute independent employment to CareerIntel. | A | DEC-089 |
+| SM-004 | Measure job recommendation true positives, false positives, true negatives, false negatives, precision and recall. | A | DEC-081, DEC-082 |
+| SM-005 | Independently evaluate mandatory/preferred requirement classification, technology identification, substitution classification, responsibility-level assessment and opportunities requiring investigation. | A | DEC-081, DEC-082 |
+| SM-006 | Do not automatically classify uncertain requirements as satisfied or unsatisfied. | A | DEC-082 |
+| SM-007 | Independently measure missed mandatory disqualifiers and incorrect exclusions for employment barriers. | A | DEC-083 |
+| SM-008 | Require no observed critical mandatory disqualifier misses in the approved acceptance suite and prohibit representing uncertain requirements as confirmed facts. | A | DEC-083, DEC-087 |
+| SM-009 | Independently evaluate experience, equivalency, education, credential, evidence-hierarchy and substitution accuracy, while distinguishing deterministic calculation correctness from equivalency validity. | A | DEC-081, DEC-084 |
+| SM-010 | Require full compliance with approved applicable deterministic business-rule acceptance tests. | A | DEC-084 |
+| SM-011 | Require factual integrity for generated resumes and cover letters and prohibit invented or materially misleading candidate claims. | A | DEC-085 |
+| SM-012 | Trace material factual document claims to the master candidate profile or candidate-confirmed evidence. | A | DEC-085 |
+| SM-013 | Independently evaluate factual accuracy, relevance and representation of documented qualifications in generated documents. | A | DEC-081, DEC-085 |
+| SM-014 | Measure candidate productivity, including opportunity-review and unsuitable-opportunity investigation time, preparation/editing effort, productive applications per hour, clarification requests and time saved. | A | DEC-081 |
+| SM-015 | Measure career-improvement effectiveness independently of current candidate qualifications. | A | DEC-081 |
+| SM-016 | Measure operational costs and processing performance, including shared reuse, candidate-specific processing, latency, failures, retries, background completion and token consumption. | A | DEC-088 |
+| SM-017 | Separate shared-analysis costs from candidate-specific processing and document-generation costs. | A | DEC-088 |
+| SM-018 | Maintain an independently reviewed AI evaluation dataset, with development/calibration cases separated from held-out acceptance cases. | A | DEC-086 |
+| SM-019 | Require separate acceptance suites for document generation, security, deterministic business rules and other applicable functionality. | A | DEC-084, DEC-086, DEC-087 |
+| SM-020 | Prevent a passing aggregate evaluation score from overriding a failed mandatory release gate. | A | DEC-087 |
+| SM-021 | Require no observed fabricated material candidate claims, unauthorized candidate-data access, critical adversarial failures or unresolved critical security defects before pilot release. | A | DEC-087 |
+| SM-022 | Retain evaluation metrics, methodology versions and results for regression testing and continuous improvement. | A | DEC-090 |
+| SM-023 | Establish historical candidate job-search baselines where credible and report absolute counts as well as percentages without claiming causation from before-and-after comparisons alone. | A | DEC-089 |
+| SM-024 | Retain numerical performance targets, dataset sizing, metric thresholds and cost/performance targets as provisional until calibrated in detailed design, testing or pilot measurement. | A/P | DEC-080–090 |
+| SM-025 | Resolve metric definitions, follow-up periods, pending outcomes, reference-review procedures, critical-failure definitions, confidence requirements and regression procedures through the ODR. | P | DEC-080–090 |
 
 ## Architecture and nonfunctional outcomes (NFR)
 

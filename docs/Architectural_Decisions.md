@@ -1,6 +1,6 @@
 # Architectural Decision Register (ADR)
 
-**Version 0.10 — 2026-12-31**
+**Version 0.11 — 2027-01-01**
 
 IDs are CareerIntel-local and do not refer to any other project's ADRs. Acceptance follows the conversation, including partially accepted principles. This register preserves unresolved details rather than treating related agreements as blanket approval.
 
@@ -610,6 +610,138 @@ The default candidate dashboard shall prioritize actionable tasks, pending appli
 
 **Remaining implementation questions:** Quantitative readiness thresholds, review authority and rollback/stop criteria.
 
+## DEC-080 — Primary Business Success Metric
+
+**Status:** Accepted.
+
+**Decision:** Qualified application-to-interview conversion shall be the primary business success metric.
+
+**Rationale:** Meaningful employment interviews from qualified applications align more directly with the project's purpose than application volume.
+
+**Implications:** Report qualified and overall application-to-interview conversion separately, distinguish substantive interviews from acknowledgments and recruiter communications, and preserve clear attribution and denominator definitions.
+
+**Remaining implementation questions:** Qualification reference definitions, follow-up periods, pending outcomes and denominator rules.
+
+## DEC-081 — Independent Success Measurements
+
+**Status:** Accepted.
+
+**Decision:** Employment outcomes, recommendation accuracy, barrier accuracy, document quality, productivity and operational performance shall be measured independently.
+
+**Rationale:** Independent categories prevent strong performance in one dimension from concealing critical failures in another and support career-improvement assessment separate from candidate qualifications.
+
+**Implications:** Reporting shall retain category-level results and shall not use aggregate success to override a critical failure.
+
+**Remaining implementation questions:** Metric formulas, reporting intervals and evidence standards.
+
+## DEC-082 — Recommendation Error Measurement
+
+**Status:** Accepted.
+
+**Decision:** Evaluate both false-positive and false-negative job recommendations.
+
+**Rationale:** Precision alone can conceal missed suitable opportunities, while recall alone can conceal inappropriate recommendations.
+
+**Implications:** Maintain confusion-matrix measures, independently reviewed reference classifications and explicit handling of uncertain requirements.
+
+**Remaining implementation questions:** Reference classification procedures and acceptable treatment of uncertain cases.
+
+## DEC-083 — Mandatory Employment Barrier Accuracy
+
+**Status:** Accepted.
+
+**Decision:** Mandatory barrier detection shall have independent, stringent acceptance criteria.
+
+**Rationale:** Missing a mandatory disqualifier or misrepresenting uncertainty can cause wasted effort and unsafe or misleading recommendations.
+
+**Implications:** Evaluate missed mandatory disqualifiers and incorrect exclusions separately, and prohibit confirmed-fact representations of uncertain requirements.
+
+**Remaining implementation questions:** Critical-failure definitions, approved acceptance suite coverage and release verification.
+
+## DEC-084 — Deterministic Business Rule Compliance
+
+**Status:** Accepted.
+
+**Decision:** Deterministic business-rule execution shall require full compliance with approved acceptance tests.
+
+**Rationale:** Eligibility, substitution and bounded calculation rules require predictable, auditable behavior that cannot be waived by an aggregate AI score.
+
+**Implications:** A deterministic rule failure is a release failure when covered by the approved acceptance suite.
+
+**Remaining implementation questions:** Exact rule suites, edge-case coverage and traceability procedures.
+
+## DEC-085 — Application Document Factual Integrity
+
+**Status:** Accepted.
+
+**Decision:** Resume and cover-letter factual integrity shall be a mandatory release criterion.
+
+**Rationale:** Fabricated or materially misleading candidate claims undermine candidate trust and application integrity.
+
+**Implications:** Material factual claims shall be traceable to the master candidate profile or candidate-confirmed evidence, and fabricated claims shall block release.
+
+**Remaining implementation questions:** Evidence thresholds, candidate-confirmation workflow and document acceptance criteria.
+
+## DEC-086 — Independent AI Evaluation Dataset
+
+**Status:** Accepted.
+
+**Decision:** CareerIntel shall maintain an independently reviewed AI evaluation dataset.
+
+**Rationale:** Independent reference assessments support reproducible calibration and held-out acceptance testing.
+
+**Implications:** Development/calibration data shall be separated from held-out acceptance cases, with provenance and methodology retained.
+
+**Remaining implementation questions:** Dataset size and composition, reviewer procedures and case-retention rules.
+
+## DEC-087 — Mandatory Release Quality Gates
+
+**Status:** Accepted.
+
+**Decision:** Critical security, factual-integrity and mandatory-eligibility failures shall prevent pilot release regardless of aggregate performance scores.
+
+**Rationale:** Aggregate accuracy cannot compensate for failures that violate mandatory eligibility, candidate-data protection or factual-integrity principles.
+
+**Implications:** Pilot release requires passing mandatory gates in approved acceptance suites, with unresolved critical defects blocking release.
+
+**Remaining implementation questions:** Critical-failure definitions, test coverage and release verification procedures.
+
+## DEC-088 — Operational Cost Measurement
+
+**Status:** Accepted.
+
+**Decision:** Measure operating costs separately for shared and candidate-specific processing.
+
+**Rationale:** Shared job analysis can be reused across candidates, while candidate-specific evaluation and generation incur distinct costs.
+
+**Implications:** Reporting shall distinguish shared-analysis cost from candidate-specific evaluation and document-generation cost.
+
+**Remaining implementation questions:** Cost-allocation methods, cost targets and benchmark conditions.
+
+## DEC-089 — Employment Outcome Attribution
+
+**Status:** Accepted.
+
+**Decision:** Distinguish CareerIntel-assisted employment outcomes from independently obtained employment outcomes.
+
+**Rationale:** Independent employment must not be attributed to CareerIntel and candidate outcome reporting requires explicit attribution categories.
+
+**Implications:** Outcomes shall be classified by discovery and assistance source and shall preserve absolute counts and percentages.
+
+**Remaining implementation questions:** Attribution categories, pending outcomes and notification behavior.
+
+## DEC-090 — Evaluation History and Traceability
+
+**Status:** Accepted.
+
+**Decision:** Retain evaluation metrics, methodology versions and results to support regression testing and continuous improvement.
+
+**Rationale:** Traceable evaluation history permits reproducible comparisons and controlled refinement.
+
+**Implications:** Metric definitions, datasets, methodology versions and results shall be versioned and retained for regression analysis.
+
+**Remaining implementation questions:** Retention period, comparison procedures and detailed regression-test design.
+
 ## Status summary
 
 | Decision | Register status |
@@ -693,3 +825,14 @@ The default candidate dashboard shall prioritize actionable tasks, pending appli
 | DEC-077 | Accepted |
 | DEC-078 | Accepted |
 | DEC-079 | Accepted |
+| DEC-080 | Accepted |
+| DEC-081 | Accepted |
+| DEC-082 | Accepted |
+| DEC-083 | Accepted |
+| DEC-084 | Accepted |
+| DEC-085 | Accepted |
+| DEC-086 | Accepted |
+| DEC-087 | Accepted |
+| DEC-088 | Accepted |
+| DEC-089 | Accepted |
+| DEC-090 | Accepted |

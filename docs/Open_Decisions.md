@@ -1,6 +1,6 @@
 # Open Decision Register (ODR)
 
-**Version 0.10 — 2026-12-31**
+**Version 0.11 — 2027-01-01**
 
 All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
 
@@ -204,3 +204,24 @@ The milestone sequence, MVP scope, early security, administrative configuration,
 | OD-124 | Pilot operating budget and cost controls. | Project planning |
 | OD-125 | Quantitative milestone acceptance thresholds and measurement methods. | Detailed functional design / testing |
 | OD-126 | Production release criteria and operational readiness gates. | Phase 1 review / testing / pilot planning |
+
+## Section 12 success metrics and evaluation
+
+The success-measurement framework and mandatory quality gates are accepted under DEC-080 through DEC-090. Numerical targets remain provisional. The following details remain open.
+
+| ID | Open decision | Resolution stage |
+|---|---|---|
+| OD-127 | Final quantitative performance thresholds, including recommendation, barrier, qualification, document-quality and overall evaluation targets. | Detailed functional design / testing |
+| OD-128 | Metric definitions, denominators, qualification references and denominator rules for qualified and overall application-to-interview conversion. | Detailed functional design / testing |
+| OD-129 | Qualification reference classifications and independent review procedures used for recommendation and accuracy evaluation. | Detailed functional design / testing |
+| OD-130 | Interview-conversion follow-up periods and treatment of pending, incomplete or unavailable outcomes. | Detailed functional design / pilot planning |
+| OD-131 | Evaluation dataset size, category composition and sample-size refinement beyond the provisional 200-case planning distribution. | Detailed functional design / testing |
+| OD-132 | Independent reference reviewer selection, training, conflict management and adjudication procedures. | Detailed functional design / testing |
+| OD-133 | AI output scoring methodology, aggregation rules and handling of uncertain or incomplete outputs. | Detailed functional design / testing |
+| OD-134 | Definitions of critical failures, mandatory acceptance-suite coverage and release-verification procedures. | Detailed functional design / testing |
+| OD-135 | Pilot comparison methodology, including historical baselines, source and qualification controls, pending applications and incomplete records. | Pilot planning / testing |
+| OD-136 | Required statistical confidence, observation counts and reporting rules for performance claims. | Pilot planning / continuous improvement |
+| OD-137 | Operating-cost targets and cost-allocation methods separating shared analysis from candidate-specific processing. | Detailed functional design / technical architecture |
+| OD-138 | Processing latency, reliability, availability and scalability targets. | Detailed functional design / testing |
+| OD-139 | Detailed regression-testing procedures, methodology-versioning rules and comparison baselines. | Testing / continuous improvement |
+| OD-140 | Operational reporting intervals, dashboards and handling of missing or delayed outcome data. | Detailed functional design / testing |

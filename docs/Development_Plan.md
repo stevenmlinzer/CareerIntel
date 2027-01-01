@@ -1,6 +1,6 @@
 # Project Development Plan
 
-**Version 0.10 — 2026-12-31**
+**Version 0.11 — 2027-01-01**
 
 ## Accepted methodology (DEC-012)
 
@@ -31,14 +31,14 @@ The phases are accepted. Output descriptions are planning elaborations. No dates
 | 9 Dashboard | Reviewed; detailed proposals remain open; DEC-054–057 proposed and DEC-058–059 accepted |
 | 10 Technology stack | Reviewed and accepted; DEC-060–071 accepted; implementation details remain open |
 | 11 Roadmap | Reviewed and accepted; DEC-072–079 accepted; schedules and thresholds remain open |
-| 12 Success metrics | Next for review |
+| 12 Success metrics | Reviewed and accepted; DEC-080–090 accepted; numerical targets remain provisional |
 | 13 Project establishment | Working identity; remaining details pending |
 
-Next original section to review: Section 12 — Success Metrics. Sections 4 through 11 remain reviewed with detailed proposals and unresolved decisions tracked in the ODR. Section 11 establishes the accepted nine-milestone roadmap, MVP scope and incremental pilot strategy.
+Next original section to review: Section 13 — Project Establishment. Sections 4 through 12 remain reviewed with detailed proposals and unresolved decisions tracked in the ODR. Section 11 establishes the accepted nine-milestone roadmap, MVP scope and incremental pilot strategy.
 
 The accepted development environment is EC2 with a Mac using VS Code Remote SSH (DEC-013). Section 4's accepted shared-repository and analysis-reuse principles (DEC-017) and reevaluation outcomes (DEC-018) are Phase 1 requirements; their implementation details remain deferred.
 
-Version 0.10 records acceptance of Section 11 and DEC-072–079. The seven-phase methodology remains authoritative; implementation uses nine functional milestones, a bounded MVP and an incremental multi-candidate pilot. Security and isolation begin in Milestone 1, administrative configuration precedes qualification analysis and automated discovery follows validated core analysis. Phase 1 remains in progress; Section 12 is next for review. No schedules or deadlines are approved.
+Version 0.11 records acceptance of Section 12 and DEC-080–090. The seven-phase methodology remains authoritative; implementation uses nine functional milestones, a bounded MVP and an incremental multi-candidate pilot. Security and isolation begin in Milestone 1, administrative configuration precedes qualification analysis and automated discovery follows validated core analysis. Success measurement, independent evaluation, document factual integrity and mandatory quality gates are required before pilot release. Numerical targets remain provisional pending detailed design, calibration and testing. Phase 1 remains in progress; Section 13 is next for review. No schedules or deadlines are approved.
 
 ## Accepted nine-milestone functional roadmap
 
@@ -52,7 +52,7 @@ Version 0.10 records acceptance of Section 11 and DEC-072–079. The seven-phase
 | 6 — Resume and Cover Letter Intelligence | Existing-resume tailoring, master-profile generation, candidate comparison/selection, hybrid letters, clarification questions, editing/approval/versioning/export and fabrication prevention; factual, approved and traceable documents |
 | 7 — Candidate Dashboard and Application Tracking | Action-first dashboard, sorting, integrated analyses, preparation/submission/interviews/offers/employment tracking and outside-CareerIntel employment; usable, isolated candidate workflow |
 | 8 — Automated Job Discovery | Configured authorized sources/APIs/web ingestion/email, scheduling, deduplication, freshness, background processing and relevant evaluation; authorized, reusable and failure-aware discovery |
-| 9 — Pilot Readiness | End-to-end integration and testing, AI evaluation, authorization/isolation, equivalency/barrier/factual/deduplication/failure validation and operational/cost measurement; approved readiness criteria |
+| 9 — Pilot Readiness | End-to-end integration and testing, independently reviewed AI evaluation, authorization/isolation, equivalency/barrier/factual/deduplication/failure validation, operational/cost measurement and mandatory quality gates; approved readiness criteria and provisional numerical calibration |
 
 Each milestone requires defined deliverables, completion criteria, test coverage and requirement traceability.
 
@@ -87,8 +87,8 @@ Security/privacy foundations need design before personal data collection even if
 - Phase 2: resolve relevant ODR entries; establish testable requirements and representative edge cases.
 - Phase 3: agree data/agent/security boundaries and implementation approach.
 - Phase 4: integrate and test against agreed contracts.
-- Phase 5: verify mandatory eligibility, transferability, factual accuracy and candidate review flows.
-- Phase 6: measure qualified application-to-interview conversion and prepare actionable feedback.
-- Phase 7: version and revalidate refinements; do not silently change scoring.
+- Phase 5: verify mandatory eligibility, transferability, factual accuracy, deterministic rules, security, adversarial behavior and candidate review flows; run the approved separate acceptance suites.
+- Phase 6: measure qualified and overall application-to-interview conversion, independent accuracy categories, productivity, career improvement, operational performance and costs; require all mandatory quality gates before pilot release.
+- Phase 7: retain evaluation metrics, methodology versions and results; revalidate refinements and do not silently change scoring or metric methodology.
 
-The proposed checks do not specify unapproved acceptance thresholds. Maintain the three project registers and change log throughout.
+The proposed checks defer numerical calibration and detailed acceptance-test design to subsequent phases. Numerical performance targets remain provisional and do not override mandatory quality gates. Maintain the three project registers and change log throughout.
