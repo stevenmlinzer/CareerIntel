@@ -1,6 +1,6 @@
 # Project Proposal
 
-**CareerIntel v0.11 — 2027-01-01**
+**CareerIntel v0.12 — 2027-01-01**
 
 ## 1. Project vision — Accepted
 
@@ -47,7 +47,7 @@ Candidates may self-register and receive only the Candidate role. Public Adminis
 
 Exact Cognito User Pool name, managed versus custom login, password strength, optional individual MFA, recovery without access to verified email, access to confidential candidate information, Cognito group implementation, backend token verification, identity association and detailed token/session enforcement remain open (AUTH-016–018, AUTH-026–028; ODR).
 
-## 3. Candidate profile — Revised, under review
+## 3. Candidate profile — Reviewed; detailed proposals remain open
 
 The master professional profile is broader than a résumé. It should record qualifications, disqualifications, career goals and explicit exclusions.
 
@@ -580,6 +580,71 @@ Establish historical candidate job-search baselines where credible information i
 
 Do not claim causal improvement based solely on before-and-after comparisons. A 50% relative improvement in qualified application-to-interview conversion remains a **PROVISIONAL** business outcome objective, not a pre-pilot release gate.
 
-## 13. Project establishment — Working identity; remaining details pending
+## 13. Project establishment — Reviewed and accepted
 
-Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.11 captures the conversation, not a production release. Sections 1 through 12 are reviewed and accepted at their documented scope; Section 13 — Project Establishment is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.
+### 13.1 Project charter
+
+- Project name: Career Intelligence.
+- Project identifier: CareerIntel.
+- Project owner: Steven Linzer.
+- Project type: agentic AI web application.
+- Primary objective: improve qualified application-to-interview conversion.
+- Secondary objectives: employment barrier identification and career improvement.
+- Application roles: Administrator and Candidate.
+- Architecture: modular monolith with asynchronous background processing.
+- Development environment: AWS EC2 Ubuntu.
+- Repository: stevenmlinzer/CareerIntel.
+- Working directory: /home/ubuntu/CareerIntel.
+- AWS region: us-east-1.
+- Deployment strategy: controlled incremental pilot.
+
+CareerIntel remains independent from Claims Decision and maintains its own requirements, architecture, code and documentation.
+
+### 13.2 Project governance
+
+The project owner retains final authority over material business, architectural, scope and release decisions. ChatGPT provides requirements, architecture and functional-design assistance. Codex provides repository editing, implementation, testing and technical-validation assistance.
+
+AI development assistants shall not independently alter accepted architectural decisions. Project governance roles are distinct from the application-level Administrator and Candidate roles.
+
+### 13.3 Authoritative documentation
+
+The CareerIntel GitHub repository shall be the authoritative source of approved project documentation and application code. The existing Markdown documentation shall remain authoritative:
+
+- README.md
+- docs/Project_Proposal.md
+- docs/Business_Requirements.md
+- docs/Architectural_Decisions.md
+- docs/Open_Decisions.md
+- docs/Development_Plan.md
+- docs/Change_Log.md
+
+Additional documentation directories shall be introduced only when required by subsequent development phases.
+
+### 13.4 Decision management
+
+Supported decision statuses are Proposed, Accepted, Open, Rejected, Deferred and Superseded. Existing register terminology remains authoritative where appropriate. A decision's approval status is distinct from its implementation and testing status.
+
+Material changes to accepted decisions require project-owner approval, preservation of the original decision, a documented rationale for the subsequent decision, updates to affected requirements and design documents, and reevaluation of applicable software and tests.
+
+### 13.5 Change control
+
+Material changes shall follow this process:
+
+1. Identify the proposed change.
+2. Evaluate business and technical impact.
+3. Obtain project-owner approval.
+4. Update requirements and decision registers.
+5. Update affected designs, code and tests.
+6. Validate and record the changes in Git.
+
+Routine implementation details that do not alter accepted requirements or architecture need not require a separate architectural decision.
+
+### 13.6 Baseline management
+
+The v0.12 documentation baseline is the proposed final Phase 1 documentation baseline. Documentation versions are distinct from application release versions, and all historical documentation versions shall be preserved.
+
+Following successful audit and project-owner approval, the annotated Git tag `docs-v0.12` is recommended. The tag shall not be created or pushed by this documentation update.
+
+### 13.7 Review outcome
+
+All 13 original proposal sections have been reviewed. Section 13 is accepted. DEC-091–100 establish project governance and documentation-baseline controls. Conceptual review is complete; documentation audit and formal project-owner closure approval remain pending. Phase 1 shall not be formally closed until the approved closure process is completed.

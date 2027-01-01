@@ -1,6 +1,6 @@
 # Business Requirements Register (BRR)
 
-**Version 0.11 — 2027-01-01**
+**Version 0.12 — 2027-01-01**
 
 Status key: A = accepted user requirement or explicitly agreed principle; P = proposed; A/P = accepted core, proposed detail. Requirements derived from accepted scope are labeled accordingly; individual IDs were generally introduced by the assistant as proposals. No implementation or acceptance test has yet been executed.
 
@@ -362,6 +362,27 @@ AUTH-019–025 record the accepted Cognito configuration and role policy. Exact 
 | SM-023 | Establish historical candidate job-search baselines where credible and report absolute counts as well as percentages without claiming causation from before-and-after comparisons alone. | A | DEC-089 |
 | SM-024 | Retain numerical performance targets, dataset sizing, metric thresholds and cost/performance targets as provisional until calibrated in detailed design, testing or pilot measurement. | A/P | DEC-080–090 |
 | SM-025 | Resolve metric definitions, follow-up periods, pending outcomes, reference-review procedures, critical-failure definitions, confidence requirements and regression procedures through the ODR. | P | DEC-080–090 |
+
+## Project governance and documentation (PG)
+
+| ID | Requirement | Status | Decision trace |
+|---|---|---|---|
+| PG-001 | Maintain CareerIntel as an independent project with its own requirements, architecture, code and documentation. | A | DEC-091 |
+| PG-002 | Preserve final project-owner authority over material business, architectural, scope and release decisions. | A | DEC-092 |
+| PG-003 | Keep project governance roles distinct from application Administrator and Candidate roles. | A | DEC-092 |
+| PG-004 | Use the CareerIntel GitHub repository as the authoritative source of approved project documentation and application code. | A | DEC-093 |
+| PG-005 | Maintain the existing Markdown documentation set as the authoritative baseline and introduce additional directories only when later phases require them. | A | DEC-093 |
+| PG-006 | Preserve Proposed, Accepted, Open, Rejected, Deferred and Superseded decision statuses and keep approval status distinct from implementation and testing status. | A | DEC-094 |
+| PG-007 | Require project-owner approval, decision-history preservation and affected-document updates before materially changing an accepted decision. | A | DEC-094 |
+| PG-008 | Reevaluate applicable software and tests after a material accepted-decision change. | A | DEC-094 |
+| PG-009 | Apply change control to proposed changes, including impact evaluation, approval, register updates, design/code/test updates and Git validation. | A | DEC-094 |
+| PG-010 | Allow routine implementation details that do not alter accepted requirements or architecture without a separate architectural decision. | A | DEC-094 |
+| PG-011 | Version-control documentation baselines separately from application releases and preserve historical documentation versions. | A | DEC-095 |
+| PG-012 | Require defined completion criteria and project-owner approval before formal development-phase transition. | A | DEC-096 |
+| PG-013 | Assign open decisions to appropriate resolution phases and address affected decisions before implementing affected functionality. | A | DEC-097 |
+| PG-014 | Produce detailed functional specifications before the technical design and implementation of applicable functionality. | A | DEC-098 |
+| PG-015 | Maintain traceability among business requirements, architectural decisions, functional specifications, implementation and acceptance tests. | A | DEC-099 |
+| PG-016 | Preserve the approved Phase 1 documentation as a tagged Git baseline after validation and project-owner approval. | A | DEC-100 |
 
 ## Architecture and nonfunctional outcomes (NFR)
 

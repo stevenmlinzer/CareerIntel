@@ -1,12 +1,12 @@
 # Project Development Plan
 
-**Version 0.11 — 2027-01-01**
+**Version 0.12 — 2027-01-01**
 
 ## Accepted methodology (DEC-012)
 
 | Phase | Development stage | Status | Intended outputs |
 |---|---|---|---|
-| 1 | Business requirements and conceptual design | In progress | Proposal, BRR, ADR, ODR, stakeholder/candidate workflow review |
+| 1 | Business requirements and conceptual design | Conceptual review complete; audit and formal closure approval pending | Proposal, BRR, ADR, ODR, stakeholder/candidate workflow review |
 | 2 | Detailed functional design | Pending | Business rules, matching and equivalency models, scoring definitions, workflows, acceptance criteria |
 | 3 | Technical architecture | Pending | Data models, agent contracts, APIs, security design, deployment choices |
 | 4 | Implementation | Pending | Code, integration, unit and integration tests |
@@ -22,7 +22,7 @@ The phases are accepted. Output descriptions are planning elaborations. No dates
 |---|---|
 | 1 Vision | Accepted |
 | 2 Architecture | Accepted as working baseline; detailed revisions proposed |
-| 3 Candidate profile | Revised, under review; clearance, technology and responsibility requirements added |
+| 3 Candidate profile | Reviewed; detailed proposals remain open; clearance, technology and responsibility requirements added |
 | 4 Discovery and ingestion | Reviewed; detailed proposals remain open |
 | 5 Relevance and competitiveness | Reviewed; accepted principles DEC-031–036; proposed principles and detailed decisions remain in ODR |
 | 6 Employment barriers | Reviewed; detailed proposals remain open; DEC-037–040 proposed and DEC-041 accepted |
@@ -32,13 +32,37 @@ The phases are accepted. Output descriptions are planning elaborations. No dates
 | 10 Technology stack | Reviewed and accepted; DEC-060–071 accepted; implementation details remain open |
 | 11 Roadmap | Reviewed and accepted; DEC-072–079 accepted; schedules and thresholds remain open |
 | 12 Success metrics | Reviewed and accepted; DEC-080–090 accepted; numerical targets remain provisional |
-| 13 Project establishment | Working identity; remaining details pending |
+| 13 Project establishment | Reviewed and accepted; DEC-091–100 accepted; Phase 1 audit and closure approval pending |
 
-Next original section to review: Section 13 — Project Establishment. Sections 4 through 12 remain reviewed with detailed proposals and unresolved decisions tracked in the ODR. Section 11 establishes the accepted nine-milestone roadmap, MVP scope and incremental pilot strategy.
+All 13 original proposal sections have been reviewed. Conceptual review is complete. Documentation audit and formal project-owner closure approval remain pending.
 
 The accepted development environment is EC2 with a Mac using VS Code Remote SSH (DEC-013). Section 4's accepted shared-repository and analysis-reuse principles (DEC-017) and reevaluation outcomes (DEC-018) are Phase 1 requirements; their implementation details remain deferred.
 
-Version 0.11 records acceptance of Section 12 and DEC-080–090. The seven-phase methodology remains authoritative; implementation uses nine functional milestones, a bounded MVP and an incremental multi-candidate pilot. Security and isolation begin in Milestone 1, administrative configuration precedes qualification analysis and automated discovery follows validated core analysis. Success measurement, independent evaluation, document factual integrity and mandatory quality gates are required before pilot release. Numerical targets remain provisional pending detailed design, calibration and testing. Phase 1 remains in progress; Section 13 is next for review. No schedules or deadlines are approved.
+Version 0.12 records acceptance of Section 13 and DEC-091–100. The seven-phase methodology remains authoritative; implementation uses nine functional milestones, a bounded MVP and an incremental multi-candidate pilot. Security and isolation begin in Milestone 1, administrative configuration precedes qualification analysis and automated discovery follows validated core analysis. Success measurement, independent evaluation, document factual integrity and mandatory quality gates are required before pilot release. Numerical targets remain provisional pending detailed design, calibration and testing. Phase 1 conceptual review is complete; its audit and formal owner closure approval are pending. No schedules or deadlines are approved.
+
+## Proposed Phase 2 functional design workstreams
+
+Phase 2 is proposed planning only. This documentation does not commence Phase 2 design or implementation.
+
+| Workstream | Scope |
+|---|---|
+| FD-01 Authentication, authorization and account lifecycle | Authentication, roles, account lifecycle, session and authorization rules |
+| FD-02 Master candidate profile | Candidate profile schema, evidence, lifecycle and validation |
+| FD-03 Technology and professional skill catalog | Catalog structure, taxonomy, proficiency and evidence |
+| FD-04 Equivalency models and transferability calculations | Directional equivalencies, factors, calculations and uncertainty |
+| FD-05 Job discovery, ingestion and structured analysis | Discovery authorization, ingestion, provenance, deduplication and analysis |
+| FD-06 Mandatory eligibility and employment barriers | Mandatory criteria, barriers, uncertainty, evidence and release gates |
+| FD-07 Experience, proficiency and responsibility assessment | Independent experience dimensions and responsibility evaluation |
+| FD-08 Candidate relevance and competitiveness scoring | Relevance, competitiveness and recommendation rules |
+| FD-09 Career improvement analysis | Independent recurring-gap and development analysis |
+| FD-10 Resume intelligence | Resume selection, tailoring, evidence, validation and versioning |
+| FD-11 Cover letter generation | Evidence-backed generation, quality, review and traceability |
+| FD-12 Candidate dashboard and application lifecycle | Dashboard actions, pipeline, outcomes and reporting |
+| FD-13 Administration and configuration management | Administrator configuration, audit, governance and permissions |
+| FD-14 Agent workflows and reevaluation behavior | Agent contracts, orchestration, triggers, retries and reevaluation |
+| FD-15 Success metrics, evaluation and acceptance criteria | Metric definitions, datasets, scoring, gates and traceability |
+
+Each workstream shall produce detailed functional requirements, business rules, workflow definitions, decision tables where applicable, input/output definitions, validation rules, exception handling, representative scenarios and edge cases, requirements and architectural-decision traceability, and testable acceptance criteria.
 
 ## Accepted nine-milestone functional roadmap
 

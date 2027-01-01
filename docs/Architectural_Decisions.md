@@ -1,6 +1,6 @@
 # Architectural Decision Register (ADR)
 
-**Version 0.11 — 2027-01-01**
+**Version 0.12 — 2027-01-01**
 
 IDs are CareerIntel-local and do not refer to any other project's ADRs. Acceptance follows the conversation, including partially accepted principles. This register preserves unresolved details rather than treating related agreements as blanket approval.
 
@@ -610,6 +610,126 @@ The default candidate dashboard shall prioritize actionable tasks, pending appli
 
 **Remaining implementation questions:** Quantitative readiness thresholds, review authority and rollback/stop criteria.
 
+## DEC-091 — Project Independence
+
+**Status:** Accepted.
+
+**Decision:** CareerIntel shall remain an independent project with its own requirements, architecture, code and documentation.
+
+**Rationale:** Separate governance and artifacts prevent unintended coupling to unrelated projects and preserve clear ownership.
+
+**Implications:** CareerIntel identifiers, repositories, registers and documentation shall remain separate from Claims Decision and any other project.
+
+**Remaining implementation questions:** None for the project-establishment decision; enforce independence in repository and documentation reviews.
+
+## DEC-092 — Project Owner Decision Authority
+
+**Status:** Accepted.
+
+**Decision:** The project owner shall retain final authority over material business, architectural and scope decisions.
+
+**Rationale:** A clearly identified decision authority prevents AI assistants or routine implementation work from changing accepted project direction.
+
+**Implications:** AI assistants provide analysis and execution support but cannot independently alter accepted decisions.
+
+**Remaining implementation questions:** Define formal approval evidence and release decision procedures during later governance refinement.
+
+## DEC-093 — Authoritative Project Repository
+
+**Status:** Accepted.
+
+**Decision:** The CareerIntel GitHub repository shall be the authoritative source of approved project documentation and application code.
+
+**Rationale:** A single authoritative repository provides traceability, version control and an approved baseline.
+
+**Implications:** Approved Markdown documentation and application code shall reside in the repository; local or chat artifacts are not authoritative.
+
+**Remaining implementation questions:** Repository access, branch protection and archival procedures.
+
+## DEC-094 — Controlled Decision Revisions
+
+**Status:** Accepted.
+
+**Decision:** Material changes to accepted decisions shall be documented through controlled revisions that preserve decision history.
+
+**Rationale:** Preserving original decisions and rationale supports auditability and prevents silent requirement or architecture changes.
+
+**Implications:** Controlled revisions require project-owner approval and updates to affected requirements, designs, code and tests.
+
+**Remaining implementation questions:** Revision notation and approval-record format.
+
+## DEC-095 — Documentation Baseline Management
+
+**Status:** Accepted.
+
+**Decision:** Documentation baselines shall be version-controlled and distinguishable from application releases.
+
+**Rationale:** Documentation and application release versions have different scope and lifecycle evidence.
+
+**Implications:** Historical documentation versions remain preserved; approved documentation baselines may receive annotated Git tags without implying application release status.
+
+**Remaining implementation questions:** Tag naming, signing and approval evidence; `docs-v0.12` is recommended for the proposed Phase 1 baseline.
+
+## DEC-096 — Phase Transition Governance
+
+**Status:** Accepted.
+
+**Decision:** Each development phase shall have defined completion criteria and require project-owner approval before formal transition.
+
+**Rationale:** Explicit phase gates prevent undocumented or premature progression.
+
+**Implications:** Phase 1 remains open until its audit and formal closure approval are complete; Phase 2 cannot begin solely because planning artifacts exist.
+
+**Remaining implementation questions:** Closure evidence and approval record format.
+
+## DEC-097 — Open Decision Resolution
+
+**Status:** Accepted.
+
+**Decision:** Open decisions shall be assigned to appropriate resolution phases and addressed before implementation of affected functionality.
+
+**Rationale:** Deferred decisions remain explicit risks and must not be silently converted into implementation assumptions.
+
+**Implications:** An affected component shall not proceed beyond the point at which unresolved decisions block its requirements or design.
+
+**Remaining implementation questions:** Assignment, dependency and resolution tracking procedures.
+
+## DEC-098 — Functional Design Before Implementation
+
+**Status:** Accepted.
+
+**Decision:** Detailed functional specifications shall precede the technical design and implementation of applicable functionality.
+
+**Rationale:** Testable business rules and workflows are required before implementation contracts and code.
+
+**Implications:** Phase 2 functional design shall precede affected technical design and implementation; planning does not authorize design or implementation.
+
+**Remaining implementation questions:** Functional-specification review and approval procedures.
+
+## DEC-099 — Requirements Traceability
+
+**Status:** Accepted.
+
+**Decision:** Business requirements, architectural decisions, functional specifications, implementation and acceptance tests shall maintain traceability.
+
+**Rationale:** Traceability demonstrates that accepted scope is implemented and validated rather than inferred.
+
+**Implications:** Each functional design and implementation increment shall identify applicable requirements and decisions and retain test evidence.
+
+**Remaining implementation questions:** Traceability format and tooling.
+
+## DEC-100 — Phase 1 Tagged Baseline
+
+**Status:** Accepted.
+
+**Decision:** The approved Phase 1 documentation shall be preserved as a tagged Git baseline following validation and project-owner approval.
+
+**Rationale:** A tagged baseline provides a reproducible record of the approved conceptual and governance documentation.
+
+**Implications:** `docs-v0.12` is recommended after audit and approval; this update does not create or push the tag.
+
+**Remaining implementation questions:** Tag signature, repository permissions and post-tag change procedure.
+
 ## DEC-080 — Primary Business Success Metric
 
 **Status:** Accepted.
@@ -836,3 +956,13 @@ The default candidate dashboard shall prioritize actionable tasks, pending appli
 | DEC-088 | Accepted |
 | DEC-089 | Accepted |
 | DEC-090 | Accepted |
+| DEC-091 | Accepted |
+| DEC-092 | Accepted |
+| DEC-093 | Accepted |
+| DEC-094 | Accepted |
+| DEC-095 | Accepted |
+| DEC-096 | Accepted |
+| DEC-097 | Accepted |
+| DEC-098 | Accepted |
+| DEC-099 | Accepted |
+| DEC-100 | Accepted |

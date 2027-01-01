@@ -1,10 +1,10 @@
 # Change Log
 
-**Current version:** v0.11 — 2027-01-01
+**Current version:** v0.12 — 2027-01-01
 
-**Previous baseline:** v0.10 — 2026-12-31
+**Previous baseline:** v0.11 — 2027-01-01
 
-This chronology follows conversational sequence, not individual message timestamps. The initial documentation baseline was v0.1; sequence 13 records v0.2, sequence 14 records v0.3, sequence 15 records v0.4, sequence 16 records v0.5, sequence 17 records v0.6, sequence 18 records v0.7, sequence 19 records v0.8, sequence 20 records v0.9, sequence 21 records v0.10 and sequence 22 records v0.11.
+This chronology follows conversational sequence, not individual message timestamps. The initial documentation baseline was v0.1; sequence 13 records v0.2, sequence 14 records v0.3, sequence 15 records v0.4, sequence 16 records v0.5, sequence 17 records v0.6, sequence 18 records v0.7, sequence 19 records v0.8, sequence 20 records v0.9, sequence 21 records v0.10, sequence 22 records v0.11 and sequence 23 records v0.12.
 
 | Sequence | Change | Result / status |
 |---|---|---|
@@ -30,6 +30,7 @@ This chronology follows conversational sequence, not individual message timestam
 | 20 | Update documentation to v0.9; accept Section 10 and DEC-060–071; document the modular-monolith architecture, separate background worker, initial OpenAI stack, PostgreSQL, private S3 storage, Docker and testing approach; retain unresolved implementation choices in the ODR. | Section 10 reviewed and accepted; Section 11 — Development Roadmap next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
 | 21 | Update documentation to v0.10; accept Section 11 and DEC-072–079; document the nine-milestone roadmap, MVP scope and incremental pilot strategy; preserve historical roadmap context and retain unresolved schedules, staffing, pilot, budget and acceptance thresholds in the ODR. | Section 11 reviewed and accepted; Section 12 — Success Metrics next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
 | 22 | Update documentation to v0.11; accept Section 12 and DEC-080–090; document the success-measurement framework, independent evaluation categories, mandatory quality gates and evaluation traceability; retain provisional numerical targets and unresolved implementation details in the ODR. | Section 12 reviewed and accepted; Section 13 — Project Establishment next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
+| 23 | Update documentation to v0.12; accept Section 13 and DEC-091–100; complete the conceptual review of all 13 proposal sections; establish project governance, repository authority, change control and documentation-baseline policies; document proposed Phase 2 workstreams and retain Phase 1 audit/closure approval pending. | All 13 sections reviewed; Phase 1 conceptual review complete; documentation audit and formal closure approval pending; Phase 2 not commenced; documentation-only, no application code, AWS resources, ZIP, commit, push or tag |
 
 ## Editorial and verification notes
 
@@ -47,4 +48,5 @@ This chronology follows conversational sequence, not individual message timestam
 - The v0.9 update is documentation-only. It records acceptance of Section 10 and DEC-060–071, retains unresolved architecture and infrastructure detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
 - The v0.10 update is documentation-only. It records acceptance of Section 11 and DEC-072–079, retains unresolved planning and pilot detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
 - The v0.11 update is documentation-only. It records acceptance of Section 12 and DEC-080–090, retains numerical targets as provisional and unresolved implementation detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
+- The v0.12 update is documentation-only. It records acceptance of Section 13 and DEC-091–100, preserves unresolved decisions for later phases, and does not implement application behavior, provision AWS resources, create a ZIP, commit, push or tag.
 - Future revisions should record date, change, decision/requirement IDs, approval status and rationale.

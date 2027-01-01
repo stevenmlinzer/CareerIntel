@@ -1,8 +1,10 @@
 # Open Decision Register (ODR)
 
-**Version 0.11 — 2027-01-01**
+**Version 0.12 — 2027-01-01**
 
 All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
+
+Section 13 project-establishment decisions DEC-091 through DEC-100 are accepted and do not open additional implementation decisions. The Phase 1 documentation audit has preserved all 140 prior open decisions; none is silently removed because Phase 1 is complete. Their resolution phases and dependencies remain as recorded below and may be refined during later functional design.
 
 ## Five explicitly deferred equivalency decisions
 
