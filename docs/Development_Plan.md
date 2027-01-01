@@ -1,6 +1,6 @@
 # Project Development Plan
 
-**Version 0.9 — 2026-12-31**
+**Version 0.10 — 2026-12-31**
 
 ## Accepted methodology (DEC-012)
 
@@ -30,19 +30,43 @@ The phases are accepted. Output descriptions are planning elaborations. No dates
 | 8 Cover letter | Reviewed; detailed proposals remain open; DEC-048–052 proposed and DEC-053 accepted |
 | 9 Dashboard | Reviewed; detailed proposals remain open; DEC-054–057 proposed and DEC-058–059 accepted |
 | 10 Technology stack | Reviewed and accepted; DEC-060–071 accepted; implementation details remain open |
-| 11 Roadmap | Next for review |
-| 12 Success metrics | Pending |
+| 11 Roadmap | Reviewed and accepted; DEC-072–079 accepted; schedules and thresholds remain open |
+| 12 Success metrics | Next for review |
 | 13 Project establishment | Working identity; remaining details pending |
 
-Next original section to review: Section 11 — Development Roadmap. Sections 4 through 10 remain reviewed with detailed proposals and unresolved decisions tracked in the ODR. Section 10 establishes the accepted stack and modular-monolith architecture while implementation choices remain open.
+Next original section to review: Section 12 — Success Metrics. Sections 4 through 11 remain reviewed with detailed proposals and unresolved decisions tracked in the ODR. Section 11 establishes the accepted nine-milestone roadmap, MVP scope and incremental pilot strategy.
 
 The accepted development environment is EC2 with a Mac using VS Code Remote SSH (DEC-013). Section 4's accepted shared-repository and analysis-reuse principles (DEC-017) and reevaluation outcomes (DEC-018) are Phase 1 requirements; their implementation details remain deferred.
 
-Version 0.9 records acceptance of Section 10 and DEC-060–071. The modular monolith, separate background worker, initial OpenAI stack, PostgreSQL, private S3 storage and testing approach are accepted; detailed infrastructure and implementation choices remain open. Phase 1 remains in progress; Section 11 is next for review. Initial development should use the existing EC2 instance and minimize additional AWS services.
+Version 0.10 records acceptance of Section 11 and DEC-072–079. The seven-phase methodology remains authoritative; implementation uses nine functional milestones, a bounded MVP and an incremental multi-candidate pilot. Security and isolation begin in Milestone 1, administrative configuration precedes qualification analysis and automated discovery follows validated core analysis. Phase 1 remains in progress; Section 12 is next for review. No schedules or deadlines are approved.
 
-## Original functional delivery roadmap (proposed)
+## Accepted nine-milestone functional roadmap
 
-This eight-step feature roadmap is not the seven-phase methodology; it is a potential sequencing of implementation work after applicable design decisions are resolved. Candidate-initiated discovery may contribute jobs to the shared repository before automated discovery is built; step 5 describes a potential later automated-discovery feature, not a prerequisite for JD-024.
+| Milestone | Deliverables and completion criteria |
+|---|---|
+| 1 — Application Foundation | Backend, frontend, database/migrations, Cognito authentication/authorization, self-registration, administrator management, isolation, Docker, logging, error handling and automated testing; end-to-end foundational behavior and traceability |
+| 2 — Candidate Profile Management | Master profile, history, technologies, skills, industry/domain experience, education, certifications, clearances, restrictions/preferences, independent experience dimensions and resume management; isolated, tested workflows |
+| 3 — Administrative Configuration | Catalogs, directional equivalencies, qualification/substitution rules, history/auditability, reevaluation and administrator changes without source changes; enforceable, traceable configuration |
+| 4 — Job Requisition Ingestion | Shared repository, manual entry/uploads/supported URLs, deduplication, versioning, Job Analysis Agent, structured outputs, source attribution/history and reuse; validated requisition capture and reuse |
+| 5 — Candidate Qualification and Barrier Analysis | Eligibility, relevance, competitiveness, equivalencies, responsibilities, barriers, career improvement, evidence-backed recommendations and independent profile/resume analysis; accurate, isolated, evidenced and reevaluable outputs |
+| 6 — Resume and Cover Letter Intelligence | Existing-resume tailoring, master-profile generation, candidate comparison/selection, hybrid letters, clarification questions, editing/approval/versioning/export and fabrication prevention; factual, approved and traceable documents |
+| 7 — Candidate Dashboard and Application Tracking | Action-first dashboard, sorting, integrated analyses, preparation/submission/interviews/offers/employment tracking and outside-CareerIntel employment; usable, isolated candidate workflow |
+| 8 — Automated Job Discovery | Configured authorized sources/APIs/web ingestion/email, scheduling, deduplication, freshness, background processing and relevant evaluation; authorized, reusable and failure-aware discovery |
+| 9 — Pilot Readiness | End-to-end integration and testing, AI evaluation, authorization/isolation, equivalency/barrier/factual/deduplication/failure validation and operational/cost measurement; approved readiness criteria |
+
+Each milestone requires defined deliverables, completion criteria, test coverage and requirement traceability.
+
+## Minimum viable product and incremental pilot
+
+The MVP includes authentication, profiles/resumes, administrator equivalencies, shared requisitions, manual and limited automated ingestion, qualification/competitiveness/barrier/career improvement analysis, resume/cover-letter intelligence, dashboard and application/employment tracking. Large-scale crawling, advanced employer research, automated submission, billing, mobile applications and large-scale production infrastructure are deferred.
+
+Pilot stages are one candidate, approximately 3–5 candidates and approximately 10–25 candidates. Stage 2 and Stage 3 counts are proposed planning targets. Multi-user authorization and isolation must be tested before live pilot use. Progression requires demonstrated quality, security, usefulness and operational readiness.
+
+## Historical original functional delivery roadmap
+
+The following eight-step roadmap was originally proposed. It is preserved for historical context and is superseded by the accepted nine-milestone roadmap above; it is not the current implementation commitment.
+
+This eight-step feature roadmap is not the seven-phase methodology and does not override DEC-072–079. Candidate-initiated discovery may contribute jobs to the shared repository before automated discovery is built; step 5 describes a potential later automated-discovery feature, not a prerequisite for JD-024.
 
 | Step | Feature deliverable |
 |---|---|

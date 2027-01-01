@@ -1,10 +1,10 @@
 # Change Log
 
-**Current version:** v0.9 — 2026-12-31
+**Current version:** v0.10 — 2026-12-31
 
-**Previous baseline:** v0.8 — 2026-12-31
+**Previous baseline:** v0.9 — 2026-12-31
 
-This chronology follows conversational sequence, not individual message timestamps. The initial documentation baseline was v0.1; sequence 13 records v0.2, sequence 14 records v0.3, sequence 15 records v0.4, sequence 16 records v0.5, sequence 17 records v0.6, sequence 18 records v0.7, sequence 19 records v0.8 and sequence 20 records v0.9.
+This chronology follows conversational sequence, not individual message timestamps. The initial documentation baseline was v0.1; sequence 13 records v0.2, sequence 14 records v0.3, sequence 15 records v0.4, sequence 16 records v0.5, sequence 17 records v0.6, sequence 18 records v0.7, sequence 19 records v0.8, sequence 20 records v0.9 and sequence 21 records v0.10.
 
 | Sequence | Change | Result / status |
 |---|---|---|
@@ -28,6 +28,7 @@ This chronology follows conversational sequence, not individual message timestam
 | 18 | Update documentation to v0.7; review Section 8; add proposed DEC-048–052 and accepted DEC-053; extend the BRR with CL-001–021; expand ODR cover-letter research, quality, questions, disclosure, templates, export, validation, versioning and reevaluation decisions. | Section 8 reviewed; Section 9 — Candidate Dashboard next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
 | 19 | Update documentation to v0.8; review Section 9; add proposed DEC-054–057 and accepted DEC-058–059; extend the BRR with CD-001–022; expand ODR dashboard layout, prioritization, filters, thresholds, run controls, notifications, workflow, metrics, accessibility and responsive design. | Section 9 reviewed; Section 10 — Technology Stack next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
 | 20 | Update documentation to v0.9; accept Section 10 and DEC-060–071; document the modular-monolith architecture, separate background worker, initial OpenAI stack, PostgreSQL, private S3 storage, Docker and testing approach; retain unresolved implementation choices in the ODR. | Section 10 reviewed and accepted; Section 11 — Development Roadmap next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
+| 21 | Update documentation to v0.10; accept Section 11 and DEC-072–079; document the nine-milestone roadmap, MVP scope and incremental pilot strategy; preserve historical roadmap context and retain unresolved schedules, staffing, pilot, budget and acceptance thresholds in the ODR. | Section 11 reviewed and accepted; Section 12 — Success Metrics next; Phase 1 continues; documentation-only, no application code, AWS resources, ZIP, commit or push |
 
 ## Editorial and verification notes
 
@@ -43,4 +44,5 @@ This chronology follows conversational sequence, not individual message timestam
 - The v0.7 update is documentation-only. It records Section 8 proposals and acceptance statuses, retains unresolved cover-letter detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
 - The v0.8 update is documentation-only. It records Section 9 proposals and acceptance statuses, retains unresolved dashboard detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
 - The v0.9 update is documentation-only. It records acceptance of Section 10 and DEC-060–071, retains unresolved architecture and infrastructure detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
+- The v0.10 update is documentation-only. It records acceptance of Section 11 and DEC-072–079, retains unresolved planning and pilot detail in the ODR, and does not implement application behavior, provision AWS resources, create a ZIP, commit or push.
 - Future revisions should record date, change, decision/requirement IDs, approval status and rationale.

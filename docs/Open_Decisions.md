@@ -1,6 +1,6 @@
 # Open Decision Register (ODR)
 
-**Version 0.9 — 2026-12-31**
+**Version 0.10 — 2026-12-31**
 
 All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
 
@@ -43,7 +43,7 @@ All entries are open. The resolution stage is a planning designation, not a comm
 | OD-023 | Résumé and letter versioning, formats, evidence verification, approval and whether/how applications are submitted | Phase 1 review / detailed functional design |
 | OD-024 | Dashboard, excluded-jobs visibility, pipeline and feedback workflows | Phase 1 review / detailed functional design |
 | OD-025 | Production hosting, detailed authentication/authorization enforcement, data privacy/security, retention, agent orchestration and integration architecture. The stack and modular-monolith approach are accepted by DEC-060–071; hosting, provider adaptation, queue, network, secrets and operational implementation remain open. AWS Cognito User Pools in us-east-1 is accepted (DEC-023); this does not settle integration or security design. | Technical architecture; establish requirements in Phase 1 |
-| OD-026 | Pilot scope, multi-user transition, deployment milestones and support | Phase 1 review / technical architecture |
+| OD-026 | Pilot participant selection, exact Stage 2/Stage 3 participant counts and duration, multi-user transition support and pilot operations. The incremental one/3–5/10–25 strategy is accepted; counts are planning targets, not commitments. | Phase 1 review / technical architecture |
 | OD-027 | Metric definitions, initial benchmarks, success thresholds, representative evaluation sets and acceptance-test design | Detailed functional design / testing |
 | OD-028 | Formal BRR IDs for sections 6–13 and outstanding nonfunctional requirements | Phase 1 review |
 
@@ -188,3 +188,19 @@ The accepted technology and architecture decisions in DEC-060 through DEC-071 es
 | OD-115 | Performance, scalability and availability targets. | Detailed functional design / testing |
 | OD-116 | Framework and dependency versions. | Technical architecture |
 | OD-117 | Detailed AI agent evaluation datasets, success metrics and acceptance thresholds. | Detailed functional design / testing |
+
+## Section 11 development roadmap and pilot
+
+The milestone sequence, MVP scope, early security, administrative configuration, intelligence-first order and incremental pilot strategy are accepted under DEC-072–079. The following implementation decisions remain open.
+
+| ID | Open decision | Resolution stage |
+|---|---|---|
+| OD-118 | Development schedules and milestone durations. | Detailed functional design / project planning |
+| OD-119 | Detailed implementation task breakdown and dependencies for each milestone. | Detailed functional design |
+| OD-120 | Staffing and resource requirements. | Project planning |
+| OD-121 | Pilot participant selection and onboarding criteria. | Phase 1 review / pilot planning |
+| OD-122 | Exact pilot duration and binding participant counts. | Pilot planning |
+| OD-123 | Initial automated job discovery sources and authorization conditions. | Detailed functional design / technical architecture |
+| OD-124 | Pilot operating budget and cost controls. | Project planning |
+| OD-125 | Quantitative milestone acceptance thresholds and measurement methods. | Detailed functional design / testing |
+| OD-126 | Production release criteria and operational readiness gates. | Phase 1 review / testing / pilot planning |

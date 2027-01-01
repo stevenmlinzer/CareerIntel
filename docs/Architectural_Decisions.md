@@ -1,6 +1,6 @@
 # Architectural Decision Register (ADR)
 
-**Version 0.9 — 2026-12-31**
+**Version 0.10 — 2026-12-31**
 
 IDs are CareerIntel-local and do not refer to any other project's ADRs. Acceptance follows the conversation, including partially accepted principles. This register preserves unresolved details rather than treating related agreements as blanket approval.
 
@@ -514,6 +514,102 @@ The default candidate dashboard shall prioritize actionable tasks, pending appli
 
 **Remaining implementation questions:** Evaluation datasets, success metrics, acceptance thresholds and continuous calibration.
 
+## DEC-072 — Incremental Functional Implementation
+
+**Status:** Accepted.
+
+**Decision:** CareerIntel shall use incremental, milestone-based functional implementation within the accepted seven-phase development methodology.
+
+**Rationale:** Milestones provide bounded delivery increments without replacing the governing lifecycle phases.
+
+**Implications:** Functional work shall map to the nine accepted milestones, with deliverables, completion criteria, tests and requirement traceability.
+
+**Remaining implementation questions:** Detailed task breakdown, schedules and resource allocation.
+
+## DEC-073 — Early Security Implementation
+
+**Status:** Accepted.
+
+**Decision:** Authentication, authorization, security and candidate data isolation shall be implemented from the beginning.
+
+**Rationale:** Security and isolation are foundational properties, not features that can safely be deferred.
+
+**Implications:** Milestone 1 includes authentication and authorization; isolation tests are required before live pilot use.
+
+**Remaining implementation questions:** Detailed threat model, authorization enforcement, secrets, audit controls and security test design.
+
+## DEC-074 — Administrative Configuration First
+
+**Status:** Accepted.
+
+**Decision:** Applicable administrative configuration capabilities shall be established before candidate qualification analysis is implemented.
+
+**Rationale:** Qualification analysis depends on approved catalogs, equivalencies and substitution rules.
+
+**Implications:** Milestone 3 precedes qualification and barrier analysis in Milestone 5. Administrators shall change approved configuration without changing application source.
+
+**Remaining implementation questions:** Configuration interfaces, permissions, versioning and approval workflows.
+
+## DEC-075 — Intelligence-First Development
+
+**Status:** Accepted.
+
+**Decision:** CareerIntel shall prioritize job analysis and candidate qualification accuracy before large-scale automated job discovery.
+
+**Rationale:** Reliable analysis is required before discovery volume can provide useful or trustworthy results.
+
+**Implications:** Automated discovery is Milestone 8, after core analytical functionality is validated.
+
+**Remaining implementation questions:** Analytical acceptance criteria, discovery source priorities and pilot discovery scope.
+
+## DEC-076 — Milestone Completion and Traceability
+
+**Status:** Accepted.
+
+**Decision:** Each implementation milestone shall have defined completion criteria and traceability to requirements and tests.
+
+**Rationale:** Explicit completion evidence prevents milestone progress from relying on informal or unverifiable claims.
+
+**Implications:** Milestones shall identify deliverables, tests and requirement IDs before implementation is considered complete.
+
+**Remaining implementation questions:** Traceability format, review authority and exact acceptance thresholds.
+
+## DEC-077 — Minimum Viable Product
+
+**Status:** Accepted.
+
+**Decision:** CareerIntel shall deliver a complete, limited-scope MVP before introducing advanced or large-scale capabilities.
+
+**Rationale:** A bounded MVP validates the complete core workflow while reducing premature operational complexity.
+
+**Implications:** Deferred functionality remains outside the MVP but may remain in the long-term roadmap.
+
+**Remaining implementation questions:** Detailed MVP acceptance criteria and production-release criteria.
+
+## DEC-078 — Incremental Multi-Candidate Pilot
+
+**Status:** Accepted.
+
+**Decision:** CareerIntel shall be designed for multiple candidates from the beginning, with live pilot participation introduced incrementally.
+
+**Rationale:** Shared requisition processing and candidate isolation must be validated before scale increases.
+
+**Implications:** Pilot stages are one candidate, approximately 3–5 candidates, then approximately 10–25 candidates; Stage 2 and Stage 3 counts are planning targets.
+
+**Remaining implementation questions:** Participant selection, exact duration and participant counts, support and budget.
+
+## DEC-079 — Pilot Progression Criteria
+
+**Status:** Accepted.
+
+**Decision:** Progression between pilot stages shall be based on validated quality, security, usefulness and operational readiness.
+
+**Rationale:** Pilot growth should depend on evidence rather than elapsed time or participant demand alone.
+
+**Implications:** Each stage requires demonstrated quality, security, usefulness and operational readiness before the next stage.
+
+**Remaining implementation questions:** Quantitative readiness thresholds, review authority and rollback/stop criteria.
+
 ## Status summary
 
 | Decision | Register status |
@@ -589,3 +685,11 @@ The default candidate dashboard shall prioritize actionable tasks, pending appli
 | DEC-069 | Accepted |
 | DEC-070 | Accepted |
 | DEC-071 | Accepted |
+| DEC-072 | Accepted |
+| DEC-073 | Accepted |
+| DEC-074 | Accepted |
+| DEC-075 | Accepted |
+| DEC-076 | Accepted |
+| DEC-077 | Accepted |
+| DEC-078 | Accepted |
+| DEC-079 | Accepted |

@@ -1,6 +1,6 @@
 # Project Proposal
 
-**CareerIntel v0.9 — 2026-12-31**
+**CareerIntel v0.10 — 2026-12-31**
 
 ## 1. Project vision — Accepted
 
@@ -391,9 +391,57 @@ AWS infrastructure shall be introduced incrementally based on operational requir
 
 Section 10 is reviewed and accepted. DEC-060–071 record the accepted stack and architecture. Detailed implementation choices remain open in the ODR. Section 11 — Development Roadmap is next. Phase 1 remains in progress.
 
-## 11. Development roadmap — Pending detailed review of delivery scope
+## 11. Development roadmap — Reviewed and accepted
 
-Original functional delivery sequence: candidate profile/master résumé, then ingestion/extraction, eligibility/relevance/barriers, targeted résumé/cover letter, automated discovery/email, tracking/employer research, feedback, then multi-user security/scalability. Prioritize reliable assessment before large-scale discovery. This is a proposed feature roadmap, distinct from the seven accepted development methodology phases in the Development Plan (DEC-012).
+### 11.1 Development methodology
+
+The seven-phase development methodology established in DEC-012 remains authoritative:
+
+1. Business Requirements and Conceptual Design
+2. Detailed Functional Design
+3. Technical Architecture
+4. Implementation
+5. Testing and Validation
+6. Pilot Deployment
+7. Continuous Improvement
+
+Phase 1 remains in progress. The lifecycle phases are distinct from the nine functional implementation milestones below.
+
+### 11.2 Functional implementation milestones
+
+| Milestone | Scope | Completion criteria |
+|---|---|---|
+| 1 — Application Foundation | Backend, frontend, database/migrations, Cognito authentication and authorization, candidate self-registration, administrator account management, isolation, Docker, logging, error handling and automated testing | Foundations operate end-to-end under accepted security and test policies; requirements and tests are traceable |
+| 2 — Candidate Profile Management | Master profile, employment history, technologies, skills, industry/domain experience, education, certifications, clearances, restrictions/preferences, independent experience dimensions and resume upload/management | Candidate profile and resume workflows are complete, isolated and covered by tests |
+| 3 — Administrative Configuration | Technology/skill catalogs, directional equivalencies, qualification/substitution rules, configuration history/auditability, reevaluation and administrator updates without source changes | Authorized administrators can configure and audit approved values; rules are enforceable and traceable |
+| 4 — Job Requisition Ingestion | Shared repository, manual entry, uploads, supported URLs, deduplication, versioning, Job Analysis Agent, structured outputs, attribution/history and reuse | Requisitions are captured, versioned, attributed and objectively reusable across candidates |
+| 5 — Candidate Qualification and Barrier Analysis | Mandatory eligibility, relevance, competitiveness, approved directional equivalencies, responsibilities, barriers, career improvement and evidence-backed recommendations | Candidate-specific assessments are accurate, independent, evidenced and reevaluable |
+| 6 — Resume and Cover Letter Intelligence | Existing-resume tailoring, master-profile generation, candidate comparison/selection, hybrid letters, clarification questions, editing, approval, versioning, export and fabrication prevention | Generated documents are factual, candidate-approved, traceable and covered by tests |
+| 7 — Candidate Dashboard and Application Tracking | Action-first dashboard, configurable sorting, integrated analyses, preparation/submission/interview/offer/employment tracking and outside-CareerIntel employment | Candidate actions, pipeline state and outcomes are usable and isolated |
+| 8 — Automated Job Discovery | Administrator-configured sources, approved APIs, permitted web ingestion, email recommendations, scheduling, deduplication, freshness, background processing and automatic relevant evaluation | Discovery operates only through authorized sources and preserves shared-repository reuse |
+| 9 — Pilot Readiness | End-to-end integration, functional testing, AI evaluation, authorization/isolation validation, equivalency/barrier/factual/deduplication/failure validation and cost/performance measurement | Approved acceptance criteria are met; unresolved quantitative thresholds remain explicitly tracked |
+
+Each milestone requires defined deliverables, completion criteria, test coverage and traceability to requirements.
+
+### 11.3 Minimum viable product
+
+The MVP includes candidate and administrator authentication; master candidate profiles and resume management; administrator-managed equivalencies; a shared job requisition repository; manual and limited automated ingestion; candidate qualification and competitiveness analysis; employment barrier analysis; career improvement recommendations; resume and cover-letter generation; the candidate dashboard; and application/employment acceptance tracking.
+
+Deferred MVP features include large-scale automated job crawling, advanced employer research, automated application submission, subscription/billing, mobile applications and large-scale production infrastructure. Deferral does not exclude a future roadmap.
+
+### 11.4 Incremental pilot strategy
+
+CareerIntel shall be designed for multiple candidates from the beginning. Live participation shall be introduced incrementally:
+
+- Stage 1: one candidate for real-world workflow validation.
+- Stage 2: approximately 3–5 candidates to evaluate diverse qualifications and shared requisition processing.
+- Stage 3: approximately 10–25 candidates to evaluate operational performance and scalability.
+
+Stage 2 and Stage 3 counts are proposed planning targets, not binding commitments. Multi-user authorization and candidate data isolation must be tested before any live pilot, including Stage 1. Progression requires demonstrated quality, security, usefulness and operational readiness.
+
+### 11.5 Review outcome
+
+Section 11 is reviewed and accepted. DEC-072–079 establish milestone, security, configuration, intelligence-first, traceability, MVP and pilot principles. Development schedules, detailed tasks, staffing, participant selection, exact pilot duration/counts, discovery sources, budget, quantitative thresholds and production-release criteria remain open.
 
 ## 12. Success metrics — Pending detailed review
 
@@ -401,4 +449,4 @@ Proposed primary metric: qualified application-to-interview conversion rate. Sup
 
 ## 13. Project establishment — Working identity; remaining details pending
 
-Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.9 captures the conversation, not a production release. Sections 5 through 10 are reviewed; Section 11 — Development Roadmap is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.
+Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.10 captures the conversation, not a production release. Sections 5 through 11 are reviewed; Section 12 — Success Metrics is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.

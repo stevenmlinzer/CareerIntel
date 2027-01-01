@@ -1,6 +1,6 @@
 # Business Requirements Register (BRR)
 
-**Version 0.9 — 2026-12-31**
+**Version 0.10 — 2026-12-31**
 
 Status key: A = accepted user requirement or explicitly agreed principle; P = proposed; A/P = accepted core, proposed detail. Requirements derived from accepted scope are labeled accordingly; individual IDs were generally introduced by the assistant as proposals. No implementation or acceptance test has yet been executed.
 
@@ -355,6 +355,25 @@ The outcomes below trace to DEC-060–071. Detailed implementation choices remai
 | NFR-014 | Retain the shared versioned job requisition repository and candidate-specific evaluations. | A | DEC-062, DEC-065 |
 | NFR-015 | Keep application decisions with the candidate. | A | DEC-062 |
 | NFR-016 | Resolve specific LLM models, pgvector need, production database/backup configuration, hosting, queue, scheduling, network, monitoring, CI/CD, secrets, retention/deletion/recovery, performance targets, dependency versions and evaluation thresholds through later design decisions. | P | DEC-060–071 |
+
+## Roadmap, MVP and pilot (RD)
+
+| ID | Requirement | Status | Decision trace |
+|---|---|---|---|
+| RD-001 | Implement functional work incrementally through nine milestones within the seven-phase methodology. | A | DEC-072 |
+| RD-002 | Include defined deliverables, completion criteria, test coverage and requirement traceability for every milestone. | A | DEC-076 |
+| RD-003 | Implement authentication, authorization, security and candidate data isolation from the beginning. | A | DEC-073 |
+| RD-004 | Establish applicable administrative catalogs, equivalencies and substitution configuration before qualification analysis. | A | DEC-074 |
+| RD-005 | Prioritize job and candidate qualification accuracy before large-scale automated discovery. | A | DEC-075 |
+| RD-006 | Deliver a complete, limited-scope MVP before advanced or large-scale capabilities. | A | DEC-077 |
+| RD-007 | Include candidate and administrator authentication, profile/resume management, equivalencies, shared requisitions, ingestion, qualification/barrier analysis, career improvement, resume/cover-letter intelligence, dashboard and application/employment tracking in the MVP. | A | DEC-077 |
+| RD-008 | Defer large-scale crawling, advanced employer research, automated submission, billing, mobile applications and large-scale production infrastructure from the MVP. | A | DEC-077 |
+| RD-009 | Design for multiple candidates from the beginning. | A | DEC-078 |
+| RD-010 | Introduce live pilot participation incrementally through one candidate, approximately 3–5 candidates and approximately 10–25 candidates. | A/P | DEC-078 |
+| RD-011 | Test multi-user authorization and candidate data isolation before any live pilot, including Stage 1. | A | DEC-073, DEC-078 |
+| RD-012 | Progress pilot stages only after demonstrated quality, security, usefulness and operational readiness. | A | DEC-079 |
+| RD-013 | Preserve candidate responsibility for application decisions. | A | DEC-020, DEC-062 |
+| RD-014 | Establish schedules, staffing, pilot selection/duration/counts, discovery sources, budget and quantitative acceptance/release thresholds through later planning. | P | DEC-072–079 |
 
 ## Other requirements not yet assigned IDs
 
