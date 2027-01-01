@@ -1,6 +1,6 @@
 # Project Proposal
 
-**CareerIntel v0.8 — 2026-12-31**
+**CareerIntel v0.9 — 2026-12-31**
 
 ## 1. Project vision — Accepted
 
@@ -365,9 +365,31 @@ The candidate-centered workflow is: discovery → evaluation → candidate revie
 
 Shared requisition status is distinct from an individual candidate's application status (DEC-021). A candidate's decision or application progress must not overwrite the shared requisition's lifecycle status. Candidates may report accepted employment, including an opportunity found or pursued outside CareerIntel (DEC-022). Attribution categories, outcome reporting and whether acceptance pauses job discovery remain open.
 
-## 10. Technology stack — Pending detailed review
+## 10. Technology stack — Reviewed and accepted
 
-Preliminary recommendations, not technical decisions: Python/FastAPI backend; React/TypeScript frontend; OpenAI Agents SDK and OpenAI API; PostgreSQL with pgvector; Python document processing; AWS S3; Celery/Redis if needed; Docker; AWS Cognito User Pools (accepted for authentication in us-east-1; detailed integration remains open); GitHub; AWS deployment. EC2 as the primary development environment, with a Mac using VS Code Remote SSH, is accepted separately in DEC-013. Reuse familiar tooling where appropriate without coupling to any other project. Avoid unnecessary initial infrastructure.
+The accepted development environment is AWS EC2 Ubuntu with VS Code Remote SSH, Codex, Git and GitHub. Authentication uses AWS Cognito User Pools in us-east-1, retaining the previously accepted authentication policies. The backend uses Python and FastAPI; the frontend uses React, TypeScript and Vite. OpenAI Agents SDK and the OpenAI API are the initial agent framework and LLM provider. PostgreSQL, SQLAlchemy and Alembic provide persistence and migrations; Pydantic provides structured validation. Amazon S3 provides private document storage. Long-running agent and scheduled operations run in a separate Python background worker with persistent job tracking.
+
+Docker and Docker Compose provide reproducible application environments. pytest and an AI agent evaluation dataset provide conventional and AI-specific testing. GitHub Actions is the planned CI/CD tooling; its detailed implementation remains open.
+
+### 10.1 Architecture and boundaries
+
+CareerIntel shall use a modular monolith with clearly defined functional boundaries and a separate background-processing worker. AI agents shall not be deployed as separate microservices. Independent logical modules shall cover identity, candidate profiles, jobs, equivalencies, qualification analysis, employment barriers, resumes, cover letters, applications, orchestration and auditing.
+
+Deterministic business rules shall be separated from AI interpretation and generation. Administrator-approved equivalencies are the baseline, and substitution logic shall obey established business rules. Maintain a shared, versioned job requisition repository and candidate-specific evaluations.
+
+An LLM provider abstraction should be introduced where practical, without assuming providers are interchangeable without adaptation and testing. OpenAI remains the initial provider; Anthropic and AWS Bedrock are optional future alternatives.
+
+Structured data shall be stored in PostgreSQL and private document files in S3. A standalone vector database is not required; pgvector shall be evaluated only if semantic retrieval requirements justify it. Background jobs shall have persistent status, retries, idempotency and duplicate prevention.
+
+Backend authorization, candidate data isolation, private storage, secure credentials, encryption, auditability, external-content trust boundaries and privacy-conscious agent tracing are required. Conventional software testing and AI agent evaluation shall be supported. Candidates remain responsible for application decisions.
+
+### 10.2 Incremental infrastructure
+
+AWS infrastructure shall be introduced incrementally based on operational requirements. Initial development shall use the existing EC2 instance and minimize additional AWS services. Detailed hosting, queue, scheduling, network, monitoring, secrets, CI/CD, retention and disaster-recovery choices remain open and are deferred to later phases.
+
+### 10.3 Review outcome
+
+Section 10 is reviewed and accepted. DEC-060–071 record the accepted stack and architecture. Detailed implementation choices remain open in the ODR. Section 11 — Development Roadmap is next. Phase 1 remains in progress.
 
 ## 11. Development roadmap — Pending detailed review of delivery scope
 
@@ -379,4 +401,4 @@ Proposed primary metric: qualified application-to-interview conversion rate. Sup
 
 ## 13. Project establishment — Working identity; remaining details pending
 
-Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.8 captures the conversation, not a production release. Sections 5, 6, 7, 8 and 9 are reviewed; Section 10 — Technology Stack is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.
+Name: Career Intelligence; identifier: CareerIntel; type: agentic AI web application; proposed single-candidate pilot, future multi-candidate platform; human-in-the-loop operating model remains proposed in detail, while candidate review before submission is accepted. Primary objective: improve qualified interview conversion. Current phase: business requirements and conceptual design (DEC-012 accepted). Version 0.9 captures the conversation, not a production release. Sections 5 through 10 are reviewed; Section 11 — Development Roadmap is next. The primary development environment is EC2; a Mac accesses it using VS Code Remote SSH. The GitHub repository is stevenmlinzer/CareerIntel, with verified project root /home/ubuntu/CareerIntel (DEC-013). Independent project with its own registers and documentation; no Claims Decision requirements carried over.

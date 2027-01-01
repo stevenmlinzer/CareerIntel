@@ -1,6 +1,6 @@
 # Open Decision Register (ODR)
 
-**Version 0.8 — 2026-12-31**
+**Version 0.9 — 2026-12-31**
 
 All entries are open. The resolution stage is a planning designation, not a commitment to a specific solution. Detailed business rules must be resolved before implementation of the applicable component.
 
@@ -42,7 +42,7 @@ All entries are open. The resolution stage is a planning designation, not a comm
 | OD-022 | Barrier hypotheses, evidence standards and actionable guidance | Phase 1 review / detailed functional design |
 | OD-023 | Résumé and letter versioning, formats, evidence verification, approval and whether/how applications are submitted | Phase 1 review / detailed functional design |
 | OD-024 | Dashboard, excluded-jobs visibility, pipeline and feedback workflows | Phase 1 review / detailed functional design |
-| OD-025 | Stack, hosting, detailed authentication/authorization enforcement, data privacy/security, retention, agent orchestration and integration architecture. AWS Cognito User Pools in us-east-1 is accepted (DEC-023); this does not settle integration or security design. | Technical architecture; establish requirements in Phase 1 |
+| OD-025 | Production hosting, detailed authentication/authorization enforcement, data privacy/security, retention, agent orchestration and integration architecture. The stack and modular-monolith approach are accepted by DEC-060–071; hosting, provider adaptation, queue, network, secrets and operational implementation remain open. AWS Cognito User Pools in us-east-1 is accepted (DEC-023); this does not settle integration or security design. | Technical architecture; establish requirements in Phase 1 |
 | OD-026 | Pilot scope, multi-user transition, deployment milestones and support | Phase 1 review / technical architecture |
 | OD-027 | Metric definitions, initial benchmarks, success thresholds, representative evaluation sets and acceptance-test design | Detailed functional design / testing |
 | OD-028 | Formal BRR IDs for sections 6–13 and outstanding nonfunctional requirements | Phase 1 review |
@@ -167,3 +167,24 @@ The role model, candidate-initiated application choice, separate requisition/app
 | OD-101 | Application workflow details, task ownership, status transitions, interview/follow-up activities and synchronization with requisition status. | Detailed functional design |
 | OD-102 | Dashboard metric definitions, denominators, time ranges and search-performance or employment-outcome reporting. | Detailed functional design / testing |
 | OD-103 | Accessibility and responsive-design requirements for candidate dashboard layouts and controls. | Phase 1 requirements / detailed functional design |
+
+## Section 10 technology stack and architecture
+
+The accepted technology and architecture decisions in DEC-060 through DEC-071 establish backend, frontend, modular-monolith, agent-provider, database, storage, worker, container and testing outcomes. The following implementation choices remain open.
+
+| ID | Open decision | Resolution stage |
+|---|---|---|
+| OD-104 | Specific LLM models, model-selection policies and cost controls. | Detailed functional design / technical architecture |
+| OD-105 | Whether pgvector or another vector-search approach is needed for justified semantic retrieval requirements. | Detailed functional design / technical architecture |
+| OD-106 | Production database configuration and backup strategy for PostgreSQL. | Technical architecture |
+| OD-107 | Production hosting selection between EC2, ECS/Fargate or another justified option. | Technical architecture |
+| OD-108 | Persistent queue implementation: PostgreSQL-backed worker, SQS or another alternative. | Technical architecture |
+| OD-109 | Scheduling and reevaluation infrastructure, including cadence, triggers, retries and monitoring. | Detailed functional design / technical architecture |
+| OD-110 | Network architecture, HTTPS and load-balancing configuration. | Technical architecture |
+| OD-111 | Monitoring, alerting and logging configuration, including privacy-conscious agent tracing. | Technical architecture |
+| OD-112 | CI/CD workflow implementation for GitHub Actions. | Technical architecture |
+| OD-113 | Secrets-management implementation. | Technical architecture |
+| OD-114 | Data retention, deletion and disaster-recovery policies. | Phase 1 requirements / technical architecture |
+| OD-115 | Performance, scalability and availability targets. | Detailed functional design / testing |
+| OD-116 | Framework and dependency versions. | Technical architecture |
+| OD-117 | Detailed AI agent evaluation datasets, success metrics and acceptance thresholds. | Detailed functional design / testing |

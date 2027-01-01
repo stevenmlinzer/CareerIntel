@@ -1,6 +1,6 @@
 # Business Requirements Register (BRR)
 
-**Version 0.8 — 2026-12-31**
+**Version 0.9 — 2026-12-31**
 
 Status key: A = accepted user requirement or explicitly agreed principle; P = proposed; A/P = accepted core, proposed detail. Requirements derived from accepted scope are labeled accordingly; individual IDs were generally introduced by the assistant as proposals. No implementation or acceptance test has yet been executed.
 
@@ -332,6 +332,29 @@ AUTH-019–025 record the accepted Cognito configuration and role policy. Exact 
 | CD-020 | Use an action-first default candidate dashboard. | A |
 | CD-021 | Allow candidate-configurable opportunity sorting. | A |
 | CD-022 | Keep display ordering independent of underlying assessment scores. | A |
+
+## Architecture and nonfunctional outcomes (NFR)
+
+The outcomes below trace to DEC-060–071. Detailed implementation choices remain open where identified.
+
+| ID | Requirement | Status | Decision trace |
+|---|---|---|---|
+| NFR-001 | Provide backend application services using Python and FastAPI. | A | DEC-060 |
+| NFR-002 | Provide the web interface using React, TypeScript and Vite. | A | DEC-061 |
+| NFR-003 | Use a modular monolith with clearly defined functional boundaries and a separate background worker, not separate AI-agent microservices. | A | DEC-062, DEC-068 |
+| NFR-004 | Use OpenAI Agents SDK and OpenAI API as the initial agent framework and provider. | A | DEC-063 |
+| NFR-005 | Introduce a provider abstraction where practical without assuming provider interchangeability. | A | DEC-064 |
+| NFR-006 | Separate deterministic business rules from AI interpretation and generation. | A | DEC-065 |
+| NFR-007 | Use PostgreSQL, SQLAlchemy and Alembic as the primary structured-data persistence stack. | A | DEC-066 |
+| NFR-008 | Use private Amazon S3 storage for document files. | A | DEC-067 |
+| NFR-009 | Use persistent asynchronous background jobs with status, retries, idempotency and duplicate prevention. | A | DEC-068 |
+| NFR-010 | Use Docker and Docker Compose for reproducible application environments. | A | DEC-069 |
+| NFR-011 | Introduce AWS infrastructure incrementally based on operational requirements. | A | DEC-070 |
+| NFR-012 | Support conventional software testing and AI agent evaluation. | A | DEC-071 |
+| NFR-013 | Preserve backend authorization, candidate data isolation, private storage, encryption, auditability and privacy-conscious agent tracing. | A | DEC-062, DEC-067, DEC-070 |
+| NFR-014 | Retain the shared versioned job requisition repository and candidate-specific evaluations. | A | DEC-062, DEC-065 |
+| NFR-015 | Keep application decisions with the candidate. | A | DEC-062 |
+| NFR-016 | Resolve specific LLM models, pgvector need, production database/backup configuration, hosting, queue, scheduling, network, monitoring, CI/CD, secrets, retention/deletion/recovery, performance targets, dependency versions and evaluation thresholds through later design decisions. | P | DEC-060–071 |
 
 ## Other requirements not yet assigned IDs
 

@@ -1,6 +1,6 @@
 # Architectural Decision Register (ADR)
 
-**Version 0.8 — 2026-12-31**
+**Version 0.9 — 2026-12-31**
 
 IDs are CareerIntel-local and do not refer to any other project's ADRs. Acceptance follows the conversation, including partially accepted principles. This register preserves unresolved details rather than treating related agreements as blanket approval.
 
@@ -370,6 +370,150 @@ Support candidate-configurable opportunity sorting and dashboard preferences. No
 
 The default candidate dashboard shall prioritize actionable tasks, pending application preparation, upcoming interviews and newly identified relevant opportunities. Candidates may independently sort opportunities by relevance, competitiveness, posting date, compensation and other supported criteria. Sorting shall not modify underlying assessments or scores.
 
+## DEC-060 — Python and FastAPI Backend Application Services
+
+**Status:** Accepted.
+
+**Decision:** Python and FastAPI shall provide backend application services.
+
+**Rationale:** Python is suited to agent and document-processing workflows, while FastAPI provides a focused web-service framework.
+
+**Implications:** Backend modules should expose typed APIs and structured validation; framework and dependency versions remain open.
+
+**Remaining implementation questions:** Exact framework/dependency versions, API conventions, async boundaries and deployment configuration.
+
+## DEC-061 — React, TypeScript and Vite Web Interface
+
+**Status:** Accepted.
+
+**Decision:** React and TypeScript shall provide the web application interface, with Vite as the frontend build tool.
+
+**Rationale:** The stack provides a maintainable typed frontend and fast development build workflow.
+
+**Implications:** Frontend modules shall communicate through backend APIs and respect role authorization and responsive/accessibility requirements.
+
+**Remaining implementation questions:** Component architecture, frontend state management, test tooling and exact dependency versions.
+
+## DEC-062 — Modular Monolith with Separate Background Processing
+
+**Status:** Accepted.
+
+**Decision:** CareerIntel shall initially use a modular monolith with clearly defined functional boundaries and a separate background-processing worker rather than microservices.
+
+**Rationale:** A modular monolith limits operational complexity while preserving maintainable module boundaries and independent asynchronous work.
+
+**Implications:** Do not deploy each AI agent as a separate microservice. Logical modules shall remain independent for identity, candidate profiles, jobs, equivalencies, qualification analysis, barriers, resumes, cover letters, applications, orchestration and auditing.
+
+**Remaining implementation questions:** Module package boundaries, worker deployment, inter-module contracts and future extraction criteria.
+
+## DEC-063 — OpenAI Agents SDK and OpenAI API
+
+**Status:** Accepted.
+
+**Decision:** OpenAI Agents SDK and OpenAI API shall be the initial agent framework and LLM provider.
+
+**Rationale:** They provide the initial supported orchestration and generation path for CareerIntel.
+
+**Implications:** Agent contracts shall remain explicit and provider-specific behavior shall be tested.
+
+**Remaining implementation questions:** Models, prompts, evaluation dataset, cost controls and provider-specific limits.
+
+## DEC-064 — Provider Abstraction and Portability
+
+**Status:** Accepted.
+
+**Decision:** Minimize unnecessary dependency on a specific LLM provider by introducing a provider abstraction where practical.
+
+**Rationale:** Provider boundaries reduce coupling while preserving the need for adaptation and testing.
+
+**Implications:** Providers are not assumed interchangeable. Anthropic and AWS Bedrock remain optional future alternatives.
+
+**Remaining implementation questions:** Abstraction depth, supported capabilities, fallback behavior and provider-specific adaptation tests.
+
+## DEC-065 — Separate AI Interpretation and Deterministic Rules
+
+**Status:** Accepted.
+
+**Decision:** Separate AI reasoning and deterministic business-rule execution.
+
+**Rationale:** Deterministic eligibility and substitution rules require predictable, auditable behavior that should not depend solely on model generation.
+
+**Implications:** Administrator-approved equivalencies are baseline values; substitution logic must follow established business rules. AI output shall be validated before use.
+
+**Remaining implementation questions:** Rule-engine boundaries, validation contracts and override/audit behavior.
+
+## DEC-066 — PostgreSQL as Primary Relational Database
+
+**Status:** Accepted.
+
+**Decision:** PostgreSQL shall be the primary relational database, using SQLAlchemy and Alembic.
+
+**Rationale:** PostgreSQL supports relational data, versioned job data, candidate-specific evaluations and future extensibility.
+
+**Implications:** Structured application data belongs in PostgreSQL. Standalone vector storage is not required; pgvector requires a justified semantic retrieval need.
+
+**Remaining implementation questions:** Production configuration, backups, migrations, performance tuning and retention.
+
+## DEC-067 — Amazon S3 for Private Document Storage
+
+**Status:** Accepted.
+
+**Decision:** Amazon S3 shall provide private document storage.
+
+**Rationale:** Private object storage separates document files from structured application data.
+
+**Implications:** Documents require private access, secure credentials, encryption and candidate authorization controls.
+
+**Remaining implementation questions:** Bucket configuration, lifecycle rules, encryption keys, access patterns and deletion behavior.
+
+## DEC-068 — Asynchronous Background Processing
+
+**Status:** Accepted.
+
+**Decision:** Long-running agent and scheduled operations shall use asynchronous background processing.
+
+**Rationale:** Discovery, analysis and generation may exceed request lifetimes and require durable execution.
+
+**Implications:** Background work shall use persistent job tracking with status, retries, idempotency and duplicate prevention.
+
+**Remaining implementation questions:** Queue implementation, scheduling, worker scaling and retry/dead-letter behavior.
+
+## DEC-069 — Docker Reproducible Environments
+
+**Status:** Accepted.
+
+**Decision:** Docker shall provide reproducible application environments.
+
+**Rationale:** Containers provide consistent development and deployment packaging.
+
+**Implications:** Docker and Docker Compose are accepted for initial environments; exact images, orchestration and production deployment remain open.
+
+**Remaining implementation questions:** Base images, dependency pinning, Compose topology and container security.
+
+## DEC-070 — Incremental AWS Infrastructure
+
+**Status:** Accepted.
+
+**Decision:** AWS infrastructure shall be introduced incrementally based on operational requirements.
+
+**Rationale:** Starting with the existing EC2 environment minimizes unnecessary services and permits requirements-based adoption.
+
+**Implications:** Initial development shall use EC2 and minimize additional AWS services. Cognito, S3 and later managed services remain governed by accepted or future decisions.
+
+**Remaining implementation questions:** Hosting target, network architecture, load balancing, HTTPS, monitoring and managed-service selection.
+
+## DEC-071 — Conventional Software and AI Agent Evaluation
+
+**Status:** Accepted.
+
+**Decision:** CareerIntel shall support conventional software testing and AI agent evaluation.
+
+**Rationale:** Deterministic behavior and probabilistic agent behavior require distinct validation approaches.
+
+**Implications:** pytest and an AI agent evaluation dataset are accepted. Tests shall cover application behavior and agent factuality, quality and safety as appropriate.
+
+**Remaining implementation questions:** Evaluation datasets, success metrics, acceptance thresholds and continuous calibration.
+
 ## Status summary
 
 | Decision | Register status |
@@ -433,3 +577,15 @@ The default candidate dashboard shall prioritize actionable tasks, pending appli
 | DEC-057 | Proposed |
 | DEC-058 | Accepted for opportunity sorting; remaining details proposed |
 | DEC-059 | Accepted |
+| DEC-060 | Accepted |
+| DEC-061 | Accepted |
+| DEC-062 | Accepted |
+| DEC-063 | Accepted |
+| DEC-064 | Accepted |
+| DEC-065 | Accepted |
+| DEC-066 | Accepted |
+| DEC-067 | Accepted |
+| DEC-068 | Accepted |
+| DEC-069 | Accepted |
+| DEC-070 | Accepted |
+| DEC-071 | Accepted |

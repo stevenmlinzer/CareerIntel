@@ -1,6 +1,6 @@
 # Project Development Plan
 
-**Version 0.8 — 2026-12-31**
+**Version 0.9 — 2026-12-31**
 
 ## Accepted methodology (DEC-012)
 
@@ -29,16 +29,16 @@ The phases are accepted. Output descriptions are planning elaborations. No dates
 | 7 Résumé intelligence | Reviewed; detailed proposals remain open; DEC-042–046 proposed and DEC-047 accepted |
 | 8 Cover letter | Reviewed; detailed proposals remain open; DEC-048–052 proposed and DEC-053 accepted |
 | 9 Dashboard | Reviewed; detailed proposals remain open; DEC-054–057 proposed and DEC-058–059 accepted |
-| 10 Technology stack | Next for review |
-| 11 Roadmap | Pending |
+| 10 Technology stack | Reviewed and accepted; DEC-060–071 accepted; implementation details remain open |
+| 11 Roadmap | Next for review |
 | 12 Success metrics | Pending |
 | 13 Project establishment | Working identity; remaining details pending |
 
-Next original section to review: Section 10 — Technology Stack. Sections 4 through 9 remain reviewed with detailed proposals and unresolved decisions tracked in the ODR. Section 9 adds accepted action-first prioritization and candidate-controlled sorting without changing underlying assessments.
+Next original section to review: Section 11 — Development Roadmap. Sections 4 through 10 remain reviewed with detailed proposals and unresolved decisions tracked in the ODR. Section 10 establishes the accepted stack and modular-monolith architecture while implementation choices remain open.
 
 The accepted development environment is EC2 with a Mac using VS Code Remote SSH (DEC-013). Section 4's accepted shared-repository and analysis-reuse principles (DEC-017) and reevaluation outcomes (DEC-018) are Phase 1 requirements; their implementation details remain deferred.
 
-Version 0.8 records the Section 9 review and DEC-054–059. DEC-054–057 and CD-001–019 remain proposed; DEC-058–059 and CD-020–022 are accepted. Action-first prioritization and candidate-controlled sorting are accepted without changing underlying assessments. Phase 1 remains in progress; Section 10 is next for review.
+Version 0.9 records acceptance of Section 10 and DEC-060–071. The modular monolith, separate background worker, initial OpenAI stack, PostgreSQL, private S3 storage and testing approach are accepted; detailed infrastructure and implementation choices remain open. Phase 1 remains in progress; Section 11 is next for review. Initial development should use the existing EC2 instance and minimize additional AWS services.
 
 ## Original functional delivery roadmap (proposed)
 
